@@ -11,4 +11,4 @@ Here is a short list of key features. Head [here](https://github.com/danny0838/f
 * Support subfolders
 
 ## Installation
-Disable or remove ScrapBook or ScrapBook Plus, and then downloading and install ScrapBook X. You can also download a version package from the <a href="https://github.com/danny0838/firefox-scrapbook">source repository</a>, change the file extension to .xpi, and then drag it into Firefox to install a desired version.
+Disable or remove ScrapBook or ScrapBook Plus, and then downloading and install ScrapBook X. You can also download a version package from the [source repository](https://github.com/danny0838/firefox-scrapbook), change the file extension to .xpi, and then drag it into Firefox to install a desired version.
