@@ -53,7 +53,7 @@ Scrapbook X 1.12.0a12
 
 - NEW: Add a new option to the preference that allows exporting data items, which enables us to preserve and reconstruct the original data precisely (Note: must re-import with identical order, or the result could be messed up).
 - NEW: Automatically detect file status and renew the create and modify time properties of the data item.
-- NEW: Note page template can now use <%NOTE_TITLE%> and <%SCRAPBOOK_DIR%> to insert the title and the relative path of ScrapBook directory respectively on creating (remove the notex_template.html file under ScrapBook folder to renew it).
+- NEW: Note page template can now use &lt;%NOTE_TITLE%> and &lt;%SCRAPBOOK_DIR%> to insert the title and the relative path of ScrapBook directory respectively on creating (remove the notex_template.html file under ScrapBook folder to renew it).
 - NEW: Add data-sb-obj="title" and data-sb-obj="title-obj" attributes. Value of the latter one (or page title if not found) is automatically filled into the former one on saving of a note page.
 - UPDATE: Increase the font size of the textarea of Insert Source.
 - FIXED: A data item shows an unexpected icon after importing if it's icon property hadn't been set a value.
@@ -186,7 +186,7 @@ Scrapbook X 1.12.0a
 Scrapbook X 1.11.14
 ----------------
 
-- UPDATE: Adjust linefeeds between <html> and <head>, and after </html>.
+- UPDATE: Adjust linefeeds between &lt;html> and &lt;head>, and after &lt;/html>.
 - FIXED: Drag and drop in the export manager doesn't work.
 
 
@@ -257,8 +257,8 @@ Scrapbook X 1.11.5
 ----------------
 
 - FIXED: Changing data property sometimes change back after restarting Firefox.
-- FIXED: Wrong CSS output for background images for Firefox < 3.6.
-- FIXED: Remove extra linefeeds in the HTML output for Firefox < 3.6.
+- FIXED: Wrong CSS output for background images for Firefox &lt; 3.6.
+- FIXED: Remove extra linefeeds in the HTML output for Firefox &lt; 3.6.
 
 
 Scrapbook X 1.11.4
@@ -411,7 +411,7 @@ Basic:
 
 Major Features:
 - Redefined capture options:
-  - "Images": if not checked, the resources linked by <img>, <embed>, <source>, etc, are linked to the original source instead of being removed.
+  - "Images": if not checked, the resources linked by &lt;img>, &lt;embed>, &lt;source>, etc, are linked to the original source instead of being removed.
   - "Styles": if not checked, global external (linked) styles and internal (style) styles are removed. Inline styles of elements are preserved from now on.
   - "JavaScript": if not checked, all javascript triggering attributes such as "onclick", "onkeydown", etc, in the page are removed.
 - Minimized the source code reprocessing on capturing, saving, or combinding a page.
@@ -419,7 +419,7 @@ Major Features:
 - No more record the current form status on capturing for privacy concerns.
 
 Bug fixes:
-- Fixed error processing of "background", "bgcolor", "text", etc, attributes for <body>, <table>, etc, elements on page capture.
+- Fixed error processing of "background", "bgcolor", "text", etc, attributes for &lt;body>, &lt;table>, etc, elements on page capture.
 - Fixed error CSS processing, particularly those with "content:" value and URL with data URI scheme.
 - Fixed an issue that some CSS settings may become whole body wide after page combine.
 - Linked files to be download no more be added to the list in deep capture mode.
