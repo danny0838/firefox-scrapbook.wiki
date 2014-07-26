@@ -15,7 +15,6 @@ Firefox 附加元件 **ScrapBook X** 是基於 [ScrapBook Plus](https://addons.m
 * 強化檔名支援
 * 支援多層目錄
 * 強化全文搜尋
-* 其他
 
 ## 安裝
 將 ScrapBook 及 ScrapBook 停用或移除，再下載本附加元件安裝即可。您也可以從<a href="https://github.com/danny0838/firefox-scrapbook">原始碼版本庫</a>中下載特定版本的壓縮包，將壓縮包之副檔名更改為 .xpi，再拖曳至 Firefox 中即可安裝。
