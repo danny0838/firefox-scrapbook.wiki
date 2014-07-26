@@ -10,3 +10,8 @@ ScrapBook 一般只會編輯擷取下來的網頁，但其實 ScrapBook 也可�
 不少人知道 ScrapBook 可以利用 Dropbox 或 Google Drive 把資料夾放在雲端備份及拿到其他 PC 上使用，但備份歸備份，如在外使用手機，難道要全部抓下來儲存嗎？
 
 一個折衷的方法是使用**「工具」→「將資料列表匯出為 HTML」**，如此會在 ScrapBook 資料夾下的 tree 目錄產生 index.html（或 frames.html），即是所有資料的樹狀目錄。我們可以把 ScrapBook 放在 Dropbox Public 資料夾或 Google Drive 開啟公開分享，然後把這個 tree/freames.html 的公開網址記下來，以後便能用手機閱覽 ScrapBook 剪貼簿了（就目前所知 Dropbox 和 Google Drive 的公共分享不會主動通知搜尋引擎，只要不主動把連結公開網路上，便沒有人會知道）
+
+### 將剪貼簿放在手機裡
+如使用 Android 手機，可將 ScrapBook 資料夾放到 Dropbox 或 Google Drive，一樣使用**「工具」→「將資料列表匯出為 HTML」**產生樹狀目錄，然後用 [FolderSync Lite](https://play.google.com/store/apps/details?id=dk.tacit.android.foldersync.lite) 將所有資料同步到手機上，然後就可以用瀏覽器看了（要使用支援瀏覽本機檔案的瀏覽器，如 [Dolphin Browser](https://play.google.com/store/apps/details?id=mobi.mgeek.TunnyBrowser)）。
+
+手機上沒 ScrapBook，有沒有辦法搜尋全文呢？有一個陽春的做法是用 [aGrep](https://play.google.com/store/apps/details?id=jp.sblo.pandora.aGrep) 搜尋 data 資料夾，便可以很快找到關鍵字了。
