@@ -9,4 +9,5 @@
 1. [簡介](https://github.com/danny0838/firefox-scrapbook/wiki/Intro-(zh-tw))
 2. [特色](https://github.com/danny0838/firefox-scrapbook/wiki/Features-(zh-tw))
 3. [版本歷史](https://github.com/danny0838/firefox-scrapbook/wiki/History-(zh-tw))
-4. [快捷鍵](https://github.com/danny0838/firefox-scrapbook/wiki/Hotkeys-(zh-tw))
+4. 操作手冊
+  1. [快捷鍵](https://github.com/danny0838/firefox-scrapbook/wiki/Hotkeys-(zh-tw))
