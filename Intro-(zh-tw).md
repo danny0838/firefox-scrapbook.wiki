@@ -21,3 +21,4 @@ Firefox 附加元件 [ScrapBook X](https://addons.mozilla.org/firefox/addon/scra
 
 ## 連結
 * [ScrapBook X 的 Firefox 附加元件頁面](https://addons.mozilla.org/firefox/addon/scrapbook-x/)
+* [ScrapBook X 完整版本歷史](https://raw.githubusercontent.com/danny0838/firefox-scrapbook/master/RELEASE_ZH.txt)
