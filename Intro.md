@@ -12,3 +12,6 @@ Here is a short list of key features. Head [here](https://github.com/danny0838/f
 
 ## Installation
 Disable or remove ScrapBook or ScrapBook Plus, and then downloading and install ScrapBook X. You can also download a version package from the [source repository](https://github.com/danny0838/firefox-scrapbook), change the file extension to .xpi, and then drag it into Firefox to install a desired version.
+
+## Links
+* [ScrapBook X in the Firefox addon page](https://addons.mozilla.org/firefox/addon/scrapbook-x/)
