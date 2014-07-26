@@ -16,4 +16,5 @@
    1. [快捷鍵](https://github.com/danny0838/firefox-scrapbook/wiki/Hotkeys-(zh-tw))
    2. [相容性](https://github.com/danny0838/firefox-scrapbook/wiki/Compatibility-(zh-tw))
    3. [小技巧](https://github.com/danny0838/firefox-scrapbook/wiki/Tips-(zh-tw))
+   4. [附加元件](https://github.com/danny0838/firefox-scrapbook/wiki/Addons-(zh-tw))
 4. [參與我們](https://github.com/danny0838/firefox-scrapbook/wiki/Contribute-(zh-tw))
