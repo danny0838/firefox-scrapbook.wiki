@@ -1,9 +1,6 @@
 ## Introduction
 **ScrapBook X** is a Firefox addon based on [ScrapBook Plus](https://addons.mozilla.org/en-US/firefox/addon/scrapbook-plus/) and also integrated several features in the latest versions of [ScrapBook](https://addons.mozilla.org/en-US/firefox/addon/scrapbook/).
 
-## Installation
-Disable or remove ScrapBook or ScrapBook Plus, and then downloading and install ScrapBook X. You can also download a version package from the <a href="https://github.com/danny0838/firefox-scrapbook">source repository</a>, change the file extension to .xpi, and then drag it into Firefox to install a desired version.
-
 ## Features
 Here is a short list of key features. Head [here](https://github.com/danny0838/firefox-scrapbook/wiki/Features) for more detail.
 * Fixed bugs
@@ -12,3 +9,6 @@ Here is a short list of key features. Head [here](https://github.com/danny0838/f
 * Improved the undo function
 * Improved file name support
 * Support subfolders
+
+## Installation
+Disable or remove ScrapBook or ScrapBook Plus, and then downloading and install ScrapBook X. You can also download a version package from the <a href="https://github.com/danny0838/firefox-scrapbook">source repository</a>, change the file extension to .xpi, and then drag it into Firefox to install a desired version.
