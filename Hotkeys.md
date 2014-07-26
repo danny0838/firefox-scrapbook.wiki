@@ -1,4 +1,7 @@
 ## Hotkeys (ScrapBook X 1.12.0a16)
+We are determining how to implement the shortcut list or customization. Here is a temporary list below.
+
+(Of course you can ScrapBook it for later reference)
 
 ### HTML Editor
 * F10 : activate or deactivate
