@@ -1,5 +1,5 @@
 ## Introduction
-**ScrapBook X** is a Firefox addon based on [ScrapBook Plus](https://addons.mozilla.org/en-US/firefox/addon/scrapbook-plus/) and also integrated several features in the latest versions of [ScrapBook](https://addons.mozilla.org/en-US/firefox/addon/scrapbook/).
+[ScrapBook X](https://addons.mozilla.org/firefox/addon/scrapbook-x/) is a Firefox addon based on [ScrapBook Plus](https://addons.mozilla.org/firefox/addon/scrapbook-plus/) and also integrated several features in the latest versions of [ScrapBook](https://addons.mozilla.org/firefox/addon/scrapbook/).
 
 ## Features
 Here is a short list of key features. Head [here](https://github.com/danny0838/firefox-scrapbook/wiki/Features) for more detail.
