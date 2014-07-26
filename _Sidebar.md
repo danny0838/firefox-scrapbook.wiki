@@ -5,6 +5,8 @@
 2. [Features](https://github.com/danny0838/firefox-scrapbook/wiki/Features)
 3. Documentation
    1. [Hotkeys](https://github.com/danny0838/firefox-scrapbook/wiki/Hotkeys)
+   2. [Compatibility](https://github.com/danny0838/firefox-scrapbook/wiki/Compatibility)
+   3. [Tips](https://github.com/danny0838/firefox-scrapbook/wiki/Tips)
 4. [Join Us](https://github.com/danny0838/firefox-scrapbook/wiki/Contribute)
 
 ### 繁體中文
@@ -12,5 +14,6 @@
 2. [特色](https://github.com/danny0838/firefox-scrapbook/wiki/Features-(zh-tw))
 3. 操作手冊
    1. [快捷鍵](https://github.com/danny0838/firefox-scrapbook/wiki/Hotkeys-(zh-tw))
-   2. [小技巧](https://github.com/danny0838/firefox-scrapbook/wiki/Tips-(zh-tw))
+   2. [相容性](https://github.com/danny0838/firefox-scrapbook/wiki/Compatibility-(zh-tw))
+   3. [小技巧](https://github.com/danny0838/firefox-scrapbook/wiki/Tips-(zh-tw))
 4. [參與我們](https://github.com/danny0838/firefox-scrapbook/wiki/Contribute-(zh-tw))
