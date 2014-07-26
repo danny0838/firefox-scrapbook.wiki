@@ -1,3 +1,6 @@
+Revision History
+================
+
 Scrapbook X 1.12.0a17
 ----------------
 
