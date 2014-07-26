@@ -1,8 +1,10 @@
 ## 相容性
 如果您可能會交替使用 ScrapBook X 及 ScrapBook Plus 或 ScrapBook，或在這些附加元件中轉移資料，請注意本節提到的相容性問題，以避免發生非預期的意外。
 
+以下「舊版」即泛指 ScrapBook Plus (1.9.24.40b3) 或 ScrapBook (1.5.9)。
+
 ### 偏好設定的改變
-ScrapBook 已將偏好設定移至 extensions.scrapbook.\* ，因此與 ScrapBook Plus 或 ScrapBook 不共用偏好設定。如要查詢舊設定，可在網址列輸入 aboug:config，然後您可手動將 scrapbook.\* 的設定值複製到對應的 extensions.scrapbook.\*。
+ScrapBook X 已將偏好設定移至 extensions.scrapbook.\* ，因此與 ScrapBook Plus 或 ScrapBook 不共用偏好設定。如要查詢舊設定，可在網址列輸入 aboug:config，然後您可手動將 scrapbook.\* 的設定值複製到對應的 extensions.scrapbook.\*。
 
 ### 資料檔案的改變
 一般而言，新資料在舊版本或舊資料在新版本皆可正常瀏覽，但未必能正常操作或編輯。目前已知的不相容情況如下：
