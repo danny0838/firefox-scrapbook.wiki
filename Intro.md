@@ -15,3 +15,4 @@ Disable or remove ScrapBook or ScrapBook Plus, and then downloading and install 
 
 ## Links
 * [ScrapBook X in the Firefox addon page](https://addons.mozilla.org/firefox/addon/scrapbook-x/)
+* [Full revision history of ScrapBook X](https://raw.githubusercontent.com/danny0838/firefox-scrapbook/master/RELEASE.txt)
