@@ -445,7 +445,6 @@ Scrapbook X 1.6.2
 - Updatea a component interface for better compatibility.
 
 
-
 ScrapBook X 1.6.1
 ----------------
 
