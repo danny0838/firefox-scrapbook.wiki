@@ -1,8 +1,8 @@
 ## 特性與功能 (1.12.* 以後)
-### DOMEraser 增加快捷鍵功能
+### DOMEraser 快捷鍵功能
 除了原有的左鍵移除、右鍵分離以外，也可以像 [Aardvark](http://karmatics.com/aardvark/) 一樣用 W/N (或 +/-) 加寬、縮減選取範圍，以及 D 去除寬度、B 白底黑字、 U 復原，更方便移除不想要的東西。（當然細部效果還是些許異同，畢竟咱不是 Aardvark 嘛!!）
 
-###增加 HTML 編輯器
+### HTML 編輯器
 現在可以進入 HTML 編輯模式，對網頁中的元素為所欲為地增刪內容、修改格式、插入連結、插入檔案等等。為了簡化界面， HTML 編輯模式的功能是用快捷鍵操作的，目前的快捷鍵表可參見[這裡](https://github.com/danny0838/firefox-scrapbook/wiki/Hotkeys-(zh-tw))。
 
 ### 筆記頁面
