@@ -18,7 +18,9 @@ Firefox 附加元件 [ScrapBook X](https://addons.mozilla.org/firefox/addon/scra
 * 強化全文搜尋
 
 ## 安裝
-將 ScrapBook 及 ScrapBook 停用或移除，再下載本附加元件安裝即可。您也可以從[原始碼版本庫](https://github.com/danny0838/firefox-scrapbook)中下載特定版本的壓縮包，將壓縮包之副檔名更改為 .xpi，再拖曳至 Firefox 中即可安裝。
+從[ScrapBook X 的 Firefox 附加元件頁面](https://addons.mozilla.org/firefox/addon/scrapbook-x/)或其中的[完整版本歷史列表](https://addons.mozilla.org/firefox/addon/scrapbook-x/versions/)中下載安裝本附加元件即可。您也可以從[原始碼版本庫](https://github.com/danny0838/firefox-scrapbook)中下載任一版本（有tag標記）的壓縮包，將壓縮包之副檔名更改為 .xpi，再拖曳至 Firefox 中即可安裝。
+
+如果你先前有使用 ScrapBook 或 ScrapBook Plus 等其他版本，請將它們全部停用或移除，以避免衝突。
 
 ## 連結
 * [ScrapBook X 的 Firefox 附加元件頁面](https://addons.mozilla.org/firefox/addon/scrapbook-x/)
