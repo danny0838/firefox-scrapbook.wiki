@@ -3,9 +3,10 @@ Firefox 附加元件 [ScrapBook X](https://addons.mozilla.org/firefox/addon/scra
 
 ## 特色
 以下為簡要的特色描述，詳細說明請見[這裡](https://github.com/danny0838/firefox-scrapbook/wiki/Features-(zh-tw))。
-* DOMEraser 增加快捷鍵功能 (1.12.*)
-* 增加 HTML 編輯器 (1.12.*)
+* DOMEraser 快捷鍵功能 (1.12.*)
+* HTML 編輯器 (1.12.*)
 * 筆記頁面 (1.12.*)
+* 鎖定資料 (1.12.*)
 * 複製資料 (1.12.*)
 * 內部連結 (1.12.*)
 * 匯出資料夾項目 (1.12.*)
