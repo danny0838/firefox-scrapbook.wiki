@@ -7,6 +7,7 @@
    1. [Hotkeys](https://github.com/danny0838/firefox-scrapbook/wiki/Hotkeys)
    2. [Compatibility](https://github.com/danny0838/firefox-scrapbook/wiki/Compatibility)
    3. [Tips](https://github.com/danny0838/firefox-scrapbook/wiki/Tips)
+   4. [Addons](https://github.com/danny0838/firefox-scrapbook/wiki/Addons)
 4. [Join Us](https://github.com/danny0838/firefox-scrapbook/wiki/Contribute)
 
 ### 繁體中文
