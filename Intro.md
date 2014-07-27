@@ -3,6 +3,13 @@
 
 ## Features
 Here is a short list of key features. Head [here](https://github.com/danny0838/firefox-scrapbook/wiki/Features) for more detail.
+* DOMEraser shortcut functions (1.12.*)
+* HTML editor (1.12.*)
+* Note pages (1.12.*)
+* Lock data item (1.12.*)
+* Copy data item (1.12.*)
+* Inner link (1.12.*)
+* Export folder items (1.12.*)
 * Fixed bugs
 * Improved the capture function
 * Improved the editor
