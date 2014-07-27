@@ -11,7 +11,7 @@ Firefox 附加元件 [ScrapBook X](https://addons.mozilla.org/firefox/addon/scra
 * 內部連結 (1.12.*)
 * 匯出資料夾項目 (1.12.*)
 * 錯誤修正
-* 優化擷取功能
+* 強化擷取功能
 * 強化編輯功能
 * 強化復原操作
 * 強化檔名支援
