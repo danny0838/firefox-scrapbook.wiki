@@ -7,7 +7,7 @@
 筆記頁面模板可使用以下特殊參數，在建立筆記頁面時，會依情況填入適當的值：
 * ``<%NOTE_TITLE%>``：填入筆記標題，建立子頁面時，會填入子頁面的檔名（不含 ``.html``）。例如可放在標題中 ``<title><%NOTE_TITLE%></title>``。
 * ``<%SCRAPBOOK_DIR%>``：填入 ScrapBook 目錄相對路徑，可用於連結這本 ScrapBook 中所有資料的共用資源。例如 ``<link rel="stylesheet" href="<%SCRAPBOOK_DIR%>/common.css">``。
-* ``<%DATA_DIR%>``：填入該則資料的主目錄路徑，可用於連結該資料（所有子頁面）的共用資源。例如 ``<script src="<%DATA_DIR%>/scripts/jQuery.js"></script>``。
+* ``<%DATA_DIR%>``：填入該則資料之主目錄的相對路徑，可用於連結該資料（所有子頁面）的共用資源。例如 ``<script src="<%DATA_DIR%>/scripts/jQuery.js"></script>``。
 
 此外，也可以使用一些 ScrapBook X 專用的特殊屬性：
 * ``data-sb-obj="title"``：有這項屬性的元素，在儲存頁面時，會自動填入頁面的標題。
