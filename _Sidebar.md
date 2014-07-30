@@ -20,4 +20,5 @@
    2. [相容性](https://github.com/danny0838/firefox-scrapbook/wiki/Compatibility-(zh-tw))
    3. [小技巧](https://github.com/danny0838/firefox-scrapbook/wiki/Tips-(zh-tw))
    4. [附加元件](https://github.com/danny0838/firefox-scrapbook/wiki/Addons-(zh-tw))
+   5. [進階功能](https://github.com/danny0838/firefox-scrapbook/wiki/Advanced-(zh-tw))
 5. [參與我們](https://github.com/danny0838/firefox-scrapbook/wiki/Contribute-(zh-tw))
