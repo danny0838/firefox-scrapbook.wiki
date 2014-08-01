@@ -1,15 +1,12 @@
-Revision History
-================
+# Revision History
 
-Scrapbook X 1.12.0a20
-----------------
+### Scrapbook X 1.12.0a20
 
 - FIXED: Sometimes an access denied error happens and causes the original file deleted on saving a page or a file.
 - FIXED: Now reports the exact file having an error to remove during deleting a data item.
 
 
-Scrapbook X 1.12.0a19
-----------------
+### Scrapbook X 1.12.0a19
 
 - UPDATE: Note page template can now use &lt;%DATA_DIR%> to insert the relative path of the main data directory respectively on creating.
 - UPDATE: The container tag fields of insert source of HTML editor can now be selected and copied.
@@ -19,8 +16,7 @@ Scrapbook X 1.12.0a19
 - FIXED: Insert source of HTML editor sometimes extends to an inappropriate HTML tag (such as TR), causing an abnormal result.
 
 
-Scrapbook X 1.12.0a18
-----------------
+### Scrapbook X 1.12.0a18
 
 - UPDATE: Remove README and RELEASE files from the source (moved to the wiki).
 - UPDATE: Insert source of HTML editor now uses monospace font.
@@ -28,15 +24,13 @@ Scrapbook X 1.12.0a18
 - FIXED: Backup rdf files are not auto cleaned normally.
 
 
-Scrapbook X 1.12.0a17
-----------------
+### Scrapbook X 1.12.0a17
 
 - UPDATE: Insert source of HTML editor now shows editable source context fragments in blue color.
 - FIXED: Insert source of HTML editor gets wrong fragments if the selection extends to exactly the end of an HTML element.
 
 
-Scrapbook X 1.12.0a16
-----------------
+### Scrapbook X 1.12.0a16
 
 - UPDATE: Improved combine view of folder. Each item height is auto-adjusted by the data item content.
 - UPDATE: Adjusted the behavior of insert source of HTML editor. Now edits only the selected range but displays important context fragments for reference and modification.
@@ -49,22 +43,19 @@ Scrapbook X 1.12.0a16
 - UPDATE: Output HTML tree now adds the source URL of data items.
 
 
-Scrapbook X 1.12.0a15
-----------------
+### Scrapbook X 1.12.0a15
 
 - FIXED: Relative URLs with patterns like "//some.url" cannot be correctly resolved.
 - FIXED: An error message is generated when creating a sticky note.
 
 
-Scrapbook X 1.12.0a14
-----------------
+### Scrapbook X 1.12.0a14
 
 - FIXED: Deep capture and page combine doesn't work normally if the page contains a meta refresh containing some frequently used characters.
 - FIXED: Fulltext search result items which are in a sub-directory or with special chars cannot be opened correctly.
 
 
-Scrapbook X 1.12.0a13
-----------------
+### Scrapbook X 1.12.0a13
 
 - UPDATE: URLs that are only different in hash are not captured repeatedly.
 - UPDATE: Preserves the original filename case on capturing a page.
@@ -75,8 +66,7 @@ Scrapbook X 1.12.0a13
 - FIXED: Files that title has special characters cause abnormal output of the combination page.
 
 
-Scrapbook X 1.12.0a12
-----------------
+### Scrapbook X 1.12.0a12
 
 - NEW: Add a new option to the preference that allows exporting data items, which enables us to preserve and reconstruct the original data precisely (Note: must re-import with identical order, or the result could be messed up).
 - NEW: Automatically detect file status and renew the create and modify time properties of the data item.
@@ -87,8 +77,7 @@ Scrapbook X 1.12.0a12
 - FIXED: A link is created after inserting sub-page even though there has been an error during file creation.
 
 
-Scrapbook X 1.12.0a11
-----------------
+### Scrapbook X 1.12.0a11
 
 - NEW: Added create and modify time properties for data items. (These properties will be added on export if not set. Export and then re-import old data to create these records)
 - NEW: Manage window now lists more data properties.
@@ -100,16 +89,14 @@ Scrapbook X 1.12.0a11
 - FIXED: Several file names of a sub page will cause the generated link be broken.
 
 
-Scrapbook X 1.12.0a10
-----------------
+### Scrapbook X 1.12.0a10
 
 - UPDATE: Fulltext search not tells the reason of error and abort.
 - FIXED: Fulltext search containing some special chars causes error.
 - FIXED: Multiple capture with local files gets abort.
 
 
-Scrapbook X 1.12.0a9
-----------------
+### Scrapbook X 1.12.0a9
 
 - NEW: "Insert file" in HTML editor can create a sub-page.
 - NEW: HTML editor to insert horizontal line with Alt+H.
@@ -122,14 +109,12 @@ Scrapbook X 1.12.0a9
 - FIXED: An image from "Capture Link" is not saved with type "file".
 
 
-Scrapbook X 1.12.0a8
-----------------
+### Scrapbook X 1.12.0a8
 
 - FIXED: Capture selection does not work if frames are included.
 
 
-Scrapbook X 1.12.0a7
-----------------
+### Scrapbook X 1.12.0a7
 
 - UPDATE: Improve the style of "Output Tree as HTML" (remove tree/output.css and re-output to renew).
 - UPDATE: Add toggle all folder function to "Output Tree as HTML".
@@ -142,14 +127,12 @@ Scrapbook X 1.12.0a7
 - FIXED: Title and icon of a ScrapBook page often do not apply to the tab label.
 
 
-Scrapbook X 1.12.0a6
-----------------
+### Scrapbook X 1.12.0a6
 
 - FIXED: Fulltext search does not work.
 
 
-Scrapbook X 1.12.0a5
-----------------
+### Scrapbook X 1.12.0a5
 
 - UPDATE: Redesign the lock function. Now pages, files, and note pages can be set locked, in which state they cannot be edited or saved.
 - UPDATE: Adjust the style and title of ScrapBook prompts.
@@ -164,8 +147,7 @@ Scrapbook X 1.12.0a5
 - FIXED: The fulltext index do not work normally when a meta refresh in index.html points to a sub-directory.
 
 
-Scrapbook X 1.12.0a4
-----------------
+### Scrapbook X 1.12.0a4
 
 - FIXED: Pages in a subdirectory attach inner link with wrong path.
 - FIXED: Disallow non-ScrapBook pages to insert inner links or files.
@@ -173,14 +155,12 @@ Scrapbook X 1.12.0a4
 - FIXED: Some non-main page URI are reguarded as the main page.
 
 
-Scrapbook X 1.12.0a3
-----------------
+### Scrapbook X 1.12.0a3
 
 - FIXED: Initialization error of edit toolbar on "Edit Before Capture".
 
 
-Scrapbook X 1.12.0a2
-----------------
+### Scrapbook X 1.12.0a2
 
 - UPDATE: Add Shift+Enter and Shift+Space shortcuts for DOMEraser, to isolate the selected element.
 - UPDATE: Allow respecifying the charset of tree items. (NOTE: the charset of the data files are not changed by this. This is for fulltext index to determine the data encoding, and you should recreate the cache after changing this)
@@ -189,8 +169,7 @@ Scrapbook X 1.12.0a2
 - FIXED: Improve compatibility for ScrapBook addons.
 
 
-Scrapbook X 1.12.0a
-----------------
+### Scrapbook X 1.12.0a
 
 - NEW: Capture option "Reorganize Styles".
 - NEW: Edit tool "Attach Inner Link".
@@ -210,37 +189,32 @@ Scrapbook X 1.12.0a
 - FIXED: Several wrong behaviors of the edit toolbar.
 
 
-Scrapbook X 1.11.14
-----------------
+### Scrapbook X 1.11.14
 
 - UPDATE: Adjust linefeeds between &lt;html> and &lt;head>, and after &lt;/html>.
 - FIXED: Drag and drop in the export manager doesn't work.
 
 
-Scrapbook X 1.11.13
-----------------
+### Scrapbook X 1.11.13
 
 - UPDATE: Replace save confirm before exit with exit confirm, and it works for all unsaved pages.
 - FIXED: Minor internal code fix.
 
 
-Scrapbook X 1.11.12
-----------------
+### Scrapbook X 1.11.12
 
 - FIXED: Several preference change do not take effect immediately.
 - FIXED: Minor internal code fix.
 
 
-Scrapbook X 1.11.11
-----------------
+### Scrapbook X 1.11.11
 
 - FIXED: Save page no more records some temporary styles permanently.
 - FIXED: Pages moved to another window causes edit history undoable.
 - FIXED: Minor inproper undo history recording behaviors.
 
 
-Scrapbook X 1.11.10
-----------------
+### Scrapbook X 1.11.10
 
 - UPDATE: Data property now reports total folders count.
 - UPDATE: Added a mouseover title to Attach File link.
@@ -249,14 +223,12 @@ Scrapbook X 1.11.10
 - FIXED: Several bad UI text and localization.
 
 
-Scrapbook X 1.11.9
-----------------
+### Scrapbook X 1.11.9
 
 - FIXED: Cannot rebuild fulltext cache.
 
 
-Scrapbook X 1.11.8
-----------------
+### Scrapbook X 1.11.8
 
 - NEW: Output Tree with frame now provides an URL hash for explicity targeting the current viewed page.
 - UPDATE: Output Tree now outputs the latest version of HTML format.
@@ -264,8 +236,7 @@ Scrapbook X 1.11.8
 - FIXED: Entities in the title gets decoded in the Output Tree.
 
 
-Scrapbook X 1.11.7
-----------------
+### Scrapbook X 1.11.7
 
 - UPDATE: Optimized the internal code and should improved the performance.
 - FIXED: Data tree sometimes not refreshed correctly.
@@ -273,23 +244,20 @@ Scrapbook X 1.11.7
 - FIXED: Some translation.
 
 
-Scrapbook X 1.11.6
-----------------
+### Scrapbook X 1.11.6
 
 - FIXED: Sitemap sometimes become empty after re-capture.
 - FIXED: The title column in multiple capture and deep capture now updates as it ought to.
 
 
-Scrapbook X 1.11.5
-----------------
+### Scrapbook X 1.11.5
 
 - FIXED: Changing data property sometimes change back after restarting Firefox.
 - FIXED: Wrong CSS output for background images for Firefox &lt; 3.6.
 - FIXED: Remove extra linefeeds in the HTML output for Firefox &lt; 3.6.
 
 
-Scrapbook X 1.11.4
-----------------
+### Scrapbook X 1.11.4
 
 - UPDATE: Localized system messages. Fixed several translations.
 - UPDATE: If a linked page A is redirected to B, the name is now B (instead of A) in deep capture.
@@ -301,14 +269,12 @@ Scrapbook X 1.11.4
 - FIXED: Pages with "-->" in title gets error output after combining.
 
 
-Scrapbook X 1.11.3
-----------------
+### Scrapbook X 1.11.3
 
 - UPDATE: extends compatibility down to Firefox 3.0.
 
 
-Scrapbook X 1.11.2
-----------------
+### Scrapbook X 1.11.2
 
 - UPDATE: extends compatibility down to Firefox 4.0.
 - FIXED: hotkey 5 and 6 doesn't work in edit mode.
@@ -316,14 +282,12 @@ Scrapbook X 1.11.2
 - FIXED: some zh-CN localization.
 
 
-Scrapbook X 1.11.1
-----------------
+### Scrapbook X 1.11.1
 
 - FIXED: media attribute of stylesheet links are ignored on capture.
 
 
-Scrapbook X 1.11.0
-----------------
+### Scrapbook X 1.11.0
 
 - NEW: add "Media" option, media is only saved with it checked.
 - NEW: capture page with the original encoding.
@@ -335,14 +299,12 @@ Scrapbook X 1.11.0
 - FIXED: charset for deep capture doesn't work.
 
 
-Scrapbook X 1.10.7
-----------------
+### Scrapbook X 1.10.7
 
 - FIXED: web pages with non-ASCII name cause the link rebuilding process to freeze.
 
 
-Scrapbook X 1.10.6
-----------------
+### Scrapbook X 1.10.6
 
 - UPDATE: Fulltext search now excludes separators.
 - UPDATE: Confirm of deleting data from the export directory now defaults to select "No".
@@ -350,8 +312,7 @@ Scrapbook X 1.10.6
 - FIXED: the negative matching words in fulltext search sometimes work wrong.
 
 
-Scrapbook X 1.10.5
-----------------
+### Scrapbook X 1.10.5
 
 - FIXED: resource files using chrome:// link can be lost after capture.
 - FIXED: urls targeting undownloadable file are messed up in the CSS.
@@ -363,36 +324,31 @@ Scrapbook X 1.10.5
 - FIXED: missing templateHelp.html of zh-TW locale.
 
 
-Scrapbook X 1.10.4
-----------------
+### Scrapbook X 1.10.4
 
 - Fix an issue that highlighters cannot be set to empty style.
 
 
-Scrapbook X 1.10.3
-----------------
+### Scrapbook X 1.10.3
 
 - The combination page now outputs with latest html doctype declaration. (Fixed some style rendering problems in the browser)
 - Integrated hotkey customization.
 - Internal code optimization.
 
 
-Scrapbook X 1.10.2
-----------------
+### Scrapbook X 1.10.2
 
 - Fixed an issue that pages cannot be saved.
 
 
-Scrapbook X 1.10.1
-----------------
+### Scrapbook X 1.10.1
 
 - Fixed an issue that "All Local HTMLs in a Directory" does not work correctly.
 - Meta refresh now point to the source URL after captured.
 - Internal code optimization.
 
 
-Scrapbook X 1.10.0
-----------------
+### Scrapbook X 1.10.0
 
 - Rebased on ScrapBook Plus 1.9.23.40. Features since ScrapBook X 1.6.1 are preserved.
 - Reintegrated several features since ScrapBook 1.3.3.7:
@@ -404,32 +360,27 @@ Scrapbook X 1.10.0
 - Delete confirm prompt now defaults to "no" instead of "yes".
 
 
-Scrapbook X 1.7.4
-----------------
+### Scrapbook X 1.7.4
 
 - Fixed the min compatible Firefox version.
 
 
-Scrapbook X 1.7.3
-----------------
+### Scrapbook X 1.7.3
 
 - Fixed an issue that web pages with non-ASCII name cause the link rebuilding process to freeze.
 
 
-Scrapbook X 1.7.2
-----------------
+### Scrapbook X 1.7.2
 
 - Further fix wrong locales.
 
 
-Scrapbook X 1.7.1
-----------------
+### Scrapbook X 1.7.1
 
 - Fix wrong locales and remove error inserted files.
 
 
-Scrapbook X 1.7.0
-----------------
+### Scrapbook X 1.7.0
 
 Basic:
 - Move preference settings to "extensions.scrapbook" from "scrapbook" to fit Firefox standard policy.
@@ -452,8 +403,7 @@ Bug fixes:
 - Linked files to be download no more be added to the list in deep capture mode.
 
 
-Scrapbook X 1.6.3
-----------------
+### Scrapbook X 1.6.3
 
 - Fixed an issue capturing a local file gets a bad title.
 - Fixed an issue that the dialog does not close at the end of a multiple-capture process.
@@ -465,15 +415,13 @@ Scrapbook X 1.6.3
   - That some files linked by a page get lost after combined.
 
 
-Scrapbook X 1.6.2
-----------------
+### Scrapbook X 1.6.2
 
 - Adjusts handling of sticky annotations. They are now draggable only in the edit mode, have undo history saved only once at the pre-edit, and are automatically saved on page saving.
 - Updatea a component interface for better compatibility.
 
 
-ScrapBook X 1.6.1
-----------------
+### ScrapBook X 1.6.1
 
 Bug fixes:
 - Fixed an issue that frame pages are messed up after capture and that some of them are not captured.
