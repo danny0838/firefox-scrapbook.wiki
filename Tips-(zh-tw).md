@@ -1,26 +1,27 @@
-# ScrapBook 操作小技巧（不限 ScrapBook X 使用）
+# 小技巧
+以下為一些 ScrapBook 操作小技巧，不限 ScrapBook X 使用。
 
-## 直接編輯網頁
+### 直接編輯網頁
 ScrapBook 一般只會編輯擷取下來的網頁，但其實 ScrapBook 也可以直接編輯網路上的網頁再擷取，方法是瀏覽網路時在 ScrapBook 的工具列圖示上按右鍵，便會看到**「編輯後擷取」**的按鈕了。（適用 ScrapBook X 及 ScrapBook Plus）
 
 如果沒有 ScrapBook 工具列圖示，請到檢視→工具列→自訂，把它擺上去。
 
-## 在特定資料夾下搜尋
+### 在特定資料夾下搜尋
 有時我們希望 ScrapBook 只搜尋特定資料夾下的內容，有沒有辦法呢？答案是有的。方法是在 ScrapBook 側欄中用右鍵點擊資料夾選**「管理資料夾」**，此時會開出一個管理視窗，裡面只列出此資料夾下的內容。在這個視窗中輸入搜尋關鍵字，就只會列出此資料夾以內的結果。
 
-## 雲端讀取剪貼簿
+### 雲端讀取剪貼簿
 不少人知道 ScrapBook 可以利用 Dropbox 或 Google Drive 把資料夾放在雲端備份及拿到其他 PC 上使用，但備份歸備份，如在外使用手機，難道要全部抓下來儲存嗎？
 
 一個折衷的方法是使用**「工具」→「將資料列表匯出為 HTML」**，如此會在 ScrapBook 資料夾下的 tree 目錄產生 index.html（或 frames.html），即是所有資料的樹狀目錄。我們可以把 ScrapBook 放在 Dropbox Public 資料夾或 Google Drive 開啟公開分享，然後把這個 tree/freames.html 的公開網址記下來，以後便能用手機閱覽 ScrapBook 剪貼簿了。
 
 （就目前所知 Dropbox 和 Google Drive 的公共分享不會主動通知搜尋引擎，只要不主動把連結公開網路上，便沒有人會知道）
 
-## 將整本剪貼簿放到手機上
+### 將整本剪貼簿放到手機上
 手機如為 Android 系統，可將 ScrapBook 資料夾放到 Dropbox 或 Google Drive，一樣使用**「工具」→「將資料列表匯出為 HTML」**產生樹狀目錄，然後用 [FolderSync Lite](https://play.google.com/store/apps/details?id=dk.tacit.android.foldersync.lite) 將它同步到手機上，就可以用瀏覽器看了（要使用支援瀏覽本機檔案的瀏覽器，如 [Dolphin Browser](https://play.google.com/store/apps/details?id=mobi.mgeek.TunnyBrowser)）。
 
 手機上沒 ScrapBook，有沒有辦法搜尋全文呢？有一個陽春的做法是用 [aGrep](https://play.google.com/store/apps/details?id=jp.sblo.pandora.aGrep) 搜尋 data 資料夾，便可以很快找到關鍵字了。
 
-## (偽) hashtag 系統
+### (偽) hashtag 系統
 ScrapBook X 目前沒有原生的標籤(tag)系統，基於許多理由，加上開發完整的標籤系統有其複雜性，開發者目前暫無實做的打算。
 
 然則，如果沒有完整標籤功能的需求，可考慮使用類似 hashtag 的做法替代。方法很簡單，即是在資料的評注欄位輸入諸如 ``#some_tag`` 的內容，此後全文搜尋找 ``#some_tag`` 便可篩選出相應的資料項目。
@@ -31,7 +32,7 @@ ScrapBook X 目前沒有原生的標籤(tag)系統，基於許多理由，加上
 
 如果有「一次更動很多標籤」的需求呢？如果您有一點 geek 魂，可以嘗試修改主資料表 ``<ScrapBook目錄>/scrapbook.rdf``，選個順手的純文字編輯器打開，會發現所有資料項目的文件評注都夾在 ``NS1:comment=""`` 之中，當然就可以用一些全文搜尋/取代技巧給它動手術囉。請注意操作前得把 Firefox 完全關閉，並且將檔案備份好，以免發生意外！
 
-## (偽) 捷徑
+### (偽) 捷徑
 想讓一個檔案出現在兩個不同地方，一個常見的做法是建立捷徑。ScrapBook 也可以用類似的方法管理資料，如果您想讓某則資料也出現在另一個資料夾，可在開啟後用「加入 ScrapBook 書籤」，讓它也出現在另一個資料夾裡。
 
 要注意的是，ScrapBook 書籤的目標路徑是絕對路徑，一但把 ScrapBook 目錄搬移到其他位置，就會造成連結毀損。對此有幾個應對之道：
