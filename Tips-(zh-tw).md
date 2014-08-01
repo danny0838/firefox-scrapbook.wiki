@@ -1,4 +1,4 @@
-# 小技巧
+## ScrapBook 操作小技巧
 以下為一些 ScrapBook 操作小技巧，不限 ScrapBook X 使用。
 
 ### 直接編輯網頁
