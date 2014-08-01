@@ -1,4 +1,4 @@
-## 貢獻
+# 貢獻
 ScrapBook X 是開放原始碼的計畫，以 [MPL 2.0](https://www.mozilla.org/MPL/2.0/) 授權發布，您可以在不違反其條款下利用或衍生製作。
 
 如有發現程式錯誤、或有任何意見回饋，都可以回報到[版本庫的 Issues 區塊](https://github.com/danny0838/firefox-scrapbook/issues)，也歡迎各位高人提供或貢獻程式碼。
