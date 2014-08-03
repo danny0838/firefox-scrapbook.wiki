@@ -21,7 +21,7 @@ Firefox 附加元件 [ScrapBook X](https://addons.mozilla.org/firefox/addon/scra
 ## 安裝
 從[ScrapBook X 的 Firefox 附加元件頁面](https://addons.mozilla.org/firefox/addon/scrapbook-x/)或其中的[完整版本歷史列表](https://addons.mozilla.org/firefox/addon/scrapbook-x/versions/)中下載安裝本附加元件即可。
 
-您也可以從[歷史版本列表](https://github.com/danny0838/firefox-scrapbook/wiki/History-(zh-tw))中下載想要的版本安裝。
+您也可以從[歷史版本列表](https://github.com/danny0838/firefox-scrapbook/wiki/History-(zh-tw))中下載想要的版本安裝檔，下載後拖曳至 Firefox 中即可安裝。
 
 更進階的，可以從[原始碼版本庫](https://github.com/danny0838/firefox-scrapbook)中選擇任一版本，下載其壓縮包（![download 按鈕](https://github.com/danny0838/firefox-scrapbook/wiki/images/icon_download.jpg)），將壓縮包之副檔名更改為 **.xpi**，再拖曳至 Firefox 中即可安裝。
 
