@@ -1,12 +1,12 @@
 # 版本歷史
 
-### Scrapbook X 1.12.0a20
+### [Scrapbook X 1.12.0a20](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.12.0a20.xpi)
 
 - 修正：儲存頁面或檔案時，有時會發生無法存取的錯誤，並且導致原始檔被刪除。
 - 修正：刪除資料時，如發生錯誤，會回報發生錯誤而無法刪除的確切檔名。
 
 
-### Scrapbook X 1.12.0a19
+### [Scrapbook X 1.12.0a19](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.12.0a19.xpi)
 
 - 更動：筆記頁面模板現在可用 &lt;%DATA_DIR%> 在建立筆記頁面時自動填入資料主目錄的相對路徑。
 - 更動：HTML 編輯器插入原始碼的容器標籤欄位現在可選取及複製內容。
@@ -16,7 +16,7 @@
 - 修正：HTML 編輯器插入原始碼有時會擴展到不適當的 HTML 標籤（如 TR），造成插入結果異常。
 
 
-### Scrapbook X 1.12.0a18
+### [Scrapbook X 1.12.0a18](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.12.0a18.xpi)
 
 - 更動：從原始碼中刪除 README 及版本歷史文件檔（移至 wiki）。
 - 更動：HTML 編輯器插入原始碼的編輯欄位改為等寬字體。
@@ -24,13 +24,13 @@
 - 修正：無法正常刪除過久的 rdf 備份檔案。
 
 
-### Scrapbook X 1.12.0a17
+### [Scrapbook X 1.12.0a17](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.12.0a17.xpi)
 
 - 更動：HTML 編輯器的插入原始碼現在會將可編輯的前後原始碼片段顯示為藍色。
 - 修正：HTML 編輯器的插入原始碼在選取範圍恰好在一 HTML 元素末端時會取到不正確的片段。
 
 
-### Scrapbook X 1.12.0a16
+### [Scrapbook X 1.12.0a16](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.12.0a16.xpi)
 
 - 更動：改善資料夾合併檢視功能，各資料項會依內容調整高度。
 - 更動：調整 HTML 編輯器插入原始碼功能，現在只編輯選取範圍，但顯示出重要的前後片段供參考及修改。
@@ -43,19 +43,19 @@
 - 更動：匯出資料列表現在會附上資料的原始網址。
 
 
-### Scrapbook X 1.12.0a15
+### [Scrapbook X 1.12.0a15](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.12.0a15.xpi)
 
 - 修正：形如 "//some.url" 的相對 URL 路徑無法正確解析。
 - 修正：建立自由註解時會產生錯誤訊息。
 
 
-### Scrapbook X 1.12.0a14
+### [Scrapbook X 1.12.0a14](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.12.0a14.xpi)
 
 - 修正：頁面的 meta refresh 含有某些常見字元時深層擷取、文件合併無法正常運作。
 - 修正：全文搜尋結果項位於資料的子目錄或檔名含有特殊字元時無法正常開啟。
 
 
-### Scrapbook X 1.12.0a13
+### [Scrapbook X 1.12.0a13](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.12.0a13.xpi)
 
 - 更動：URL 相同而雜湊值不同的檔案不再重複擷取。
 - 更動：擷取頁面時保留原始檔名的大小寫。
@@ -66,7 +66,7 @@
 - 修正：資料標題含有特殊字元會導致文件合併之輸出異常。
 
 
-### Scrapbook X 1.12.0a12
+### [Scrapbook X 1.12.0a12](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.12.0a12.xpi)
 
 - 新增：偏好設定增加新選項，允許匯出資料夾項目，可完整保存及重建資料（注意：必須以同樣順序匯入，否則可能會錯亂）。
 - 新增：載入 ScrapBook 頁面時會自動偵測檔案狀態並動態更新資料項目的建立時間和修改時間。
@@ -77,7 +77,7 @@
 - 修正：插入子頁面發生錯誤時仍會產生超連結。
 
 
-### Scrapbook X 1.12.0a11
+### [Scrapbook X 1.12.0a11](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.12.0a11.xpi)
 
 - 新增：資料項目增加建立時間、修改時間屬性（資料於匯出時會自動補上這些屬性，將舊資料匯出再匯入即可產生這些欄位）。
 - 新增：管理擷取資料可列出更多資料屬性。
@@ -89,14 +89,14 @@
 - 修正：某些子頁面檔名會導致生成的超連結無法連上。
 
 
-### Scrapbook X 1.12.0a10
+### [Scrapbook X 1.12.0a10](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.12.0a10.xpi)
 
 - 更動：全文搜尋現在會提示錯誤及中止的原因。
 - 修正：全文搜尋關鍵詞含有某些特殊字元會造成錯誤。
 - 修正：多重擷取本地檔案時異常中止。
 
 
-### Scrapbook X 1.12.0a9
+### [Scrapbook X 1.12.0a9](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.12.0a9.xpi)
 
 - 新增：HTML 編輯器插入檔案功能現在也可用於建立子頁面。
 - 新增：HTML 編輯器增加插入水平線功能 Alt+H。
@@ -109,12 +109,12 @@
 - 修正：擷取連結圖片並非儲存為檔案型態。
 
 
-### Scrapbook X 1.12.0a8
+### [Scrapbook X 1.12.0a8](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.12.0a8.xpi)
 
 - 修正：擷取選擇區域含有頁框時無法正常擷取。
 
 
-### Scrapbook X 1.12.0a7
+### [Scrapbook X 1.12.0a7](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.12.0a7.xpi)
 
 - 更動：改善輸出 HTML 資料列表的樣式（須手動移除 tree/output.css 再重新匯出資料列表）。
 - 更動：輸出 HTML 資料列表增加展開及收合所有資料夾的功能。
@@ -127,12 +127,12 @@
 - 修正：瀏覽 ScrapBook 頁面時，分頁頁籤經常無法套用其標題及圖示。
 
 
-### Scrapbook X 1.12.0a6
+### [Scrapbook X 1.12.0a6](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.12.0a6.xpi)
 
 - 修正：全文搜尋無法運作。
 
 
-### Scrapbook X 1.12.0a5
+### [Scrapbook X 1.12.0a5](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.12.0a5.xpi)
 
 - 更動：重新設計鎖定功能，現在可鎖定網頁、檔案、筆記頁面，鎖定的項目無法編輯與儲存。
 - 更動：調整 ScrapBook 訊息視窗的樣式及標題。
@@ -147,7 +147,7 @@
 - 修正：index.html 的 meta refresh 指向子目錄時，無法正常建立全文搜尋索引。
 
 
-### Scrapbook X 1.12.0a4
+### [Scrapbook X 1.12.0a4](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.12.0a4.xpi)
 
 - 修正：子目錄中的 html 頁面附加內部連結路徑錯誤。
 - 修正：不再允許非 ScrapBook 目錄下的頁面插入內部連結或檔案。
@@ -155,12 +155,12 @@
 - 修正：某些非資料項目主頁的 URI 路徑被誤判為主頁。
 
 
-### Scrapbook X 1.12.0a3
+### [Scrapbook X 1.12.0a3](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.12.0a3.xpi)
 
 - 修正：「編輯後擷取」時編輯工具列會發生初始化錯誤。
 
 
-### Scrapbook X 1.12.0a2
+### [Scrapbook X 1.12.0a2](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.12.0a2.xpi)
 
 - 更動：DOMEraser 增加 Shift+Enter 及 Shift+Space 兩組快捷鍵，用於分離選取元素。
 - 更動：現在可以重新指定資料的編碼字集。（注意：資料檔案本身的編碼不會因此改動。此設定主要用於全文搜尋索引的編碼判斷，更改後須重新建立快取）
@@ -169,7 +169,7 @@
 - 修正：改善對 ScrapBook 附加元件的相容性。
 
 
-### Scrapbook X 1.12.0a
+### [Scrapbook X 1.12.0a](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.12.0a.xpi)
 
 - 新增：擷取選項「重組樣式表」。
 - 新增：編輯工具「附加內部連結」。
@@ -189,32 +189,32 @@
 - 修正：編輯工具列的多個細部異常。
 
 
-### Scrapbook X 1.11.14
+### [Scrapbook X 1.11.14](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.11.14.xpi)
 
 - 更新：調整 &lt;html> 和 &lt;head> 之間及 &lt;/html> 後的換行字元。
 - 修正：匯入匯出管員的拖曳功能無法正常運作。
 
 
-### Scrapbook X 1.11.13
+### [Scrapbook X 1.11.13](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.11.13.xpi)
 
 - 更新：離開頁面時的儲存確認改為離開確認，且對所有 ScrapBook 更動過卻未儲存的分頁都有作用了。
 - 修正：內部程式碼微調。
 
 
-### Scrapbook X 1.11.12
+### [Scrapbook X 1.11.12](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.11.12.xpi)
 
 - 修正：許多偏好設定更改後不會立即生效。
 - 修正：內部程式碼微調。
 
 
-### Scrapbook X 1.11.11
+### [Scrapbook X 1.11.11](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.11.11.xpi)
 
 - 修正：儲存頁面不再永久存入暫時性的樣式。
 - 修正：頁面移到其他視窗後編輯無法復原。
 - 修正：一些復原歷史不正常記錄的小問題。
 
 
-### Scrapbook X 1.11.10
+### [Scrapbook X 1.11.10](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.11.10.xpi)
 
 - 更新：文件屬性現在也會計算資料夾的數目。
 - 更新：插入檔案連結加上檔名作為懸停標題。
@@ -223,12 +223,12 @@
 - 修正：改善數個錯誤或不良的界面文字與翻譯。
 
 
-### Scrapbook X 1.11.9
+### [Scrapbook X 1.11.9](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.11.9.xpi)
 
 - 修正：無法更新全文搜尋快取。
 
 
-### Scrapbook X 1.11.8
+### [Scrapbook X 1.11.8](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.11.8.xpi)
 
 - 新增：匯出資料列表為頁框格式時，網址會提供一個搜尋鍵值，以明確指向目前檢視的頁面。
 - 更新：匯出資料列表現在使用最新版本的 HTML 格式。
@@ -236,7 +236,7 @@
 - 修正：資料標題中的的 HTML 實體在匯出資料列表時呈現為解碼狀態。
 
 
-### Scrapbook X 1.11.7
+### [Scrapbook X 1.11.7](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.11.7.xpi)
 
 - 更新：優化內部程式碼，提高執行效率。
 - 修正：資料列表有時無法正確更新。
@@ -244,20 +244,20 @@
 - 修正：調整幾個翻譯。
 
 
-### Scrapbook X 1.11.6
+### [Scrapbook X 1.11.6](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.11.6.xpi)
 
 - 修正：有時在重新擷取頁面後，網站導覽開啟為空白。
 - 修正：多重擷取與深層擷取的標題欄位現在能正常顯示了。
 
 
-### Scrapbook X 1.11.5
+### [Scrapbook X 1.11.5](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.11.5.xpi)
 
 - 修正：更改資料屬性後，有時會在重開 Firefox 後回復原狀。
 - 修正：於 Firefox &lt; 3.6 版本的背景圖片樣式輸出不正確。
 - 修正：於 Firefox &lt; 3.6 版本產生的 HTML 刪除多餘的換行字元。
 
 
-### Scrapbook X 1.11.4
+### [Scrapbook X 1.11.4](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.11.4.xpi)
 
 - 更新：翻譯系統訊息，修正數個翻譯。
 - 更新：若頁面 A 重新導向至 B，多層擷取下載的頁面名稱將為 B (而不是 A)。
@@ -269,12 +269,12 @@
 - 修正：頁面標題含有 "-->" 造成合併頁面輸出異常。
 
 
-### Scrapbook X 1.11.3
+### [Scrapbook X 1.11.3](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.11.3.xpi)
 
 - 更新：擴大相容性支援至 Firefox 3.0 版本。
 
 
-### Scrapbook X 1.11.2
+### [Scrapbook X 1.11.2](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.11.2.xpi)
 
 - 更新：擴大相容性支援至 Firefox 4.0 版本。
 - 修正：編輯模式下快捷鍵 5 和 6 無法作用。
@@ -282,12 +282,12 @@
 - 修正：調整 zh-CN 語言包的部分內容。
 
 
-### Scrapbook X 1.11.1
+### [Scrapbook X 1.11.1](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.11.1.xpi)
 
 - 修正：外連樣式表的 media 屬性在擷取時被忽略。
 
 
-### Scrapbook X 1.11.0
+### [Scrapbook X 1.11.0](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.11.0.xpi)
 
 - 新增：增加「多媒體」選項，勾選時才會儲存多媒體（object, embed, audio, vedio）。
 - 新增：擷取頁面以原始編碼儲存。
@@ -299,12 +299,12 @@
 - 修正：多層擷取的編碼設定無效。
 
 
-### Scrapbook X 1.10.7
+### [Scrapbook X 1.10.7](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.10.7.xpi)
 
 - 修正：頁面名稱含非 ASCII 檔名會導致深層擷取於重建連結時停住不動。
 
 
-### Scrapbook X 1.10.6
+### [Scrapbook X 1.10.6](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.10.6.xpi)
 
 - 更新：全文搜尋現在會排除分隔線。
 - 更新：刪除匯出資料夾的資料現在也預設選擇「否」。
@@ -312,7 +312,7 @@
 - 修正：全文搜尋指定的排除關鍵字（如 -"關鍵字"）有時無法正確運作。
 
 
-### Scrapbook X 1.10.5
+### [Scrapbook X 1.10.5](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.10.5.xpi)
 
 - 修正：使用 chrome:// 連結的資源可能無法正確擷取。
 - 修正：CSS 中的 url 若指向無法下載的網址，可能無法正確改寫。
@@ -323,31 +323,31 @@
 - 修正：zh-TW 語言包的 HTML 樣版說明 (templateHelp.html) 遺失。
 
 
-### Scrapbook X 1.10.4
+### [Scrapbook X 1.10.4](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.10.4.xpi)
 
 - 修正標示樣式無法設為空值的問題。
 
 
-### Scrapbook X 1.10.3
+### [Scrapbook X 1.10.3](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.10.3.xpi)
 
 - 合併的頁面現在輸出最新版本的 HTML doctype （修正一些瀏覽器顯示問題）
 - 增加自訂快捷鍵的功能。
 - 程式碼優化。
 
 
-### Scrapbook X 1.10.2
+### [Scrapbook X 1.10.2](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.10.2.xpi)
 
 - 修正儲存頁面時發生錯誤的問題。
 
 
-### Scrapbook X 1.10.1
+### [Scrapbook X 1.10.1](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.10.1.xpi)
 
 - 修正多重擷取「某目錄下所有的 HTML 檔」偵測錯誤的問題。
 - HTML 標籤中的 Meta refresh 支援改寫連結位址，使之在擷取後能指向原始 URL。
 - 內部程式碼優化。
 
 
-### Scrapbook X 1.10.0
+### [Scrapbook X 1.10.0](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.10.0.xpi)
 
 - 重新基於 ScrapBook Plus 1.9.23.40 版本開發，ScrapBook X 1.6.1 以來的更動仍保留著。
 - 重新整合 ScrapBook 1.3.3.7 (ScrapBook Plus 基底版本) 之後版本的部分特性：
@@ -359,27 +359,27 @@
 - 刪除確認現在預設選擇「否」。
 
 
-### Scrapbook X 1.7.4
+### [Scrapbook X 1.7.4](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.7.4.xpi)
 
 - 修正相容的最低 Firefox 版本
 
 
-### Scrapbook X 1.7.3
+### [Scrapbook X 1.7.3](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.7.3.xpi)
 
 - 修正：頁面檔名含非 ASCII 字元時會導致深層擷取於重建連結時停住不動。
 
 
-### Scrapbook X 1.7.2
+### [Scrapbook X 1.7.2](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.7.2.xpi)
 
 - 修正更多語言包的錯誤。
 
 
-### Scrapbook X 1.7.1
+### [Scrapbook X 1.7.1](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.7.1.xpi)
 
 - 修正錯誤的語言包，並移除不必要的檔案。
 
 
-### Scrapbook X 1.7.0
+### [Scrapbook X 1.7.0](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.7.0.xpi)
 
 基本：
 - 偏好設定從原先的 "scrapbook" 移動至 "extensions.scrapbook" 空間，以符合 Firefox 標準。
@@ -402,7 +402,7 @@
 - 深層擷取時，指定要下載的附檔，其連結不會再動態加入下載列表之中。
 
 
-### Scrapbook X 1.6.3
+### [Scrapbook X 1.6.3](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.6.3.xpi)
 
 - 修正擷取本地檔案標題錯誤的問題。
 - 修正多重擷取程序完成後無法正常關閉視窗的問題。
@@ -414,13 +414,13 @@
   - 原頁面某些連結到的檔案無法正確加入合併後的頁面中。
 
 
-### Scrapbook X 1.6.2
+### [Scrapbook X 1.6.2](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.6.2.xpi)
 
 - 調整自由註解的處理。現在只在編輯模式下可拖動，只記錄一次更動歷史（進入編輯模式時），在儲存頁面時會自動儲存所有自由註解。
 - 更新一個內部元件以提高相容性。
 
 
-### ScrapBook X 1.6.1
+### [Scrapbook X 1.6.1](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbook-x-1.6.1.xpi)
 
 錯誤修正：
 - 修正框架頁 (frame, iframe) 擷取後順序錯亂及部分框架頁無法正常擷取的問題。
