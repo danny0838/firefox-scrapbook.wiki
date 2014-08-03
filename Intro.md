@@ -24,4 +24,4 @@ You can also download a desired version from the [History list](https://github.c
 
 More advanced, select a revision from the [source repository](https://github.com/danny0838/firefox-scrapbook), download the zip pack, rename the downloaded file extension to **.xpi**, and then drag it into Firefox to install the desired version.
 
-If you were using ScrapBook or ScrapBook Plus, be sure to disable or remove them before using ScrapBook X, to prevent a possible conflict.
+**If you were using ScrapBook or ScrapBook Plus, be sure to disable or remove them before using ScrapBook X, to prevent a possible conflict.**
