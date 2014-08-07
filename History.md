@@ -1,5 +1,11 @@
 # Revision History
 
+### [Scrapbook X 1.12.0a22](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a22.xpi)
+
+- UPDATE: Display an error message if the RegExp is invalid for a filter search.
+- FIXED: README.txt is not added to the pack in previous versions.
+
+
 ### [Scrapbook X 1.12.0a21](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a21.xpi)
 
 - UPDATE: New data items now place at more natural position. Also adjusted the UI behavior.

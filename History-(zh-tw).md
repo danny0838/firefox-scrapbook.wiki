@@ -1,5 +1,11 @@
 # 版本歷史
 
+### [Scrapbook X 1.12.0a22](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a22.xpi)
+
+- 更動：過濾搜尋的規算運算式格式錯誤時會顯示錯誤訊息。
+- 修正：舊版本未將 README.txt 加入打包檔。
+
+
 ### [Scrapbook X 1.12.0a21](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a21.xpi)
 
 - 更動：新增資料物件時，會放置在較符合直覺的地方，並調整操作界面的反應。
@@ -23,6 +29,7 @@
 - 更動：筆記頁面模板現在可用 &lt;%DATA_DIR%> 在建立筆記頁面時自動填入資料主目錄的相對路徑。
 - 更動：HTML 編輯器插入原始碼的容器標籤欄位現在可選取及複製內容。
 - 更動：稍微優化「匯出 HTML 資料列表」的輸出。
+- 更動：增加 README.txt 簡介。
 - 修正：筆記頁面模板的 &lt;%SCRAPBOOK_DIR%> 在插入子頁面時路徑錯誤。
 - 修正：HTML 編輯器插入原始碼在選取範圍恰好是一 HTML 標籤的全部內容時，有時會導致標籤消失。
 - 修正：HTML 編輯器插入原始碼有時會擴展到不適當的 HTML 標籤（如 TR），造成插入結果異常。
