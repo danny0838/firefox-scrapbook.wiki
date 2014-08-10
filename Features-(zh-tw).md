@@ -2,8 +2,11 @@
 
 ### 忠實擷取網頁
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-021.png" title="原始網頁"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-021.png" alt="原始網頁" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-022.png" title="擷取的網頁"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-022.png" alt="擷取的網頁" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-021.png" title="原始網頁"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-021.png" alt="原始網頁" height="100"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-050.png" title="擷取網頁 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-050.png" alt="擷取網頁 1" height="100"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-051.png" title="擷取網頁 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-051.png" alt="擷取網頁 2" height="100"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-052.png" title="擷取網頁 3"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-052.png" alt="擷取網頁 3" height="100"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-022.png" title="擷取的網頁"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-022.png" alt="擷取的網頁" height="100"></a>
 
 ScrapBook 可忠實擷取瀏覽器呈現出的網頁原始樣貌，不漏失任何細節。
 
@@ -13,20 +16,142 @@ ScrapBook 可忠實擷取瀏覽器呈現出的網頁原始樣貌，不漏失任�
 ScrapBook 會自動記錄擷取時間、原始網址等資訊供後續查照。可在側欄中的資料項目上點擊右鍵 > [文件屬性] 檢視之，亦可點擊右鍵 > [開啟原始網址] 直接連往原始網址。
 
 
+### 多樣的擷取方式
+
+ScrapBook 提供豐富的擷取方式，可任選最順手的方式操作。
+
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-046.png" title="自訂工具列 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-046.png" alt="自訂工具列 1" height="120"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-047.png" title="自訂工具列 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-047.png" alt="自訂工具列 2" height="120"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-048.png" title="自訂工具列 3"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-048.png" alt="自訂工具列 3" height="120"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-049.png" title="自訂工具列 4"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-049.png" alt="自訂工具列 4" height="120"></a>
+
+ScrapBook 的主要操作是從 **ScrapBook 工具列圖示**開始，初安裝時可能不會看到，可自訂 Firefox 選單加入之。
+
+
+<table>
+  <colgroup><col width="180"><col></colgroup>
+  <tr>
+    <td>
+      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CapturePage-1.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CapturePage-1.png" alt="擷取網頁 1" width="150"></a>
+    </td>
+    <td>
+      <strong>擷取網頁</strong><br>
+      在網頁上右擊 > [擷取網頁] 便能擷取目前網頁。
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CapturePage-2.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CapturePage-2.png" alt="擷取網頁 2" width="150"></a>
+    </td>
+    <td>
+      <strong>擷取網頁 2</strong><br>
+      把網址列圖示拖曳到 ScrapBook 側欄中也能擷取目前網頁。
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureSelection-1.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureSelection-1.png" alt="擷取選取區域 1" width="150"></a>
+    </td>
+    <td>
+      <strong>擷取選取區域</strong><br>
+      選取想擷取的範圍，在網頁上右擊 > [擷取選取區域] 便可擷取之。
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureSelection-2.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureSelection-2.png" alt="擷取選取區域 2" width="150"></a>
+    </td>
+    <td>
+      <strong>擷取選取區域 2</strong><br>
+      把選取內容拖曳到 ScrapBook 側欄中也能擷取該選取區域。
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureLink-1.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureLink-1.png" alt="擷取連結頁面 1" width="150"></a>
+    </td>
+    <td>
+      <strong>擷取連結</strong><br>
+      在超連結上右擊 > [擷取連結] 便能擷取超連結連往的頁面。
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureLink-2.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureLink-2.png" alt="擷取連結頁面 2" width="150"></a>
+    </td>
+    <td>
+      <strong>擷取連結 2</strong><br>
+      把超連結拖曳到 ScrapBook 側欄中也能擷取該連結頁面。
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureFrame.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureFrame.png" alt="擷取頁框" width="150"></a>
+    </td>
+    <td>
+      <strong>擷取頁框</strong><br>
+      在頁框 (frame) 或內置頁框 (iframe) 中點擊右鍵選 [擷取頁框] 便能把頁框擷取下來。
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureImage.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureImage.png" alt="擷取圖片" width="150"></a>
+    </td>
+    <td>
+      <strong>擷取圖片</strong><br>
+      將圖片拖曳至 ScrapBook 側欄中，便能擷取之。
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-007.jpg"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-007.jpg" alt="擷取檔案" width="150"></a>
+    </td>
+    <td>
+      <strong>擷取檔案</strong><br>
+      將檔案拖曳至 ScrapBook 側欄即可將其存入 ScrapBook。
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-015.jpg"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-015.jpg" alt="擷取為書籤" width="150"></a>
+    </td>
+    <td>
+      <strong>擷取為書籤</strong><br>
+      在網頁上右擊 > [加入 ScrapBook 書籤] ，將只記錄原始網址而不儲存內容，書籤項目會呈現為綠色以茲區別。書籤可透過重新擷取，將完整的頁面擷取下來。
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-053.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-053.png" alt="重新擷取 1" width="150"></a>
+    </td>
+    <td>
+      <strong>重新擷取</strong><br>
+      擷取資料後，可以重新擷取並覆蓋目前內容。方法是在側欄資料項目上右擊 > [工具] > [重新擷取]。
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Recapture-2.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Recapture-2.png" alt="重新擷取 2" width="150"></a>
+    </td>
+    <td>
+      <strong>重新擷取 2</strong><br>
+      如果是多層擷取，除主頁面（index.html）以外，也可以只重新擷取目前瀏覽的頁面。方法是在狀態列選單 > [重新擷取]。<br>
+      （<strong>右擊</strong> ScrapBook 工具列圖示，可開啟 ScrapBook 狀態列選單）
+    </td>
+  </tr>
+</table>
+
+
 ### 擷取部分內容
 
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-025.png" title="擷取網頁設定"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-025.png" alt="擷取網頁設定" height="150"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-026.png" title="擷取設定視窗"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-026.png" alt="擷取設定視窗" height="150"></a>
 
-ScrapBook 支援多種擷取方式，一般可用「擷取網頁設定」指定詳細要使用的擷取方式。
+ScrapBook 支援多種擷取方式，一般可用「擷取網頁設定」指定要採用的詳細擷取方式。
 
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-009.jpg" title="編輯後擷取"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-009.jpg" alt="編輯後擷取" height="150"></a>
 
-在 ScrapBook 狀態列選單（**右擊** ScrapBook 工具列圖示）點擊「編輯後擷取」，可先編輯網頁再擷取。
-
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/ToolbarButton-2.png" title="自訂工具列"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/ToolbarButton-2.png" alt="自訂工具列" height="150"></a>
-
-如找不到 ScrapBook 工具列圖示，可自訂 Firefox 選單加入之。
+在 ScrapBook 狀態列選單點擊「編輯後擷取」，可先編輯網頁再擷取。
 
 
 ### 大規模擷取
