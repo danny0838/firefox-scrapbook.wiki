@@ -13,7 +13,6 @@
 
 ### 繁體中文
 1. [簡介](https://github.com/danny0838/firefox-scrapbook/wiki/Intro-(zh-tw))
-1. [特色](https://github.com/danny0838/firefox-scrapbook/wiki/Features-(zh-tw))
 1. [版本歷史](https://github.com/danny0838/firefox-scrapbook/wiki/History-(zh-tw))
 1. 操作手冊
    1. [擷取功能](https://github.com/danny0838/firefox-scrapbook/wiki/Basic-1-(zh-tw))
