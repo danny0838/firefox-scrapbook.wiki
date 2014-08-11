@@ -10,7 +10,7 @@
    1. [Compatibility](https://github.com/danny0838/firefox-scrapbook/wiki/Compatibility)
 1. [Join Us](https://github.com/danny0838/firefox-scrapbook/wiki/Contribute)
 
-### 繁體中文
+### 中文
 1. [簡介](https://github.com/danny0838/firefox-scrapbook/wiki/Intro-(zh-tw))
 1. [版本歷史與下載](https://github.com/danny0838/firefox-scrapbook/wiki/History-(zh-tw))
 1. 操作手冊
