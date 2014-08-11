@@ -13,7 +13,7 @@ ScrapBook 可忠實擷取瀏覽器呈現出的網頁原始樣貌，不漏失任�
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-023.png" title="檢視文件屬性"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-023.png" alt="檢視文件屬性" height="150"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-024.png" title="文件屬性視窗"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-024.png" alt="文件屬性視窗" height="150"></a>
 
-ScrapBook 會自動記錄擷取時間、原始網址等資訊供後續查照。可在側欄中的資料項目上點擊右鍵 > [文件屬性] 檢視之，亦可點擊右鍵 > [開啟原始網址] 直接連往原始網址。
+ScrapBook 會自動記錄擷取時間、原始網址等資訊供後續查照。可在側欄中的資料項目上右擊 > [文件屬性] 檢視之，右擊 > [開啟原始網址] 可直接連往原始網址。
 
 
 ### 多樣的擷取方式
