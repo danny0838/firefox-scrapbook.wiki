@@ -187,21 +187,25 @@ ScrapBook 是以樹狀結構管理擷取資料，可自行建立資料夾、分�
 
 ScrapBook 配有全文搜尋引擎，可用關鍵字詞搜尋擷取資料的任何片段。
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-016.jpg" title="更新快取"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-016.jpg" alt="更新快取" height="150"></a>
-
-全文搜尋前須更新快取。
-
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-018.jpg" title="全文搜尋"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-018.jpg" alt="全文搜尋" height="150"></a>
-
-輸入一些關鍵字詞做全文搜尋，以半形空格分隔。找到的資料會將各關鍵字詞以不同顏色標示。
-
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-019.jpg" title="精確詞搜尋"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-019.jpg" alt="精確詞搜尋" height="150"></a>
-
-可用引號分隔以搜尋包含空格的精確字詞。
-
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-020.jpg" title="排除搜尋"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-020.jpg" alt="排除搜尋" height="150"></a>
-
-可用負號排除含有特定關鍵字詞的項目。
+<table>
+  <colgroup><col width="180"><col></colgroup>
+  <tr>
+    <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-016.jpg" title="更新快取"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-016.jpg" alt="更新快取" width="150"></a></td>
+    <td>全文搜尋前須<strong>更新快取</strong>。</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-018.jpg" title="全文搜尋"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-018.jpg" alt="全文搜尋" width="150"></a></td>
+    <td>輸入一些關鍵字詞做全文搜尋，以<strong>半形空格</strong>分隔。找到的資料會將各關鍵字詞以不同顏色標示。</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-019.jpg" title="精確詞搜尋"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-019.jpg" alt="精確詞搜尋" width="150"></a></td>
+    <td>可用<strong>雙引號</strong>分隔以搜尋包含空格的精確字詞。</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-020.jpg" title="排除搜尋"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-020.jpg" alt="排除搜尋" width="150"></a></td>
+    <td>可用<strong>負號</strong>排除含有特定關鍵字詞的項目。</td>
+  </tr>
+</table>
 
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-030.png" title="過濾搜尋 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-030.png" alt="過濾搜尋 1" height="150"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-031.png" title="過濾搜尋 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-031.png" alt="過濾搜尋 2" height="150"></a>
