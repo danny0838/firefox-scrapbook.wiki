@@ -257,6 +257,13 @@ ScrapBook 可用文件合併精靈將多份資料合併成一份，以便精省�
 
 ScrapBook 可將資料列表匯出成 HTML 檔案，成為靜態剪貼簿網站。匯出的目錄頁面位址在 ScrapBook 目錄下的 tree/frame.html 或 tree/index.html。
 
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-056.png" title="進入偏好設定"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-056.png" alt="進入偏好設定" height="120"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-057.png" title="啟用多重 ScrapBook"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-057.png" alt="啟用多重 ScrapBook" height="120"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-058.png" title="管理多重 ScrapBook"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-058.png" alt="管理多重 ScrapBook" height="120"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-059.png" title="管理多重 ScrapBook 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-059.png" alt="管理多重 ScrapBook 2" height="120"></a>
+
+[工具] > [設定] 可調整 ScrapBook 的許多設定，其中可在 [組織設定] 分頁設定資料存放目錄，如勾選 [啟用多重 ScrapBook 功能]，可設定使用多個資料庫目錄，啟用後會看到側欄多了一個圖示，點擊之可切換及管理要使用的資料庫。
+
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-039.png" title="ScrapBook 目錄 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-039.png" alt="ScrapBook 目錄 1" height="150"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-040.png" title="ScrapBook 目錄 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-040.png" alt="ScrapBook 目錄 2" height="150"></a>
 
