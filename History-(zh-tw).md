@@ -11,7 +11,7 @@
 
 ### [Scrapbook X 1.12.0a22](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a22.xpi)
 
-- 更動：過濾搜尋的規算運算式格式錯誤時會顯示錯誤訊息。
+- 更動：過濾搜尋的規則運算式格式錯誤時會顯示錯誤訊息。
 - 修正：舊版本未將 README.txt 加入打包檔。
 
 
