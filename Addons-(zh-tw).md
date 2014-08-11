@@ -3,7 +3,10 @@
 以下這些 Firefox 附加元件可擴充 ScrapBook 的功能，目前已知可相容於最新版 ScrapBook X (1.12.0a17) 運作的如下所示。
 
 ### AutoSave
-[ScrapBook AutoSave Improved](https://addons.mozilla.org/firefox/addon/scrapbook-autosave-improved) 可以在瀏覽網頁時自動擷取，可設定篩選條件。
+[ScrapBook AutoSave Improved](https://addons.mozilla.org/firefox/addon/scrapbook-autosave-improved) 可以在瀏覽網頁時自動將它擷取至本機，可設定篩選條件。
+
+### BackupHelper
+[ScrapBook BackupHelper](https://addons.mozilla.org/zh-TW/firefox/addon/scrapbook-backuphelper-bumped-/) 可使用外部壓縮程式將 ScrapBook 資料目錄壓縮備份。
 
 ### MAF Creator
-[ScrapBook MAF Creator](https://github.com/danny0838/firefox-scrapbook-maf-creator/wiki) 可以把 ScrapBook 的資料轉存成 .maff 格式，此格式一般可用 Firefox + [MAF 套件](https://addons.mozilla.org/firefox/addon/mozilla-archive-format) 開啟。
+[ScrapBook MAF Creator](https://github.com/danny0838/firefox-scrapbook-maf-creator/wiki) 可將 ScrapBook 資料轉存成 .maff 格式，此為開放的壓縮格式，可節省硬碟空間且在各平台均可解壓縮讀取，一般可用 Firefox + [MAF 套件](https://addons.mozilla.org/firefox/addon/mozilla-archive-format) 直接開啟。
