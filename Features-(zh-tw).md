@@ -260,7 +260,7 @@ ScrapBook 可將資料列表匯出成 HTML 檔案，成為靜態剪貼簿網站�
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-039.png" title="ScrapBook 目錄 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-039.png" alt="ScrapBook 目錄 1" height="150"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-040.png" title="ScrapBook 目錄 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-040.png" alt="ScrapBook 目錄 2" height="150"></a>
 
-可用「開啟 ScrapBook 目錄」開啟目前的 ScrapBook 目錄，可將整個 ScrapBook 目錄複製至其他機器、上傳至網路空間分享給他人，亦可透過 Dropbox 或 Google Drive 等雲端同步服務將資料備份或分享至他處。
+「開啟 ScrapBook 目錄」會開啟目前的 ScrapBook 目錄，可將此目錄備份至其他機器、上傳至網路空間分享給他人，亦可透過 Dropbox 或 Google Drive 等雲端同步服務將此目錄同步或分享至他處。
 
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-041.png" title="匯入與匯出 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-041.png" alt="匯入與匯出 1" height="150"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-042.png" title="匯入與匯出 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-042.png" alt="匯入與匯出 2" height="150"></a>
