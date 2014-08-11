@@ -144,10 +144,10 @@ ScrapBook 的主要操作是從 **ScrapBook 工具列圖示**開始，初安裝�
 
 ### 擷取部分內容
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-025.png" title="擷取網頁設定"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-025.png" alt="擷取網頁設定" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-026.png" title="擷取設定視窗"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-026.png" alt="擷取設定視窗" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-025.png" title="擷取網頁細節"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-025.png" alt="擷取網頁細節" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-026.png" title="擷取細節視窗"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-026.png" alt="擷取細節視窗" height="150"></a>
 
-ScrapBook 支援多種擷取方式，一般可用「擷取網頁設定」指定要採用的詳細擷取方式。
+ScrapBook 支援多種擷取方式，一般可用「擷取網頁細節」指定要採用的詳細擷取方式。
 
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-009.jpg" title="編輯後擷取"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-009.jpg" alt="編輯後擷取" height="150"></a>
 
@@ -156,16 +156,16 @@ ScrapBook 支援多種擷取方式，一般可用「擷取網頁設定」指定�
 
 ### 大規模擷取
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-054.png" title="擷取設定視窗"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-054.png" alt="擷取設定視窗" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-054.png" title="擷取細節視窗"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-054.png" alt="擷取細節視窗" height="150"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/DownloadLinkedFiles.png" title="下載連結"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/DownloadLinkedFiles.png" alt="下載連結" height="150"></a>
 
-擷取設定中的「下載連結」可用於將網頁連結的檔案一併下載至本地，例如勾選「音樂 (mp3, wav, ram, wma) 」便會把含有相應副檔名的超連結檔案下載下來。
+擷取細節中的「下載連結」可用於將網頁連結的檔案一併下載至本地，例如勾選「音樂 (mp3, wav, ram, wma) 」便會把含有相應副檔名的超連結檔案下載下來。
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-055.png" title="擷取設定視窗"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-055.png" alt="擷取設定視窗" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-055.png" title="擷取細節視窗"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-055.png" alt="擷取細節視窗" height="150"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/InDepthCapture-2.png" title="多層擷取"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/InDepthCapture-2.png" alt="多層擷取" height="150"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/SiteMap-2.png" title="站台導覽"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/SiteMap-2.png" alt="站台導覽" height="150"></a>
 
-擷取設定中的「多層擷取」可用於把網頁連結的網頁也一併擷取下來。這種情況稱作「多層擷取」，擷取後會自動建立網站導覽地圖，可在資訊工具列點擊「網站導覽」檢視之，資訊工具列如未顯示，可從 ScrapBook 狀態中開啟。
+擷取細節中的「多層擷取」可用於把網頁連結的網頁也一併擷取下來。這種情況稱作「多層擷取」，擷取後會自動建立網站導覽地圖，可在資訊工具列點擊「網站導覽」檢視之，資訊工具列如未顯示，可從 ScrapBook 狀態中開啟。
 
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-027.png" title="擷取多重 URL"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-027.png" alt="擷取多重 URL" height="150"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-028.png" title="擷取多重 URL 視窗"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-028.png" alt="擷取多重 URL 視窗" height="150"></a>
