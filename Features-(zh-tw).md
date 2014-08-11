@@ -160,7 +160,7 @@ ScrapBook 支援多種擷取方式，一般可用「擷取網頁細節」指定�
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-054.png" title="擷取細節視窗"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-054.png" alt="擷取細節視窗" height="150"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/DownloadLinkedFiles.png" title="下載連結"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/DownloadLinkedFiles.png" alt="下載連結" height="150"></a>
 
-擷取細節中的「下載連結」可用於將網頁連結的檔案一併下載至本地，例如勾選「音樂 (mp3, wav, ram, wma) 」便會把含有相應副檔名的超連結檔案下載下來。
+擷取細節中的「下載連結」可用於將網頁連結的檔案一併下載至本地，例如勾選「音樂 (aac, flac, mp3, ogg, ram, wav, wma)」便會把含有相應副檔名的超連結檔案下載下來。
 
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-055.png" title="擷取細節視窗"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-055.png" alt="擷取細節視窗" height="150"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/InDepthCapture-2.png" title="多層擷取"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/InDepthCapture-2.png" alt="多層擷取" height="150"></a>
