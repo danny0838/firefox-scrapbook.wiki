@@ -1,5 +1,14 @@
 # 版本歷史
 
+### [Scrapbook X 1.12.0a23](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a23.xpi)
+
+- 新增：中鍵點擊橡皮擦工具，可刪除選取區之中的所有標示。
+- 更動：下載連結預設支援更多檔案格式，如 .aac .ogg .mp4 .flv .tar .7z 等等。
+- 修正：「移除所有 XXX 標籤」無法完全移除指定的標籤。
+- 修正：支援擷取 &lt;applet> 連結的 applet 檔案。
+- 修正：調整部分語系文字。
+
+
 ### [Scrapbook X 1.12.0a22](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a22.xpi)
 
 - 更動：過濾搜尋的規算運算式格式錯誤時會顯示錯誤訊息。

@@ -1,5 +1,14 @@
 # Revision History
 
+### [Scrapbook X 1.12.0a23](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a23.xpi)
+
+- NEW: Middle click on the eraser button to remove highlights from the selection.
+- UPDATE: Download link now supports more file formats by default, such as .aac .ogg .mp4 .flv .tar .7z etc.
+- FIXED: "Remove All XXX Tags" do not complete remove all specified tags.
+- FIXED: Support capture of &lt;applet> linked files.
+- FIXED: Adjust some entries in the language packs.
+
+
 ### [Scrapbook X 1.12.0a22](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a22.xpi)
 
 - UPDATE: Display an error message if the RegExp is invalid for a filter search.
