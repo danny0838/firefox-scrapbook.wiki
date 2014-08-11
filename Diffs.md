@@ -1,4 +1,21 @@
-## Features
+## Differences of ScrapBook X with ScrapBook Plus and ScrapBook
+
+## Since 1.12.*
+### DOMEraser hotkey functions
+
+### HTML editor
+
+### Note pages
+
+### Lock items
+
+### Copy items
+
+### Inner links
+
+### Export folder items
+
+## Until 1.11.*
 ### Bug fixes
 - Fixed an issue that capturing a local file gets a bad title.
 - Fixed an issue that frame pages are messed up after capture and that some of them are not captured.

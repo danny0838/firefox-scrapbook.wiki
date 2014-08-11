@@ -2,7 +2,6 @@
 
 ### English
 1. [Introduction](https://github.com/danny0838/firefox-scrapbook/wiki/Intro)
-1. [Features](https://github.com/danny0838/firefox-scrapbook/wiki/Features)
 1. [Revision History and Download](https://github.com/danny0838/firefox-scrapbook/wiki/History)
 1. Documentation
    1. [Hotkeys](https://github.com/danny0838/firefox-scrapbook/wiki/Hotkeys)
