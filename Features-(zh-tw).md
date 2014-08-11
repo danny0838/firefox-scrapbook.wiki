@@ -149,7 +149,8 @@ ScrapBook 的主要操作是從 **ScrapBook 工具列圖示**開始，初安裝�
 
 ScrapBook 支援多種擷取方式，一般可用「擷取網頁細節」指定要採用的詳細擷取方式。
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-009.jpg" title="編輯後擷取"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-009.jpg" alt="編輯後擷取" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-009.jpg" title="編輯後擷取 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-009.jpg" alt="編輯後擷取 1" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-012.jpg" title="編輯後擷取 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-012.jpg" alt="編輯後擷取 2" height="150"></a>
 
 在 ScrapBook 狀態列選單點擊「編輯後擷取」，可先編輯網頁再擷取。
 
