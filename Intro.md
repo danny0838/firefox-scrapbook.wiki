@@ -15,10 +15,8 @@
 For differences of ScrapBook X with ScrapBook Plus and ScrapBook? See [here](https://github.com/danny0838/firefox-scrapbook/wiki/Diffs).
 
 ## Installation
-Download and install a version of ScrapBook X from the [Firefox addon page](https://addons.mozilla.org/firefox/addon/scrapbook-x/) or its [full revision list](https://addons.mozilla.org/firefox/addon/scrapbook-x/versions/) and you're done.
+Simply download and install a desired version from the [History list](https://github.com/danny0838/firefox-scrapbook/wiki/History).
 
-You can also download a desired version from the [History list](https://github.com/danny0838/firefox-scrapbook/wiki/History), and drag it to Firefox to install.
-
-More advanced, select a revision from the [source repository](https://github.com/danny0838/firefox-scrapbook), download the zip pack, rename the downloaded file extension to **.xpi**, and then drag it into Firefox to install the desired version.
+Moreover, you can select a revision from the [source repository](https://github.com/danny0838/firefox-scrapbook), download the zip pack, rename the downloaded file extension to **.xpi**, and then drag it into Firefox to install the desired version.
 
 **If you were using ScrapBook or ScrapBook Plus, be sure to disable or remove them before using ScrapBook X, to prevent a possible conflict.**
