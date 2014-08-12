@@ -279,7 +279,7 @@ ScrapBook 可將資料列表匯出成 HTML 檔案，成為靜態剪貼簿網站�
 
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-060.png" title="ScrapBook 的附加元件"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-060.png" alt="ScrapBook 的附加元件" height="150"></a>
 
-ScrapBook 可搭配專屬的附加元件擴充其功能，如[這裡](https://github.com/danny0838/firefox-scrapbook/wiki/Addons-(zh-tw))列出的附加元件。
+Some Firefox addon can be integrated with ScrapBook and extends its power, such as [these ones](http://github.com/danny0838/firefox-scrapbook/wiki/Addons).
 
 ### More information
 ScrapBook 自早期版本即廣受歡迎，連續三屆於台灣社群 Firefox TOP15 擴充套件均榜上有名（[第一屆](http://moztw.org/firefox/extension_top_15/1nd.shtml)、[第二屆](http://moztw.org/firefox/extension_top_15/2nd.shtml)、[第三屆](http://moztw.org/firefox/extension_top_15/)），網路上有不少資訊，您可上網[搜尋相關介紹](https://www.google.com.tw/#q=firefox+scrapbook)或參考最初開發者官網的介紹（己關站，封存頁面：[1](http://web.archive.org/web/20130921151756/http://amb.vis.ne.jp/mozilla/scrapbook/feature1.php?lang=en)、[2](http://web.archive.org/web/20130921151756/http://amb.vis.ne.jp/mozilla/scrapbook/feature2.php?lang=en)、[3](http://web.archive.org/web/20130921151756/http://amb.vis.ne.jp/mozilla/scrapbook/feature3.php?lang=en)、[4](http://web.archive.org/web/20130921153456/http://amb.vis.ne.jp/mozilla/scrapbook/tips.php?lang=en)、[5](http://web.archive.org/web/20130921141700/http://amb.vis.ne.jp/mozilla/scrapbook/misc.php?lang=en)）
