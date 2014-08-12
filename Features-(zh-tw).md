@@ -276,6 +276,9 @@ ScrapBook 可將資料列表匯出成 HTML 檔案，成為靜態剪貼簿網站�
 
 
 ### 附加元件
+
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-060.png" title="ScrapBook 的附加元件"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-060.png" alt="ScrapBook 的附加元件" height="150"></a>
+
 ScrapBook 可搭配專屬的附加元件擴充其功能，如[這裡](https://github.com/danny0838/firefox-scrapbook/wiki/Addons-(zh-tw))列出的附加元件。
 
 ### 更多資訊
