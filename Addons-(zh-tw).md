@@ -1,6 +1,6 @@
 # ScrapBook 的附加元件
 
-以下這些 Firefox 附加元件可擴充 ScrapBook 的功能，目前已知可相容於最新版 ScrapBook X (1.12.0a23) 運作的如下所示。
+以下這些 Firefox 附加元件可擴充 ScrapBook 的功能，目前已知可相容於最新版 ScrapBook X (1.12.0a24) 運作的如下所示。
 
 ### AutoSave
 [ScrapBook AutoSave](https://github.com/danny0838/firefox-scrapbook-autosave/wiki) 可以在瀏覽網頁時自動將它擷取至本機，可根據 URL 設定過濾條件。
