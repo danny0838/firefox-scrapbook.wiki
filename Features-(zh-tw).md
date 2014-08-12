@@ -18,7 +18,7 @@ ScrapBook 會自動記錄擷取時間、原始網址等資訊供後續查照。�
 
 ### 多樣的擷取方式
 
-ScrapBook 提供豐富的擷取方式，可任選最順手的方式操作。
+ScrapBook 提供多種擷取操作方式，可選擇最順手的方式操作。
 
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-046.png" title="自訂工具列 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-046.png" alt="自訂工具列 1" height="120"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-047.png" title="自訂工具列 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-047.png" alt="自訂工具列 2" height="120"></a>
@@ -26,7 +26,6 @@ ScrapBook 提供豐富的擷取方式，可任選最順手的方式操作。
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-049.png" title="自訂工具列 4"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-049.png" alt="自訂工具列 4" height="120"></a>
 
 ScrapBook 的主要操作是從 **ScrapBook 工具列圖示**開始，初安裝時可能不會看到，可自訂 Firefox 選單加入之。
-
 
 <table>
   <colgroup><col width="180"><col></colgroup>
