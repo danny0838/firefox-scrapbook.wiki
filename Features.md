@@ -2,30 +2,30 @@
 
 ### Capture the webpage faithfully
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-021.png" title="原始網頁"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-021.png" alt="原始網頁" height="100"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-050.png" title="擷取網頁 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-050.png" alt="擷取網頁 1" height="100"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-051.png" title="擷取網頁 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-051.png" alt="擷取網頁 2" height="100"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-052.png" title="擷取網頁 3"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-052.png" alt="擷取網頁 3" height="100"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-022.png" title="擷取的網頁"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-022.png" alt="擷取的網頁" height="100"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-021.png" title="Source page"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-021.png" alt="Source page" height="100"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-050.png" title="Capture page 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-050.png" alt="Capture page 1" height="100"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-051.png" title="Capture page 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-051.png" alt="Capture page 2" height="100"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-052.png" title="Capture page 3"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-052.png" alt="Capture page 3" height="100"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-022.png" title="Captured page"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-022.png" alt="Captured page" height="100"></a>
 
-ScrapBook 可忠實擷取瀏覽器呈現出的網頁原始樣貌，不漏失任何細節。
+ScrapBook perfectly captures the screen displayed one the browser without losing any subtle detail. It also records the capture time and source URL for later reference.
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-023.png" title="檢視文件屬性"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-023.png" alt="檢視文件屬性" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-024.png" title="文件屬性視窗"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-024.png" alt="文件屬性視窗" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-023.png" title="View item property"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-023.png" alt="View item property" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-024.png" title="Property window"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-024.png" alt="Property window" height="150"></a>
 
-ScrapBook 會自動記錄擷取時間、原始網址等資訊供後續查照。可在側欄中的資料項目上右擊 > [文件屬性] 檢視之，右擊 > [開啟原始網址] 可直接連往原始網址。
+ScrapBook records the capture time, source url, and so on for later reference. Right-click on the item > [Properties] to view them. Additionally, right-click > [Source url] to head the source url.
 
 
 ### Abundant capture methods
 
-ScrapBook 提供多種擷取方式，可選擇最順手的方式操作。
+ScrapBook provides abundant methods to capture data. Just choose the easiest ones!
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-046.png" title="自訂工具列 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-046.png" alt="自訂工具列 1" height="120"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-047.png" title="自訂工具列 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-047.png" alt="自訂工具列 2" height="120"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-048.png" title="自訂工具列 3"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-048.png" alt="自訂工具列 3" height="120"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-049.png" title="自訂工具列 4"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-049.png" alt="自訂工具列 4" height="120"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-046.png" title="Customize the toolbar 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-046.png" alt="Customize the toolbar 1" height="120"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-047.png" title="Customize the toolbar 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-047.png" alt="Customize the toolbar 2" height="120"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-048.png" title="Customize the toolbar 3"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-048.png" alt="Customize the toolbar 3" height="120"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-049.png" title="Customize the toolbar 4"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-049.png" alt="Customize the toolbar 4" height="120"></a>
 
-ScrapBook 的主要操作是從 **ScrapBook 工具列圖示**開始，初安裝時可能不會看到，可自訂 Firefox 選單加入之。
+Main manipulations starts from **ScrapBook toolbar icon**. It may now show just after the first install. Customize the Firefox menu to add it.
 
 <table>
   <colgroup><col width="180"><col></colgroup>
@@ -146,12 +146,12 @@ ScrapBook 的主要操作是從 **ScrapBook 工具列圖示**開始，初安裝�
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-025.png" title="擷取網頁細節"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-025.png" alt="擷取網頁細節" height="150"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-026.png" title="擷取細節視窗"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-026.png" alt="擷取細節視窗" height="150"></a>
 
-ScrapBook 支援多種擷取方式，一般可用「擷取網頁細節」指定要採用的詳細擷取方式。
+ScrapBook supports many capture settings. Generally you can use "capture as" to determine the details.
 
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-009.jpg" title="編輯後擷取 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-009.jpg" alt="編輯後擷取 1" height="150"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-012.jpg" title="編輯後擷取 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-012.jpg" alt="編輯後擷取 2" height="150"></a>
 
-在 ScrapBook 狀態列選單點擊「編輯後擷取」，可先編輯網頁再擷取。
+Click "Edit before capture" on the ScrapBook status menu and you can edit the page prior to capture.
 
 
 ### Extensive capture
