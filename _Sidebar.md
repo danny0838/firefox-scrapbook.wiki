@@ -4,6 +4,7 @@
 1. [Introduction](https://github.com/danny0838/firefox-scrapbook/wiki/Intro)
 1. [Revision List](https://github.com/danny0838/firefox-scrapbook/wiki/History)
 1. Documentation
+   1. [Features](https://github.com/danny0838/firefox-scrapbook/wiki/Features)
    1. [Hotkeys](https://github.com/danny0838/firefox-scrapbook/wiki/Hotkeys)
    1. [Tips](https://github.com/danny0838/firefox-scrapbook/wiki/Tips)
    1. [Addons](https://github.com/danny0838/firefox-scrapbook/wiki/Addons)
