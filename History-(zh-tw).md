@@ -1,5 +1,12 @@
 # 版本歷史
 
+### [Scrapbook X 1.12.0a24](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a24.xpi)
+
+- 修正：加回部分刪除的語系實體並修正數個錯誤的函數，以提高與附加元件的相容性。
+- 修正：頁框含有錯誤 URL 導致擷取異常中止。
+- 更動：將變更記錄檔案 RELEASE.txt 加回主程式打包中，以便追蹤。
+
+
 ### [Scrapbook X 1.12.0a23](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a23.xpi)
 
 - 新增：中鍵點擊橡皮擦工具，可刪除選取區之中的所有標示。

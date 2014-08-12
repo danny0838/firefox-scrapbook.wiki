@@ -1,5 +1,12 @@
 # Revision History
 
+### [Scrapbook X 1.12.0a24](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a24.xpi)
+
+- FIXED: Added some locale entries back and fixed some errorneous internal functions for compatibility with addons.
+- FIXED: Frames with malformed URI causes the capture freeze.
+- UPDATE: Added back the changelog file RELEASE.txt in the pack.
+
+
 ### [Scrapbook X 1.12.0a23](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a23.xpi)
 
 - NEW: Middle click on the eraser button to remove highlights from the selection.
