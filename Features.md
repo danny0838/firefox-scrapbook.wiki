@@ -277,9 +277,9 @@ ScrapBook 可將資料列表匯出成 HTML 檔案，成為靜態剪貼簿網站�
 
 ### Addons
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-060.png" title="ScrapBook 的附加元件"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-060.png" alt="ScrapBook 的附加元件" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-060.png" title="ScrapBook addons"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-060.png" alt="ScrapBook addons" height="150"></a>
 
 Some Firefox addon can be integrated with ScrapBook and extends its power, such as [these ones](http://github.com/danny0838/firefox-scrapbook/wiki/Addons).
 
 ### More information
-You can visit the official site of the primer author of ScrapBook (site closed, archive pages: [1](http://web.archive.org/web/20130921151756/http://amb.vis.ne.jp/mozilla/scrapbook/feature1.php?lang=en), [2](http://web.archive.org/web/20130921151756/http://amb.vis.ne.jp/mozilla/scrapbook/feature2.php?lang=en), [3](http://web.archive.org/web/20130921151756/http://amb.vis.ne.jp/mozilla/scrapbook/feature3.php?lang=en), [4](http://web.archive.org/web/20130921153456/http://amb.vis.ne.jp/mozilla/scrapbook/tips.php?lang=en), [5](http://web.archive.org/web/20130921141700/http://amb.vis.ne.jp/mozilla/scrapbook/misc.php?lang=en))
+You can visit the official site of the premier author of ScrapBook (site closed, archive pages: [1](http://web.archive.org/web/20130921151756/http://amb.vis.ne.jp/mozilla/scrapbook/feature1.php?lang=en), [2](http://web.archive.org/web/20130921151756/http://amb.vis.ne.jp/mozilla/scrapbook/feature2.php?lang=en), [3](http://web.archive.org/web/20130921151756/http://amb.vis.ne.jp/mozilla/scrapbook/feature3.php?lang=en), [4](http://web.archive.org/web/20130921153456/http://amb.vis.ne.jp/mozilla/scrapbook/tips.php?lang=en), [5](http://web.archive.org/web/20130921141700/http://amb.vis.ne.jp/mozilla/scrapbook/misc.php?lang=en))
