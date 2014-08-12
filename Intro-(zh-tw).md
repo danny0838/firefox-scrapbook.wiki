@@ -10,6 +10,7 @@ Firefox 附加元件 [ScrapBook X](https://addons.mozilla.org/firefox/addon/scra
 * **編輯擷取資料**：可為擷取網頁加上標示、註解，甚或編輯剪接內容、插入檔案超連結等等
 * **數位筆記**：存入本機檔案、建立筆記頁面，像編輯網頁般編輯筆記內容
 * **輸入與輸出資料**：可將多份資料合併成一份，以便精省資訊或列印輸出；可產生 HTML 樹狀資料表形成剪貼簿靜態網站，供本地或遠端存取；可設定多重剪貼簿，打造多個互不干擾的資料庫；可匯出、匯入資料，供備份保存或與他人交換
+* **附加元件**：ScrapBook 可搭配專屬的附加元件擴充功能，如[這裡](https://github.com/danny0838/firefox-scrapbook/wiki/Addons-(zh-tw))列出的附加元件
 
 ScrapBook X 與 ScrapBook Plus 及 ScrapBook 之差異可參考[這裡](https://github.com/danny0838/firefox-scrapbook/wiki/Diffs-(zh-tw))。
 
