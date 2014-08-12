@@ -1,7 +1,7 @@
 ## 簡介
 Firefox 附加元件 [ScrapBook X](https://addons.mozilla.org/firefox/addon/scrapbook-x/) 是基於 [ScrapBook Plus](https://addons.mozilla.org/firefox/addon/scrapbook-plus/) 的衍生作品，並整合了部分 [ScrapBook](https://addons.mozilla.org/firefox/addon/scrapbook/) 最新版本的特性。
 
-## [特色](https://github.com/danny0838/firefox-scrapbook/wiki/Features-(zh-tw))
+## [功能特色](https://github.com/danny0838/firefox-scrapbook/wiki/Features-(zh-tw))
 * **忠實擷取網頁**：完美擷取瀏覽器呈現畫面，不漏失細部樣式，並自動記錄擷取時間、原始網址等資訊供後續查照
 * **擷取部分內容**：只抓網頁的一部分、不抓圖片影音、不抓樣式、不抓腳本、先編輯再擷取……等多種擷取方式可供使用
 * **大規模擷取**：擷取網頁連結的網頁或檔案、擷取開啟的多個分頁、……等強大的砍站式擷取功能
