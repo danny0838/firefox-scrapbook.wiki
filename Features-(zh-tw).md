@@ -186,7 +186,7 @@ ScrapBook 是以樹狀結構管理擷取資料，可自行建立資料夾、分�
 
 ScrapBook 配有全文搜尋引擎，可用關鍵字詞搜尋擷取資料的任何片段。
 
-<table>
+<table width="100%">
   <colgroup><col width="180"><col></colgroup>
   <tr>
     <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-016.jpg" title="更新快取"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-016.jpg" alt="更新快取" width="150"></a></td>
