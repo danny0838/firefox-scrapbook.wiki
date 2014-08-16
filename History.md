@@ -1,5 +1,11 @@
 # Revision History
 
+### [Scrapbook X 1.12.0a25](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a25.xpi)
+
+- UPDATE: Display folder path separator in the import/export manager.
+- FIXED: A file captured by dropping into ScrapBook is always named "untitled.dat".
+
+
 ### [Scrapbook X 1.12.0a24](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a24.xpi)
 
 - FIXED: Added some locale entries back and fixed some errorneous internal functions for compatibility with addons.

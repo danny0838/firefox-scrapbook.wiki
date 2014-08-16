@@ -1,5 +1,11 @@
 # 版本歷史
 
+### [Scrapbook X 1.12.0a25](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a25.xpi)
+
+- 更動：匯出管理員外部資料夾項目的資料夾路徑現在會以 "/" 分隔。
+- 修正：將檔案拖曳入 ScrapBook 擷取時，檔名總是 "untitled.dat"。
+
+
 ### [Scrapbook X 1.12.0a24](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a24.xpi)
 
 - 修正：加回部分刪除的語系實體並修正數個錯誤的函數，以提高與附加元件的相容性。
