@@ -11,5 +11,8 @@
 ### CopyPageInfo
 [ScrapBook CopyPageInfo](https://github.com/danny0838/firefox-scrapbook-copypageinfo/wiki) 可複製單筆或多 ScrapBook 資料為不同格式。
 
+### File Converter
+[ScrapBook File Converter](https://github.com/danny0838/firefox-scrapbook-converter/wiki) 可將外部資料（.enex、.maff、.html）轉換為 ScrapBook 匯出檔案，方便匯入 ScrapBook。
+
 ### MAF Creator
 [ScrapBook MAF Creator](https://github.com/danny0838/firefox-scrapbook-maf-creator/wiki) 可將 ScrapBook 資料轉存成 .maff 格式，此為開放的壓縮格式，可節省硬碟空間且在各平台均可解壓縮讀取，一般可用 Firefox + [MAF 套件](https://addons.mozilla.org/firefox/addon/mozilla-archive-format) 直接開啟。
