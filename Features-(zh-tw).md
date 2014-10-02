@@ -135,7 +135,7 @@ ScrapBook 的主要操作是從 **ScrapBook 工具列圖示**開始，初安裝�
     <td>
       <strong>重新擷取 2</strong><br>
       如果是多層擷取，除主頁面（index.html）以外，也可以只重新擷取目前瀏覽的頁面。方法是在狀態列選單 > [重新擷取]。<br>
-      （<strong>右擊</strong> ScrapBook 工具列圖示，可開啟 ScrapBook 狀態列選單）
+      （ScrapBook 狀態列選單：<strong>右擊</strong> ScrapBook 工具列圖示開啟；如有安裝 <a href="https://addons.mozilla.org/firefox/addon/status-4-evar/">Status-4-Evar</a> 或在 3.x Firefox 版本，亦可點擊狀態列圖示開啟）
     </td>
   </tr>
 </table>
