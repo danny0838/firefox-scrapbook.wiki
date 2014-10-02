@@ -1,5 +1,20 @@
 # Revision History
 
+### [Scrapbook X 1.12.0a27](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a27.xpi)
+- UPDATE: The status popup is now available via the toolbar button and the status bar icon, in all supported Firefox versions.
+- UPDATE: Removed "SiteMap" and "Open Source URL" buttons from the status popup.
+- UPDATE: Smarter "Auto edit Note Pages".
+- UPDATE: The column order can now be customized in the fulltext search result, import/export manager, and calculate interfaces.
+- UPDATE: Fulltext search result can now be sorted.
+- UPDATE: Added "ID" column to the fulltext search result.
+- UPDATE: Simplified the parameters of the fulltext search URI.
+- UPDATE: Improved some language packs.
+- FIXED: Now can normally use Alt+Q to highlight and Alt+A to add a sticky note.
+- FIXED: The status popup buttons sometimes show wrong status.
+- FIXED: Sometimes the first sorting in several dialogs are incorrect.
+- FIXED: Prevent potential script errors in some situations of the fulltext search result.
+
+
 ### [Scrapbook X 1.12.0a26](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a26.xpi)
 
 - NEW: Added an advanced option "Automatically output tree as HTML when data is changed".
@@ -17,6 +32,7 @@
 - FIXED: Export manager could get an error for items without folder definition in the export directory.
 - FIXED: Repaired some missing entities in the language pack.
 - FIXED: Use a different library for date insertion of the HTML editor to prevent possible conflicts.
+
 
 ### [Scrapbook X 1.12.0a25](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a25.xpi)
 
