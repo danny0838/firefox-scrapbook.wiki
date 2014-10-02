@@ -4,6 +4,7 @@
 - UPDATE: The status popup is now available via the toolbar button and the status bar icon, in all supported Firefox versions.
 - UPDATE: Removed "SiteMap" and "Open Source URL" buttons from the status popup.
 - UPDATE: Smarter "Auto edit Note Pages".
+- UPDATE: The default note page template now automatically writes the default title. (**Delete notex_template.html in the ScrapBook directory to renew**)
 - UPDATE: The column order can now be customized in the fulltext search result, import/export manager, and calculate interfaces.
 - UPDATE: Fulltext search result can now be sorted.
 - UPDATE: Added "ID" column to the fulltext search result.
