@@ -1,5 +1,9 @@
 # Revision History
 
+### [Scrapbook X 1.12.0a28](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a28.xpi)
+- FIXED: HTML editor of note pages is always automatically turned off if the user has viewed a locked note page previously.
+
+
 ### [Scrapbook X 1.12.0a27](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a27.xpi)
 - UPDATE: The status popup is now available via the toolbar button and the status bar icon, in all supported Firefox versions.
 - UPDATE: Removed "SiteMap" and "Open Source URL" buttons from the status popup.

@@ -1,5 +1,9 @@
 # 版本歷史
 
+### [Scrapbook X 1.12.0a28](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a28.xpi)
+- 修正：當使用者檢視了鎖定的筆記頁面，之後瀏覽筆記頁面都不會自動進入編輯模式。
+
+
 ### [Scrapbook X 1.12.0a27](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a27.xpi)
 - 更動：現在在所有支援的 Firefox 版本，狀態列選單皆可從工具列圖示及狀態列叫出。
 - 更動：狀態列選單移除「站台地圖」及「開啟原始網址」按鈕。
