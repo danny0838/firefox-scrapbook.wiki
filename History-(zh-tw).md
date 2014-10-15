@@ -1,5 +1,9 @@
 # 版本歷史
 
+### [Scrapbook X 1.12.0a29](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a29.xpi)
+- 修正：非 UTF-8 編碼的 %xx%xx 形式 URL 會導致擷取錯誤。
+
+
 ### [Scrapbook X 1.12.0a28](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a28.xpi)
 - 修正：當使用者檢視了鎖定的筆記頁面，之後瀏覽筆記頁面都不會自動進入編輯模式。
 

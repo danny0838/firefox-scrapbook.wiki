@@ -1,5 +1,9 @@
 # Revision History
 
+### [Scrapbook X 1.12.0a29](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a29.xpi)
+- FIXED: URLs escaped in the form %xx%xx with non UTF-8 encoding causes an error on capture.
+
+
 ### [Scrapbook X 1.12.0a28](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a28.xpi)
 - FIXED: HTML editor of note pages is always automatically turned off if the user has viewed a locked note page previously.
 
