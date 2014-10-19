@@ -1,5 +1,15 @@
 # 版本歷史
 
+### [Scrapbook X 1.12.0a30](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a30.xpi)
+- 新增：增加擷取選項「字體」以決定是否下載內嵌的字體。
+- 更動：擷取選項「圖片」及「多媒體」改為在不勾選時使用空的圖片／多媒體。新增「不擷取者以連往原址的方式調用」選項，勾選即為舊版的效果（連到原址調用圖片／多媒體）。
+- 更動：擷取頁面時去除多數不被使用的樣式。
+- 更動：不再下載 og:media 之類 meta 定義的資源。
+- 更動：取消 Alt+Q 和 Alt+A 快捷鍵。
+- 更動：調整部分語系文字。
+- 修正：手動匯出 HTML 資料列表後，不會再自動匯出，除非有新的資料更動。
+
+
 ### [Scrapbook X 1.12.0a29](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a29.xpi)
 - 修正：非 UTF-8 編碼的 %xx%xx 形式 URL 會導致擷取錯誤。
 
