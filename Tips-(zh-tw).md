@@ -19,7 +19,7 @@ ScrapBook 一般只會編輯擷取下來的網頁，但其實 ScrapBook 也可�
 就目前所知 Dropbox 和 Google Drive 的公共分享不會主動通知搜尋引擎，只要不主動把連結公開在網路上便沒人知道，可安心使用。
 
 ### 將整本剪貼簿放到手機上
-手機如為 Android 系統，可將 ScrapBook 資料夾放到 Dropbox 或 Google Drive，一樣使用**「工具」→「將資料列表匯出為 HTML」**產生樹狀目錄，然後用 [FolderSync Lite](https://play.google.com/store/apps/details?id=dk.tacit.android.foldersync.lite) 將它同步到手機上，就可以用瀏覽器看了（要使用支援瀏覽本機檔案的瀏覽器，如 [Dolphin Browser](https://play.google.com/store/apps/details?id=mobi.mgeek.TunnyBrowser)）。
+手機如為 Android 系統，可將 ScrapBook 資料夾放到 Dropbox 或 Google Drive，一樣使用**[工具] > [將資料列表匯出為 HTML]**產生樹狀目錄，然後用 [FolderSync Lite](https://play.google.com/store/apps/details?id=dk.tacit.android.foldersync.lite) 將它同步到手機上，就可以用瀏覽器看了（要使用支援瀏覽本機檔案的瀏覽器，如 [Dolphin Browser](https://play.google.com/store/apps/details?id=mobi.mgeek.TunnyBrowser)、[Firefox Android](https://play.google.com/store/apps/details?id=org.mozilla.firefox)，建議後者相容性較佳）。
 
 手機上沒 ScrapBook，有沒有辦法搜尋全文呢？有一個陽春的做法是用 [aGrep](https://play.google.com/store/apps/details?id=jp.sblo.pandora.aGrep) 搜尋 data 資料夾，便可以很快找到關鍵字了。
 
