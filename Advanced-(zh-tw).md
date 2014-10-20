@@ -23,8 +23,7 @@
   <meta charset="UTF-8">
   <title data-sb-obj="title"><%NOTE_TITLE%></title>
 </head>
-<body>
-</body>
+<body><%NOTE_TITLE%></body>
 </html>
 ```
 
