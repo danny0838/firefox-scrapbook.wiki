@@ -1,5 +1,9 @@
 # 版本歷史
 
+### [Scrapbook X 1.12.0a31](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a31.xpi)
+- 修正：勾選「重建樣式表」時不再留下樣式表的 &lt;link> 標籤。
+
+
 ### [Scrapbook X 1.12.0a30](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a30.xpi)
 - 新增：增加擷取選項「字體」以決定是否下載內嵌的字體。
 - 更動：擷取選項「圖片」及「多媒體」改為在不勾選時使用空的圖片／多媒體。新增「不擷取者以連往原址的方式調用」選項，勾選即為舊版的效果（連到原址調用圖片／多媒體）。

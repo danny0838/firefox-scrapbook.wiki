@@ -1,5 +1,9 @@
 # Revision History
 
+### [Scrapbook X 1.12.0a31](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a31.xpi)
+- FIXED: No more leave stylesheet &lt;link> tags when "Reorganize Styles" is checked.
+
+
 ### [Scrapbook X 1.12.0a30](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a30.xpi)
 - NEW: Added capture option "Fonts" to determine whether to download fonts.
 - UPDATE: Redefined capture options "Images" and "Media" to blanking the image/media in the page. Added capture option "Link to source for files not to capture" for the previous behavior.
