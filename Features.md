@@ -134,7 +134,7 @@ Main manipulations starts from **ScrapBook toolbar icon**. It may now show just 
     </td>
     <td>
       <strong>Capture Again 2</strong><br>
-      Status menu > [Capture Again] to re-capture the current web page (that is other than index.html) captured by a deep capture. <br>
+      Status menu > [Capture Again] to re-capture the current web page (that is other than index.html) captured by an in-depth capture. <br>
       (<strong>Right-click</strong> on the ScrapBook toolbar icon to open the status menu)
     </td>
   </tr>
@@ -143,36 +143,36 @@ Main manipulations starts from **ScrapBook toolbar icon**. It may now show just 
 
 ### Capture partial content
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-025.png" title="擷取網頁細節"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-025.png" alt="擷取網頁細節" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-026.png" title="擷取細節視窗"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-026.png" alt="擷取細節視窗" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-025.png" title="Capture Detail"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-025.png" alt="Capture Detail" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-026.png" title="Capture Detail Window"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-026.png" alt="Capture Detail Window" height="150"></a>
 
 ScrapBook supports many capture settings. Generally you can use "capture as" to determine the details.
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-009.jpg" title="編輯後擷取 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-009.jpg" alt="編輯後擷取 1" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-012.jpg" title="編輯後擷取 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-012.jpg" alt="編輯後擷取 2" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-009.jpg" title="Edit Before Capture 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-009.jpg" alt="Edit Before Capture 1" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-012.jpg" title="Edit Before Capture 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-012.jpg" alt="Edit Before Capture 2" height="150"></a>
 
 Click "Edit before capture" on the ScrapBook status menu and you can edit the page prior to capture.
 
 
 ### Extensive capture
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-054.png" title="擷取細節視窗"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-054.png" alt="擷取細節視窗" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/DownloadLinkedFiles.png" title="下載連結"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/DownloadLinkedFiles.png" alt="下載連結" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-054.png" title="Capture Detail Window"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-054.png" alt="Capture Detail Window" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/DownloadLinkedFiles.png" title="Download Linked Files"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/DownloadLinkedFiles.png" alt="Download Linked Files" height="150"></a>
 
-擷取細節中的「下載連結」可將網頁連結的檔案一併下載至本地，例如勾選「音樂 (aac, flac, mp3, ogg, ram, wav, wma)」便會下載含有相應副檔名的超連結檔案。
+[Download Linked Files] enables you to download the files linked by the web page together the web page itself. For example, check [Sound (aac, flac, mp3, ogg, ram, wav, wma)] will download all linked files with the listed extensions together with the web page.
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-055.png" title="擷取細節視窗"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-055.png" alt="擷取細節視窗" height="100"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/InDepthCapture-2.png" title="多層擷取"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/InDepthCapture-2.png" alt="多層擷取" height="100"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/InfoToolbar-3.png" title="開啟資訊工具列"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/InfoToolbar-3.png" alt="開啟資訊工具列" height="100"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/InfoToolbar-4.png" title="進入網站導覽"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/InfoToolbar-4.png" alt="進入網站導覽" height="100"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/SiteMap-2.png" title="網站導覽"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/SiteMap-2.png" alt="網站導覽" height="100"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-055.png" title="Capture Detail Window"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-055.png" alt="Capture Detail Window" height="100"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/InDepthCapture-2.png" title="In-Depth Capture"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/InDepthCapture-2.png" alt="In-Depth Capture" height="100"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/InfoToolbar-3.png" title="Open the Info Toolbar"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/InfoToolbar-3.png" alt="Open the Info Toolbar" height="100"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/InfoToolbar-4.png" title="Enter the Sitemap"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/InfoToolbar-4.png" alt="Enter the Sitemap" height="100"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/SiteMap-2.png" title="Sitemap"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/SiteMap-2.png" alt="Sitemap" height="100"></a>
 
-擷取細節中的「多層擷取」可將網頁連結的網頁也一併擷取下來。多層擷取會自動產生網站導覽地圖列出所有下載至本地的頁面，可在資訊工具列點擊「網站導覽」檢視之；資訊工具列如未顯示，可至 ScrapBook 狀態列選單設定。此外狀態列選單的「顯示連結標記」勾選後會為本地連結加上符號，以便與外部連結明確區隔。
+[In-Depth Capture] enables you to capture the web pages linked by the web page to be captured. A sitemap listing all downloaded web pages is automatically generated and can be viewed by Info Toolbar > [Sitemap]. If the info toolbar is not shown, you can turn if on from the ScrapBook status menu. Additionally, if the [Show Link Indicators] option is checked, local links (usualy the link from a downloaded web page to another downloaded web page) are added a symbol to be identified from external links.
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-027.png" title="擷取多重 URL"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-027.png" alt="擷取多重 URL" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-028.png" title="擷取多重 URL 視窗"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-028.png" alt="擷取多重 URL 視窗" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-027.png" title="Capture Multiple URL"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-027.png" alt="Capture Multiple URL" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-028.png" title="Capture Multiple URL Window"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-028.png" alt="Capture Multiple URL Window" height="150"></a>
 
-可用「擷取多重 URL」功能將多個網頁一一擷取下來，例如目前視窗開啟的所有分頁、網頁中的所有連結等等。
+Use [Capture Multiple URL Window] to subsequently capture multiple web pages, such as all tabs in the current window, all links in a web page, etc.
 
 
 ### Manage data
