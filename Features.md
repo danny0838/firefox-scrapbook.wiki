@@ -58,7 +58,7 @@ Main manipulations starts from **ScrapBook toolbar icon**. It may now show just 
   </tr>
   <tr>
     <td>
-      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureSelection-2.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureSelection-2.png" alt="擷取選取區域 2" width="150"></a>
+      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureSelection-2.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureSelection-2.png" alt="Capture Selected Area 2" width="150"></a>
     </td>
     <td>
       <strong>Capture Selected Area 2</strong><br>
@@ -116,7 +116,7 @@ Main manipulations starts from **ScrapBook toolbar icon**. It may now show just 
     </td>
     <td>
       <strong>Capture as Bookmark</strong><br>
-      Right-click on a web page > [Bookmark with ScrapBook] to save the web page as a ScrapBook bookmark, which records the metadata rather than whole contents. Bookmark items are shown green in the ScrapBook tree for identification. You can use [Capture Again] to capture the complete page from a ScrapBook bookmark.
+      Right-click on a web page > [Bookmark with ScrapBook] to save the web page as a ScrapBook bookmark, which records the metadata rather than the whole contents. Bookmark items are shown green in the ScrapBook tree for better identification. You can use [Capture Again] to capture the complete page from a ScrapBook bookmark.
     </td>
   </tr>
   <tr>
