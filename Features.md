@@ -31,29 +31,29 @@ Main manipulations starts from **ScrapBook toolbar icon**. It may now show just 
   <colgroup><col width="180"><col></colgroup>
   <tr>
     <td>
-      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CapturePage-1.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CapturePage-1.png" alt="擷取網頁 1" width="150"></a>
+      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CapturePage-1.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CapturePage-1.png" alt="Capture Web Page 1" width="150"></a>
     </td>
     <td>
-      <strong>擷取網頁</strong><br>
-      在網頁上右擊 > [擷取網頁] 便能擷取目前網頁。
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CapturePage-2.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CapturePage-2.png" alt="擷取網頁 2" width="150"></a>
-    </td>
-    <td>
-      <strong>擷取網頁 2</strong><br>
-      把網址列圖示拖曳到 ScrapBook 側欄中也能擷取目前網頁。
+      <strong>Capture Web Page</strong><br>
+      Right-click on a web page > [Capture Page] to capture the current web page.
     </td>
   </tr>
   <tr>
     <td>
-      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureSelection-1.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureSelection-1.png" alt="擷取選取區域 1" width="150"></a>
+      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CapturePage-2.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CapturePage-2.png" alt="Capture Web Page 2" width="150"></a>
     </td>
     <td>
-      <strong>擷取選取區域</strong><br>
-      選取想擷取的範圍，在網頁上右擊 > [擷取選取區域] 便可擷取。
+      <strong>Capture Web Page 2</strong><br>
+      Drag the location bar icon to the ScrapBook sidebar to capture the current web page, alternatively.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureSelection-1.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureSelection-1.png" alt="Capture Selected Area 1" width="150"></a>
+    </td>
+    <td>
+      <strong>Capture Selected Area</strong><br>
+      Right-click on the web page > [Capture Selection] to capture the selected area of the current web page.
     </td>
   </tr>
   <tr>
@@ -61,81 +61,81 @@ Main manipulations starts from **ScrapBook toolbar icon**. It may now show just 
       <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureSelection-2.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureSelection-2.png" alt="擷取選取區域 2" width="150"></a>
     </td>
     <td>
-      <strong>擷取選取區域 2</strong><br>
-      把選取內容拖曳到 ScrapBook 側欄中也能擷取該選取區域。
+      <strong>Capture Selected Area 2</strong><br>
+      Drag the selected area to the ScrapBook sidebar to capture the selected area of the web page, alternatively.
     </td>
   </tr>
   <tr>
     <td>
-      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureLink-1.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureLink-1.png" alt="擷取連結頁面 1" width="150"></a>
+      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureLink-1.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureLink-1.png" alt="Capture Linked Web Page 1" width="150"></a>
     </td>
     <td>
-      <strong>擷取連結</strong><br>
-      在超連結上右擊 > [擷取連結] 便能擷取超連結連往的頁面。
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureLink-2.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureLink-2.png" alt="擷取連結頁面 2" width="150"></a>
-    </td>
-    <td>
-      <strong>擷取連結 2</strong><br>
-      把超連結拖曳到 ScrapBook 側欄中也能擷取該連結頁面。
+      <strong>Capture Linked Web Page</strong><br>
+      Right-click on a link > [Capture Link] to capture the web page it links to.
     </td>
   </tr>
   <tr>
     <td>
-      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureFrame.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureFrame.png" alt="擷取頁框" width="150"></a>
+      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureLink-2.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureLink-2.png" alt="Capture Linked Web Page 2" width="150"></a>
     </td>
     <td>
-      <strong>擷取頁框</strong><br>
-      在頁框 (frame) 或內置頁框 (iframe) 中點擊右鍵 > [擷取頁框] 可只擷取該頁框。
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureImage.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureImage.png" alt="擷取圖片" width="150"></a>
-    </td>
-    <td>
-      <strong>擷取圖片</strong><br>
-      將圖片拖曳至 ScrapBook 側欄中，便可擷取。
+      <strong>Capture Linked Web Page 2</strong><br>
+      Drag the link to the ScrapBook sidebar to capture the web page it links to, alternatively.
     </td>
   </tr>
   <tr>
     <td>
-      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-007.jpg"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-007.jpg" alt="擷取檔案" width="150"></a>
+      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureFrame.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureFrame.png" alt="Capture Frame" width="150"></a>
     </td>
     <td>
-      <strong>擷取檔案</strong><br>
-      將檔案拖曳至 ScrapBook 側欄即可將其存入 ScrapBook。
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-015.jpg"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-015.jpg" alt="擷取為書籤" width="150"></a>
-    </td>
-    <td>
-      <strong>擷取為書籤</strong><br>
-      在網頁上右擊 > [加入 ScrapBook 書籤] ，將只記錄原始網址而不儲存內容，書籤項目會呈現為綠色以茲區別。書籤可透過重新擷取，將完整的頁面擷取下來。
+      <strong>Capture Frame</strong><br>
+      Right-click in a frame or inner-frame > [Capture Frame] to capture the frame/inner-frame.
     </td>
   </tr>
   <tr>
     <td>
-      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-053.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-053.png" alt="重新擷取 1" width="150"></a>
+      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureImage.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureImage.png" alt="Capture Image" width="150"></a>
     </td>
     <td>
-      <strong>重新擷取</strong><br>
-      擷取資料後，可以重新擷取並覆蓋目前內容。方法是在側欄資料項目上右擊 > [工具] > [重新擷取]。
+      <strong>Capture Image</strong><br>
+      Drag an image to the ScrapBook sidebar to capture it.
     </td>
   </tr>
   <tr>
     <td>
-      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Recapture-2.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Recapture-2.png" alt="重新擷取 2" width="150"></a>
+      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-007.jpg"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-007.jpg" alt="Capture File" width="150"></a>
     </td>
     <td>
-      <strong>重新擷取 2</strong><br>
-      如果是多層擷取，除主頁面（index.html）以外，也可以只重新擷取目前瀏覽的頁面。方法是在狀態列選單 > [重新擷取]。<br>
-      （<strong>右擊</strong> ScrapBook 工具列圖示，可開啟 ScrapBook 狀態列選單）
+      <strong>Capture File</strong><br>
+      Drag a file from the file explorer to the ScrapBook sidebar to capture it.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-015.jpg"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-015.jpg" alt="Capture as Bookmark" width="150"></a>
+    </td>
+    <td>
+      <strong>Capture as Bookmark</strong><br>
+      Right-click on a web page > [Bookmark with ScrapBook] to save the web page as a ScrapBook bookmark, which records the metadata rather than whole contents. Bookmark items are shown green in the ScrapBook tree for identification. You can use [Capture Again] to capture the complete page from a ScrapBook bookmark.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-053.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-053.png" alt="Capture Again 1" width="150"></a>
+    </td>
+    <td>
+      <strong>Capture Again</strong><br>
+      Right-click on a data item > [Tools] > [Capture Again] to re-capture the data from the source URL and overwrite the current.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Recapture-2.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Recapture-2.png" alt="Capture Again 2" width="150"></a>
+    </td>
+    <td>
+      <strong>Capture Again 2</strong><br>
+      Status menu > [Capture Again] to re-capture the current web page (that is other than index.html) captured by a deep capture. <br>
+      (<strong>Right-click</strong> on the ScrapBook toolbar icon to open the status menu)
     </td>
   </tr>
 </table>
