@@ -1,5 +1,10 @@
 # Revision History
 
+### [Scrapbook X 1.12.0a32](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a32.xpi)
+- FIXED: Several unintuitive behaviors in the sidebar of the "Manage" window concerning switching on and off of the combine or import wizard.
+- UPDATE: Minor code optimizations.
+
+
 ### [Scrapbook X 1.12.0a31](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a31.xpi)
 - FIXED: No more leave stylesheet &lt;link> tags when "Reorganize Styles" is checked.
 
