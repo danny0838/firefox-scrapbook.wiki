@@ -261,7 +261,7 @@ ScrapBook 可用文件合併精靈將多份資料合併成一份，以便精省�
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-062.png" title="匯出資料列表 4"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-062.png" alt="匯出資料列表 4" height="150"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-063.png" title="匯出資料列表 - 行動版"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-063.png" alt="匯出資料列表 - 行動版" height="150"></a>
 
-ScrapBook 可將資料列表匯出成 HTML 檔案，匯出的目錄頁面將放在 ScrapBook 目錄下的 *tree/frame.html* 或 *tree/index.html*，開啟的資料頁面亦可從網址列複製含 hash 值的固定連結。配合[備份及分享整個 ScrapBook 目錄](#備份及分享整個 ScrapBook 目錄)的可將整個 ScrapBook 目錄當作靜態網站使用或分享，例如[用手機瀏覽器瀏覽](http://github.com/danny0838/firefox-scrapbook/wiki/Tips-(zh-tw)#%E9%9B%B2%E7%AB%AF%E8%AE%80%E5%8F%96%E5%89%AA%E8%B2%BC%E7%B0%BF)。
+ScrapBook 可將資料列表匯出成 HTML 檔案，匯出的目錄頁面將放在 ScrapBook 目錄下的 *tree/frame.html* 或 *tree/index.html*，開啟的資料頁面亦可從網址列複製含 hash 值的固定連結。配合 [備份及分享整個 ScrapBook 目錄] 一節便可將整個 ScrapBook 目錄當作靜態網站使用或分享，例如用手機瀏覽器瀏覽。
 
 #### 多重 ScrapBook
 
