@@ -202,7 +202,7 @@ A fulltext engine is equipped on ScrapBook, and searching any keyword wherever i
   </tr>
   <tr>
     <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-020.jpg" title="Exclusive Search"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-020.jpg" alt="Exclusive Search" width="150"></a></td>
-    <td><strong>Minus sign</strong> can be used to exclude a keyword.</td>
+    <td>A <strong>minus sign</strong> can be used to exclude a keyword.</td>
   </tr>
 </table>
 
@@ -223,14 +223,14 @@ Right click > [Manage Folder], and input keyword in the manage window to limit t
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/EditToolbar-2.png" title="Edit Comment"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/EditToolbar-2.png" alt="Edit Comment" height="150"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Highlighter-3.png" title="Edit Data"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Highlighter-3.png" alt="Edit Data" height="150"></a>
 
-ScrapBook 有豐富的編輯功能，可為擷取的資料加上評注、標示、註解等等。
+ScrapBook provides rich edit functions. You can add comments, hightlights, and annotations in the captured data.
 
-* 編輯工具列可直接編輯**標題**及**文件評注**，可點擊 ![展開文件評注欄](https://github.com/danny0838/firefox-scrapbook/wiki/images/edit_comment.png) 將評注欄位放大。
-* **標示工具** ![標示按鈕](https://github.com/danny0838/firefox-scrapbook/wiki/images/edit_highlighter.png) 可為選取內容劃線或加上底色、粗體、底線等樣式變化，以突顯之。
-* **註解工具** ![註解按鈕](https://github.com/danny0838/firefox-scrapbook/wiki/images/edit_annotation.png) 可在網頁中加入訊息，包括行內註腳、固定式自由註解（選取內容後插入）、浮動式自由註解（不選取內容而插入）、增加連結、增加內部連結、增加檔案等等。
-* **橡皮擦工具** ![橡皮擦按鈕](https://github.com/danny0838/firefox-scrapbook/wiki/images/edit_cutter.png) 可用於清除不要的資料或 ScrapBook 加上的標示與註解。
-* **DOM 橡皮擦** ![DOMEraser 按鈕](https://github.com/danny0838/firefox-scrapbook/wiki/images/edit_eraser.png) 可進入互動模式，之後可移動滑鼠選擇網頁中的元素做各種操作，比如左鍵點擊以移除選取元素，右鍵點擊以分離選取元素（將選取元素以外的內容移除），按 W 放大選取範圍，按 N 縮小選取範圍等等，可參見[快捷鍵列表](https://github.com/danny0838/firefox-scrapbook/wiki/Hotkeys-(zh-tw))。
-* **HTML 編輯器** ![HTML 編輯器按鈕](https://github.com/danny0838/firefox-scrapbook/wiki/images/edit_html.png) 可進入編輯模式直接編輯網頁內容，亦提供多種快捷鍵功能如設定粗體、斜體、顏色、段落格式、檢視及修改𠩤始碼等等，可參見[快捷鍵列表](https://github.com/danny0838/firefox-scrapbook/wiki/Hotkeys-(zh-tw))。
+* The **title** and **comment** of a data item can be edited directly in the editor toolbar. Use the ![Expand Comment Area](https://github.com/danny0838/firefox-scrapbook/wiki/images/edit_comment.png) to enlarge the comment editing area.
+* Use the **highlighter tool** ![Highlighter Button](https://github.com/danny0838/firefox-scrapbook/wiki/images/edit_highlighter.png) to add a highlight, bold, underline, or another style for the selected content.
+* Use the **annotation tool** ![Annotation Button](https://github.com/danny0838/firefox-scrapbook/wiki/images/edit_annotation.png) to add information in the web page, such as an inline annotation, a fixed sticky annotation (select something and insert), a floated sticky annotation (select nothing and insert), a link, an inner link, an attached file, etc.
+* Use the **eraser tool** ![Eraser Button](https://github.com/danny0838/firefox-scrapbook/wiki/images/edit_cutter.png) to remove unneeded content or highlights or annotations added via ScrapBook.
+* Use the **DOM eraser** ![DOMEraser Button](https://github.com/danny0838/firefox-scrapbook/wiki/images/edit_eraser.png) to enter an interactive mode, where page elements can be selected and manipulated via the mouse and hotkeys: left click to remove the selected element, right click to isolate the selected element (remove elements other than selected), press W to widen the selected range, press N to narrow the selected range, etc. Head the [hotkey list](https://github.com/danny0838/firefox-scrapbook/wiki/Hotkeys-(zh-tw)) for detail.
+* Use the **HTML editor** ![HTML Editor Button](https://github.com/danny0838/firefox-scrapbook/wiki/images/edit_html.png) to enter the edit mode to edit the web page content directly. Hotkey functions are available, such as bold, italic, color, paragraph foramt, and viewing and editing the source code, etc. Head the [hotkey list](https://github.com/danny0838/firefox-scrapbook/wiki/Hotkeys-(zh-tw)) for detail.
 
 
 ### Take notes
