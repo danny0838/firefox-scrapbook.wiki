@@ -13,7 +13,7 @@ ScrapBook perfectly captures the screen displayed one the browser without losing
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-023.png" title="View item property"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-023.png" alt="View item property" height="150"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-024.png" title="Property window"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-024.png" alt="Property window" height="150"></a>
 
-ScrapBook records the capture time, source url, and so on for later reference. Right-click on the item > [Properties] to view them. Additionally, right-click > [Source url] to head the source url.
+The capture time, source url, and so on are recorded for later reference. Right-click on the item > [Properties] to view them. Additionally, right-click > [Source url] to head the source url.
 
 
 ### Abundant capture methods
