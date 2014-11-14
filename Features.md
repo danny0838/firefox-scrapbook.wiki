@@ -179,7 +179,7 @@ ScrapBook supports many capture settings. Generally [capture as] can be used to 
 
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-029.png" title="Manage Captured Data"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-029.png" alt="Manage Captured Data" height="150"></a>
 
-ScrapBook data is stored and managed via a tree structure. Folders, separators can be created with any title without any char limit. Items can be moved and resorted just as simple as bookmarks.
+ScrapBook data is stored and managed via a tree structure. Folders and separators can be added, using any title and having no char limit. ScrapBook data items can be moved and resorted just as simple as bookmarks.
 
 
 ### Search data
