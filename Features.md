@@ -262,7 +262,7 @@ Use the [Combine Wizard] to combine multiple items into one, for a simplified co
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-062.png" title="Exporting data list 4"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-062.png" alt="Exporting data list 4" height="150"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-063.png" title="Exporting data list 5"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-063.png" alt="Exporting data list 5" height="150"></a>
 
-The full ScrapBook data list can be exported into an HTML file, located at the *tree/frame.html* or *tree/index.html* in the Scrapbook directory. The hash-fixed address of an opened data page can be viewed and copied from the address bar. After exporting the data list, the ScrapBook directory can be regarded as a static website for using and sharing.
+The full ScrapBook data list can be exported into an HTML file, located at the *tree/frame.html* or *tree/index.html* in the Scrapbook directory. The hash-fixed address of an opened data page can be viewed and copied from the address bar. After exporting the data list, the ScrapBook directory can be browsed and shared as a static website.
 
 #### Multiple ScrapBook
 
