@@ -244,35 +244,48 @@ ScrapBook X can create the note pages, which enters HTML editor mode automatical
 Images pasted in a note page are mostly linked to an external url or a temp file on the local disk. [Localize Embedded External Media] can be used to save them in the ScrapBook data folder.
 
 
-### Input and output data
+### Data input and output
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-034.png" title="文件合併精靈 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-034.png" alt="文件合併精靈 1" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-035.png" title="文件合併精靈 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-035.png" alt="文件合併精靈 2" height="150"></a>
+#### Combining pages
 
-ScrapBook 可用文件合併精靈將多份資料合併成一份，以便精省資訊或列印輸出。
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-034.png" title="Combine Wizard 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-034.png" alt="Combine Wizard 1" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-035.png" title="Combine Wizard 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-035.png" alt="Combine Wizard 2" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-061.png" title="Combine Wizard 3"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-061.png" alt="Combine Wizard 3" height="150"></a>
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-036.png" title="匯出資料列表 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-036.png" alt="匯出資料列表 1" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-037.png" title="匯出資料列表 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-037.png" alt="匯出資料列表 2" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-038.png" title="匯出資料列表 3"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-038.png" alt="匯出資料列表 3" height="150"></a>
+Use the combine wizard to combine multiple items into one, to simplify the content or to print better.
 
-ScrapBook 可將資料列表匯出成 HTML 檔案，成為靜態剪貼簿網站。匯出的目錄頁面位址在 ScrapBook 目錄下的 tree/frame.html 或 tree/index.html。
+#### Exporting data list
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-056.png" title="進入偏好設定"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-056.png" alt="進入偏好設定" height="120"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-057.png" title="啟用多重 ScrapBook"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-057.png" alt="啟用多重 ScrapBook" height="120"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-058.png" title="管理多重 ScrapBook"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-058.png" alt="管理多重 ScrapBook" height="120"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-059.png" title="管理多重 ScrapBook 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-059.png" alt="管理多重 ScrapBook 2" height="120"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-036.png" title="Exporting data list 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-036.png" alt="Exporting data list 1" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-037.png" title="Exporting data list 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-037.png" alt="Exporting data list 2" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-038.png" title="Exporting data list 3"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-038.png" alt="Exporting data list 3" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-062.png" title="Exporting data list 4"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-062.png" alt="Exporting data list 4" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-063.png" title="Exporting data list 5"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-063.png" alt="Exporting data list 5" height="150"></a>
 
-[工具] > [設定] 可調整 ScrapBook 的許多設定，其中可在 [組織設定] 分頁設定資料存放目錄，如勾選 [啟用多重 ScrapBook 功能]，可設定使用多個資料庫目錄，啟用後會看到側欄多了一個圖示，點擊之可切換及管理要使用的資料庫。
+ScrapBook data list can be exported into an HTML file, located at the *tree/frame.html* or *tree/index.html* in the Scrapbook directory. The hash-fixed address of an opened data page can be viewed and copied from the address bar. After exporting the data list, the ScrapBook directory can be regarded as a static website for using and sharing.
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-039.png" title="ScrapBook 目錄 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-039.png" alt="ScrapBook 目錄 1" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-040.png" title="ScrapBook 目錄 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-040.png" alt="ScrapBook 目錄 2" height="150"></a>
+#### Multiple ScrapBook
 
-「開啟 ScrapBook 目錄」會開啟目前的 ScrapBook 目錄，可將此目錄備份至其他機器、上傳至網路空間分享給他人，亦可透過 Dropbox 或 Google Drive 等雲端同步服務將此目錄同步或分享至他處。
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-056.png" title="Entering the Preference Setting"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-056.png" alt="Entering the Preference Setting" height="120"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-057.png" title="Activating Multiple ScrapBook"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-057.png" alt="Activating Multiple ScrapBook" height="120"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-058.png" title="Managing Multiple ScrapBook"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-058.png" alt="Managing Multiple ScrapBook" height="120"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-059.png" title="Managing Multiple ScrapBook 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-059.png" alt="Managing Multiple ScrapBook 2" height="120"></a>
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-041.png" title="匯入與匯出 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-041.png" alt="匯入與匯出 1" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-042.png" title="匯入與匯出 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-042.png" alt="匯入與匯出 2" height="150"></a>
+The data store location can be configured at [Tools] > [Options] > [Organize]. A mulpitle-data-folder scheme can be activated via the [Enable Multi-ScrapBook] option. An extra button for switching and managing the data folder(s) to use is added to the sidebar after checking it.
 
-除備份整個 ScrapBook 目錄以外，亦可用「匯入／匯出」精靈將 ScrapBook 資料庫中的資料項目備份到本機，或將本機資料匯入，可利用此功能備份保存或與他人交換資料。
+#### Backing up and sharing the Scrapbook directory
+
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-039.png" title="Scrapbook Directory 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-039.png" alt="Scrapbook Directory 1" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-040.png" title="Scrapbook Directory 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-040.png" alt="Scrapbook Directory 2" height="150"></a>
+
+Use [ScrapBook Directory] to open the current ScrapBook directory, which can be backuped to another machine, be uploaded to a web space for sharing, or be synced or shared to another place via Dropbox, Google Drive, or other cloud syncing service.
+
+#### Importing and exporting data items
+
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-041.png" title="Importing and Exporting 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-041.png" alt="Importing and Exporting 1" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-042.png" title="Importing and Exporting 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-042.png" alt="Importing and Exporting 2" height="150"></a>
+
+Besides backing up the whole ScrapBook directory, the [Import / Export] wizard can be used to backup individual data item to local, or to import from local to ScrapBook, which can be used for backup or exchanging.
 
 
 ### Addons
