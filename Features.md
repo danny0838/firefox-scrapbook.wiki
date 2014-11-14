@@ -235,13 +235,13 @@ ScrapBook provides rich edit functions. You can add comments, hightlights, and a
 
 ### Take notes
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-032.png" title="建立筆記頁面"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-032.png" alt="建立筆記頁面" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-032.png" title="Create a Note Page"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-032.png" alt="Create a Note P" height="150"></a>
 
-ScrapBook X 可建立筆記頁面，筆記頁面會自動進入 HTML 編輯模式，可直接做各種編輯操作。
+ScrapBook X can create the note pages, which enters HTML editor mode automatically, and can be edited directly.
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-033.png" title="存入外部媒體"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-033.png" alt="存入外部媒體" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-033.png" title="Internalize External Media"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-033.png" alt="Internalize External M" height="150"></a>
 
-複製貼上圖片時，通常是連結到外部網址或本機的暫存檔案，如要將這些外連圖片確實儲存進資料庫，可用「將內嵌的外部媒體存入資料目錄」。
+Images pasted in a note page are mostly linked to an external url or a temp file on the local disk. [Localize Embedded External Media] can be used to save them in the ScrapBook data folder.
 
 
 ### Input and output data
