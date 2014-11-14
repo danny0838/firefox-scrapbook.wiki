@@ -25,7 +25,7 @@ ScrapBook provides abundant methods to capture data. Just choose the easiest one
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-048.png" title="Customize the toolbar 3"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-048.png" alt="Customize the toolbar 3" height="120"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-049.png" title="Customize the toolbar 4"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-049.png" alt="Customize the toolbar 4" height="120"></a>
 
-Main manipulations starts from **ScrapBook toolbar icon**. It may now show just after the first install. Customize the Firefox menu to add it.
+Main manipulations starts from **ScrapBook toolbar icon**. Customize the Firefox menu to add it if it's not shown just after the first install.
 
 <table>
   <colgroup><col width="180"><col></colgroup>
@@ -146,12 +146,12 @@ Main manipulations starts from **ScrapBook toolbar icon**. It may now show just 
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-025.png" title="Capture Detail"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-025.png" alt="Capture Detail" height="150"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-026.png" title="Capture Detail Window"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-026.png" alt="Capture Detail Window" height="150"></a>
 
-ScrapBook supports many capture settings. Generally you can use "capture as" to determine the details.
+ScrapBook supports many capture settings. Generally [capture as] can be used to determine the details.
 
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-009.jpg" title="Edit Before Capture 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-009.jpg" alt="Edit Before Capture 1" height="150"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-012.jpg" title="Edit Before Capture 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-012.jpg" alt="Edit Before Capture 2" height="150"></a>
 
-Click "Edit before capture" on the ScrapBook status menu and you can edit the page prior to capture.
+[Edit before capture] in the ScrapBook status menu can be used to edit a page before a capture.
 
 
 ### Extensive capture
@@ -159,7 +159,7 @@ Click "Edit before capture" on the ScrapBook status menu and you can edit the pa
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-054.png" title="Capture Detail Window"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-054.png" alt="Capture Detail Window" height="150"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/DownloadLinkedFiles.png" title="Download Linked Files"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/DownloadLinkedFiles.png" alt="Download Linked Files" height="150"></a>
 
-[Download Linked Files] enables you to download the files linked by the web page together the web page itself. For example, check [Sound (aac, flac, mp3, ogg, ram, wav, wma)] will download all linked files with the listed extensions together with the web page.
+[Download Linked Files] can be used to download the files linked from the web page besides the web page to be captured. For example, checking [Sound (aac, flac, mp3, ogg, ram, wav, wma)] makes all linked files with the extensions listed be downloaded when capturing the web page.
 
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-055.png" title="Capture Detail Window"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-055.png" alt="Capture Detail Window" height="100"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/InDepthCapture-2.png" title="In-Depth Capture"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/InDepthCapture-2.png" alt="In-Depth Capture" height="100"></a>
@@ -172,14 +172,14 @@ Click "Edit before capture" on the ScrapBook status menu and you can edit the pa
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-027.png" title="Capture Multiple URL"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-027.png" alt="Capture Multiple URL" height="150"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-028.png" title="Capture Multiple URL Window"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-028.png" alt="Capture Multiple URL Window" height="150"></a>
 
-Use [Capture Multiple URL Window] to subsequently capture multiple web pages, such as all tabs in the current window, all links in a web page, etc.
+[Capture Multiple URL Window] can be used to subsequently capture multiple web pages, such as all tabs in the current window, all links in a web page, etc.
 
 
 ### Manage data
 
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-029.png" title="Manage Captured Data"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-029.png" alt="Manage Captured Data" height="150"></a>
 
-ScrapBook data is stored and managed as a tree structure. Folders, separators can be created with any title without and char limit. Items can be moved and resorted, as simple as bookmarks.
+ScrapBook data is stored and managed via a tree structure. Folders, separators can be created with any title without any char limit. Items can be moved and resorted just as simple as bookmarks.
 
 
 ### Search data
