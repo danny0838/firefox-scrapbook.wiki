@@ -8,7 +8,7 @@
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-052.png" title="Capture page 3"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-052.png" alt="Capture page 3" height="100"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-022.png" title="Captured page"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-022.png" alt="Captured page" height="100"></a>
 
-ScrapBook perfectly captures the screen displayed one the browser without losing any subtle detail. It also records the capture time and source URL for later reference.
+ScrapBook perfectly captures the screen displayed one the browser without losing any subtle detail.
 
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-023.png" title="View item property"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-023.png" alt="View item property" height="150"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-024.png" title="Property window"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-024.png" alt="Property window" height="150"></a>
@@ -177,51 +177,51 @@ Use [Capture Multiple URL Window] to subsequently capture multiple web pages, su
 
 ### Manage data
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-029.png" title="管理擷取資料"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-029.png" alt="管理擷取資料" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-029.png" title="Manage Captured Data"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-029.png" alt="Manage Captured Data" height="150"></a>
 
-ScrapBook 是以樹狀結構管理擷取資料，可自行建立資料夾、分隔線，可任意修改標題而無檔名的諸多字元限制，亦可任意移動及排序資料項目，就像管理書籤一般輕鬆寫意。
+ScrapBook data is stored and managed as a tree structure. Folders, separators can be created with any title without and char limit. Items can be moved and resorted, as simple as bookmarks.
 
 
 ### Search data
 
-ScrapBook 配有全文搜尋引擎，可用關鍵字詞搜尋擷取資料的任何片段。
+A fulltext engine is equipped on ScrapBook, and searching any keyword wherever in the data is available.
 
 <table>
   <colgroup><col width="180"><col></colgroup>
   <tr>
-    <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-016.jpg" title="更新快取"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-016.jpg" alt="更新快取" width="150"></a></td>
-    <td>全文搜尋前須<strong>更新快取</strong>。</td>
+    <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-016.jpg" title="Update Cache"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-016.jpg" alt="Update Cache" width="150"></a></td>
+    <td>The cache must be updated before a fulltext search is performed.</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-018.jpg" title="全文搜尋"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-018.jpg" alt="全文搜尋" width="150"></a></td>
-    <td>輸入一些關鍵字詞做全文搜尋，以<strong>半形空格</strong>分隔。找到的資料會將各關鍵字詞以不同顏色標示。</td>
+    <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-018.jpg" title="Fulltext Search"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-018.jpg" alt="Fulltext Search" width="150"></a></td>
+    <td>Input keywords separated with a <strong>space</strong> for a fulltext search. Each keyword is marked with a unique color in the found content.</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-019.jpg" title="精確詞搜尋"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-019.jpg" alt="精確詞搜尋" width="150"></a></td>
-    <td>可用<strong>雙引號</strong>分隔以搜尋包含空格的精確字詞。</td>
+    <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-019.jpg" title="Phrase Search"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-019.jpg" alt="Phrase Search" width="150"></a></td>
+    <td>Words enclosed with a pair of <strong>double quote</strong> are considered as a single phrase.</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-020.jpg" title="排除搜尋"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-020.jpg" alt="排除搜尋" width="150"></a></td>
-    <td>可用<strong>負號</strong>排除含有特定關鍵字詞的項目。</td>
+    <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-020.jpg" title="Exclusive Search"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-020.jpg" alt="Exclusive Search" width="150"></a></td>
+    <td><strong>Minus sign</strong> can be used to exclude a keyword.</td>
   </tr>
 </table>
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-030.png" title="過濾搜尋 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-030.png" alt="過濾搜尋 1" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-031.png" title="過濾搜尋 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-031.png" alt="過濾搜尋 2" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-030.png" title="Filter Search 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-030.png" alt="Filter Search 1" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-031.png" title="Filter Search 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-031.png" alt="Filter Search 2" height="150"></a>
 
-除全文搜尋外，亦可用資料的標題、評注、ID、URL等資訊過濾資料。搜尋方法與全文搜尋相似，在文字欄位輸入關鍵字詞並按下 Enter 即可。但過濾搜尋的關鍵字詞是整個輸入字串，並無空格、雙引號、負號等規則。
+Filter search with item title, comment, ID, URL, or so is available besides fulltext search. Input the keyword in the text field, press Enter, and it's done. Though filter search takes the whole input text as the keyword, and the rules of spaces, double quotes, and minus sign are neglected.
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-043.png" title="資料夾搜尋 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-043.png" alt="資料夾搜尋 1" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-044.png" title="資料夾搜尋 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-044.png" alt="資料夾搜尋 2" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-045.png" title="資料夾搜尋 3"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-045.png" alt="資料夾搜尋 3" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-043.png" title="Folder Search 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-043.png" alt="Folder Search 1" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-044.png" title="Folder Search 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-044.png" alt="Folder Search 2" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-045.png" title="Folder Search 3"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-045.png" alt="Folder Search 3" height="150"></a>
 
-右擊資料夾 > [管理資料夾]，然後在管理視窗輸入關鍵字詞搜尋，可限定搜尋範圍於該資料夾及其子資料夾中。
+Right click > [Manage Folder], and input keyword in the manage window to limit the search range in a folder and its subfolders.
 
 
 ### Edit data
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/EditToolbar-2.png" title="編輯評注"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/EditToolbar-2.png" alt="編輯評注" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Highlighter-3.png" title="編輯資料"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Highlighter-3.png" alt="編輯資料" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/EditToolbar-2.png" title="Edit Comment"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/EditToolbar-2.png" alt="Edit Comment" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Highlighter-3.png" title="Edit Data"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Highlighter-3.png" alt="Edit Data" height="150"></a>
 
 ScrapBook 有豐富的編輯功能，可為擷取的資料加上評注、標示、註解等等。
 
