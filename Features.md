@@ -252,7 +252,7 @@ Images pasted in a note page are mostly linked to an external url or a temp file
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-035.png" title="Combine Wizard 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-035.png" alt="Combine Wizard 2" height="150"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-061.png" title="Combine Wizard 3"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-061.png" alt="Combine Wizard 3" height="150"></a>
 
-Use the combine wizard to combine multiple items into one, to simplify the content or to print better.
+Use the [Combine Wizard] to combine multiple items into one, for a simplified contents or a better print.
 
 #### Exporting data list
 
@@ -262,7 +262,7 @@ Use the combine wizard to combine multiple items into one, to simplify the conte
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-062.png" title="Exporting data list 4"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-062.png" alt="Exporting data list 4" height="150"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-063.png" title="Exporting data list 5"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-063.png" alt="Exporting data list 5" height="150"></a>
 
-ScrapBook data list can be exported into an HTML file, located at the *tree/frame.html* or *tree/index.html* in the Scrapbook directory. The hash-fixed address of an opened data page can be viewed and copied from the address bar. After exporting the data list, the ScrapBook directory can be regarded as a static website for using and sharing.
+The full ScrapBook data list can be exported into an HTML file, located at the *tree/frame.html* or *tree/index.html* in the Scrapbook directory. The hash-fixed address of an opened data page can be viewed and copied from the address bar. After exporting the data list, the ScrapBook directory can be regarded as a static website for using and sharing.
 
 #### Multiple ScrapBook
 
