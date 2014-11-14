@@ -237,11 +237,11 @@ ScrapBook provides rich edit functions. You can add comments, hightlights, and a
 
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-032.png" title="Create a Note Page"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-032.png" alt="Create a Note P" height="150"></a>
 
-ScrapBook X can create the note pages, which enters HTML editor mode automatically, and can be edited directly.
+ScrapBook X provides a feature to create note pages, which are web pages that enters HTML editor mode automatically and can be edited directly.
 
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-033.png" title="Internalize External Media"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Screenshot-033.png" alt="Internalize External M" height="150"></a>
 
-Images pasted in a note page are mostly linked to an external url or a temp file on the local disk. [Localize Embedded External Media] can be used to save them in the ScrapBook data folder.
+Images pasted in a note page are mostly linked to an external url or a temp file on the local disk. [Localize Embedded External Media] can be used to save them actually in the ScrapBook data folder.
 
 
 ### Data input and output
