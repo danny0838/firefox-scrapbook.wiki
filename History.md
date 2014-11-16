@@ -1,5 +1,13 @@
 # Revision History
 
+### [Scrapbook X 1.12.0a33](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a33.xpi)
+- FIXED: "Multiple Capture" containing a link different only in hash with the previous one gets a freeze.
+- FIXED: Every capture process containing multiple URLs gets script error messages.
+- FIXED: A frame having no body element in a web page causes a capture error.
+- FIXED: When pages are saving as an encoding other than UTF-8, unsupported chars are now saved HTML-entity-escaped instead of causing an error or incomplete save.
+- UPDATE: Minor code optimizations.
+
+
 ### [Scrapbook X 1.12.0a32](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a32.xpi)
 - FIXED: Several unintuitive behaviors in the sidebar of the "Manage" window concerning switching on and off of the combine or import wizard.
 - UPDATE: Minor code optimizations.

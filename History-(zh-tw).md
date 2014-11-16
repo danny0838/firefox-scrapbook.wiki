@@ -1,5 +1,13 @@
 # 版本歷史
 
+### [Scrapbook X 1.12.0a33](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a33.xpi)
+- 修正：多重擷取若遇 URL 和前一項僅有 hash 不同，會造成作業停滯。
+- 修正：擷取多個 URL（多重擷取和深層擷取）會發生指令錯誤。
+- 修正：網頁的框架頁沒有 body 元素時會造成擷取錯誤。
+- 修正：頁面儲存為非 UTF-8 編碼時，不支援的字元現在會以 HTML 實體跳脫，而不會造成儲存錯誤或不完全。
+- 更動：程式碼微優化。
+
+
 ### [Scrapbook X 1.12.0a32](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a32.xpi)
 - 修正：「管理擷取資料」視窗在開啟及關閉合併或匯出精靈時一些違反直覺的反應。
 - 更新：程式碼微優化。
