@@ -10,7 +10,7 @@
 
 ### [Scrapbook X 1.12.0a32](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a32.xpi)
 - 修正：「管理擷取資料」視窗在開啟及關閉合併或匯出精靈時一些違反直覺的反應。
-- 更新：程式碼微優化。
+- 更動：程式碼微優化。
 
 
 ### [Scrapbook X 1.12.0a31](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a31.xpi)
