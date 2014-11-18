@@ -1,5 +1,12 @@
 # Revision History
 
+### [Scrapbook X 1.12.0a34](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a34.xpi)
+- FIXED: A redundant undo history is created if there is no input for creating or editing an inline or HTML annotation.
+- FIXED: Editor functions still work even if the editor toolbar is closed.
+- UPDATE: A highlight or an inline annotation consisting of multiple HTML elements is edited or removed as an individual unit.
+- UPDATE: Minor code optimizations.
+
+
 ### [Scrapbook X 1.12.0a33](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a33.xpi)
 - FIXED: "Multiple Capture" containing a link different only in hash with the previous one gets a freeze.
 - FIXED: Every capture process containing multiple URLs gets script error messages.
