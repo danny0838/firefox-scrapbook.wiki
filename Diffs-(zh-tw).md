@@ -1,6 +1,6 @@
 ## ScrapBook X 與 ScrapBook Plus 及 ScrapBook 之差異
 
-<table><tr><td>ScrapBook X 1.12.* 目前仍處於 alpha 測試狀態，但已大致穩定，亦修正了不少 1.11 之後發現的問題，即將釋出正式版本，即使您用不到新功能，原則上仍建議使用 1.12.*。舊版 1.11.* 與 ScrapBook (Plus) 的差異列表可參考<a href="https://github.com/danny0838/firefox-scrapbook/wiki/Diffs-1.11-(zh-tw)">這裡</a>。</td></tr></table>
+<table><tr><td>ScrapBook X 1.12.* 目前雖處於 alpha 測試狀態，但已大致穩定，亦修正了不少 1.11 之後發現的問題，即將釋出正式版本，即使您用不到新功能，原則上仍建議使用 1.12.*。舊版 1.11.* 與 ScrapBook (Plus) 的差異列表可參考<a href="https://github.com/danny0838/firefox-scrapbook/wiki/Diffs-1.11-(zh-tw)">這裡</a>。</td></tr></table>
 
 以下簡介 ScrapBook X (1.12.0a35) 與 ScrapBook Plus (1.9.24.40b3) 及 ScrapBook (1.5.11) 之主要差異，未特別提及者皆以上述版本為準。
 
@@ -8,7 +8,7 @@
 
 ScrapBook 在 10 多年前即功能強大且廣受歡迎，但長期下來也累積了不少臭蟲，造成使用上很大的困擾。<u>**ScrapBook X 將除蟲列為第一要務**</u>，還給您應有的 ScrapBook 體驗！
 
-以下為簡要的問題修正列表：
+以下為簡要的問題列表，它們在 ScrapBook X 都修好了！
 
 * 擷取頁面：
   * 某些 HTML 屬性無法正常擷取，如 body、table 等元素的 background、bgcolor、text 屬性。
