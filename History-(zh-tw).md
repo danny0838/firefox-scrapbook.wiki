@@ -1,5 +1,34 @@
 # 版本歷史
 
+### [Scrapbook X 1.12.0a35](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a35.xpi)
+- 新增：增加進階選項「瀏覽擷取過的頁面時，顯示提醒視窗」。
+- 更動：強化 HTML 編輯器，右鍵選單新增編輯指令列表，並更動部分快捷鍵使之更有條理：
+  - 增加「左右對齊」快捷鍵 Alt+/ 
+  - 增加「建立此頁面的備份」快捷鍵 Ctrl+Shift+B，取消「插入檔案或子頁面」對話框的相關功能。
+  - 「清除格式」由 Ctrl+K 改為 Ctrl+M
+  - 「清除連結」由 Ctrl+Shift+K 改為 Ctrl+N
+  - 「放大字級」由 Alt+↑ 改為 Ctrl+↑
+  - 「縮小字級」由 Alt+↓ 改為 Ctrl+↓
+  - 「切換上標」由 Alt+K 改為 Ctrl+K
+  - 「切換下標」由 Alt+J 改為 Ctrl+J
+  - 「插入連結或內部連結」由 Ctrl+L 改為 Ctrl+Shift+L
+  - 「插入檔案或子頁面」由 Alt+I 改為 Ctrl+Shift+F
+  - 「插入水平線」由 Alt+H 改為 Ctrl+Shift+H
+  - 「插入日期」由 Alt+D 改為 Ctrl+Shift+D
+- 更動：強化 DOM 擦子 (原 DOM Eraser)。
+  - 增加幫助 (help) 選單，會在開啟時顯示，可用快捷鍵 'h' 切換。
+  - 增加上色 (colorize) 指令，可用快捷鍵 'c' 操作。
+  - 白底黑字 (black on white) 指令現在也會作用在選取元素的子元素。
+  - 改善使用者界面，尤其是提示文字的樣式和選取框架的操作。
+- 更動：自由註解改版，允許輸入 HTML 內容，改善樣式，且不需 ScrapBook 內部樣式表即可正常顯示。
+- 更動：調整合併頁面和合併檢視的輸出，修正一些可能的漏洞，並使之不需 ScrapBook 內部樣式表即可正常顯示。
+- 更動：取消原來的狀態列選單，整合到工具列按鈕的下拉選單中。
+- 更動：改善主選單按鈕、工具選單按鈕、右鍵選單、編輯工具列按鈕的提示文字和使用者界面。
+- 更動：提醒框的樣式改為 ScrapBook 1.4.0 開始採用的樣式。
+- 更動：修改一般設定選項不再需要重新啟動 Firefox 瀏覽器。
+- 修正：HTML 特殊字元 (&, ", ') 和連續的空格在某些時候可能無法正常呈現，如合併頁面、合併檢視、輸出 HTML 資料列表、及用 HTML 編輯器插入連結或檔案時。
+
+
 ### [Scrapbook X 1.12.0a34](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a34.xpi)
 - 修正：建立或修改行內註腳或 HTML 註解時，若取消輸入，會增加多餘的還原歷史。
 - 修正：關閉編輯工具列後，部分編輯功能並未停止運作。
