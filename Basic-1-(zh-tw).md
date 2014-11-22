@@ -2,8 +2,8 @@
 
 #### 擷取網頁
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CapturePage-1.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CapturePage-1.png" alt="擷取網頁 1" width="200" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CapturePage-2.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CapturePage-2.png" alt="擷取網頁 2" width="200" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/CapturePage-1.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/CapturePage-1.png" alt="擷取網頁 1" width="200" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/CapturePage-2.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/CapturePage-2.png" alt="擷取網頁 2" width="200" height="150"></a>
 
 在網頁上點擊右鍵選 [擷取網頁] 便能擷取目前的網頁。
 
@@ -12,8 +12,8 @@
 
 #### 擷取網頁的一部分
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureSelection-1.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureSelection-1.png" alt="擷取選取區 1" width="200" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureSelection-2.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureSelection-2.png" alt="擷取選取區 2" width="200" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/CaptureSelection-1.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/CaptureSelection-1.png" alt="擷取選取區 1" width="200" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/CaptureSelection-2.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/CaptureSelection-2.png" alt="擷取選取區 2" width="200" height="150"></a>
 
 選取想要擷取的部分，在網頁上點擊右鍵選 [擷取網頁] 便能只儲存選取範圍。
 
@@ -22,8 +22,8 @@
 
 #### 擷取連結的頁面
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureLink-1.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureLink-1.png" alt="擷取連結的頁面 1" width="200" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureLink-2.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureLink-2.png" alt="擷取連結的頁面 2" width="200" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/CaptureLink-1.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/CaptureLink-1.png" alt="擷取連結的頁面 1" width="200" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/CaptureLink-2.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/CaptureLink-2.png" alt="擷取連結的頁面 2" width="200" height="150"></a>
 
 在超連結上點擊右鍵選 [擷取連結] 便能擷取超連結連往的頁面。
 
@@ -36,7 +36,7 @@
   <colgroup><col width="230"><col></colgroup>
   <tr>
     <td>
-      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureFrame.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureFrame.png" alt="擷取頁框" width="200" height="150"></a>
+      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/CaptureFrame.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/CaptureFrame.png" alt="擷取頁框" width="200" height="150"></a>
     </td>
     <td>
       <strong>擷取頁框</strong><br>
@@ -45,7 +45,7 @@
   </tr>
   <tr>
     <td>
-      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureFile.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureFile.png" alt="擷取檔案" width="200" height="150"></a>
+      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/CaptureFile.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/CaptureFile.png" alt="擷取檔案" width="200" height="150"></a>
     </td>
     <td>
       <p>
@@ -60,7 +60,7 @@
   </tr>
   <tr>
     <td>
-      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureImage.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureImage.png" alt="擷取圖片" width="200" height="150"></a>
+      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/CaptureImage.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/CaptureImage.png" alt="擷取圖片" width="200" height="150"></a>
     </td>
     <td>
       <strong>擷取圖片</strong><br>
@@ -69,7 +69,7 @@
   </tr>
   <tr>
     <td>
-      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureHere.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/CaptureHere.png" alt="擷取到特定資料夾" width="200" height="150"></a>
+      <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/CaptureHere.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/CaptureHere.png" alt="擷取到特定資料夾" width="200" height="150"></a>
     </td>
     <td>
       <strong>擷取到特定資料夾</strong><br>
@@ -82,8 +82,8 @@
 
 ### 重新擷取
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Recapture-1.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Recapture-1.png" alt="重新擷取" width="200" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Recapture-2.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Recapture-2.png" alt="重新擷取" width="194" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/Recapture-1.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/Recapture-1.png" alt="重新擷取" width="200" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/Recapture-2.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/Recapture-2.png" alt="重新擷取" width="194" height="150"></a>
 
 擷取資料後，可以重新擷取並覆蓋目前內容。方法是在 ScrapBook 資料項目上點擊右鍵 > [工具] > [重新擷取]。
 
@@ -95,7 +95,7 @@
 
 ### 儲存為 ScrapBook 書籤
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Bookmark.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Bookmark.png" alt="儲存為 ScrapBook 書籤" width="200" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/Bookmark.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/Bookmark.png" alt="儲存為 ScrapBook 書籤" width="200" height="150"></a>
 
 在網頁中點擊右鍵 > [加入 ScrapBook 書籤] 可將網頁以書籤形式儲存，書籤只會記錄網頁的原始 URL ，而不會將內容儲存至本機。ScrapBook 書籤會顯示為綠色，以和一般的擷取項目有所區隔。
 
@@ -104,7 +104,7 @@
 
 ### 擷取選項
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/Detail-2.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/Detail-2.png" alt="擷取設定" width="200" height="301"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/Detail-2.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/Detail-2.png" alt="擷取設定" width="200" height="301"></a>
 
 點擊 [擷取Ｘ設定] 時，會跳出擷取設定的對話框，以便指定詳細的擷取方式。可設定如標題、評注、目的資料夾、具體要擷取的內容等等。
 
@@ -118,15 +118,15 @@
 
 ## 擷取連結的檔案
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/DownloadLinkedFiles.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/DownloadLinkedFiles.png" alt="擷取連結的檔案" width="230" height="250"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/DownloadLinkedFiles.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/DownloadLinkedFiles.png" alt="擷取連結的檔案" width="230" height="250"></a>
 
 擷取選項中的 [下載連結] 可用於將網頁超連結指向的檔案一併下載下來。如圖所示，網頁以超連結連結了兩個 MP3 檔案，如將 **音樂 (mp3, wav, ram, wma)** 選項打勾，便會在擷取網頁時將這兩個 MP3 檔案一併儲存至本機。（如不打勾，兩個超連結只會連到原來的位址）
 
 
 ## 多層擷取
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/InDepthCapture-2.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/InDepthCapture-2.png" alt="多層擷取" width="193" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/SiteMap-2.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/SiteMap-2.png" alt="網站地圖" width="193" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/InDepthCapture-2.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/InDepthCapture-2.png" alt="多層擷取" width="193" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/SiteMap-2.png"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/SiteMap-2.png" alt="網站地圖" width="193" height="150"></a>
 
 擷取選項中的 [多層擷取] 可用於把網頁連結的網頁也一併擷取下來。可輸入過濾條件根據 URL 決定哪些要擷取、哪些不要。
 

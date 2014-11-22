@@ -17,6 +17,6 @@ ScrapBook X 與 ScrapBook Plus 及 ScrapBook 之差異可參考[這裡](https://
 ## 安裝
 從[歷史版本列表](https://github.com/danny0838/firefox-scrapbook/wiki/History-(zh-tw))中下載安裝想要的版本即可。
 
-更進階的，可以從[原始碼版本庫](https://github.com/danny0838/firefox-scrapbook)中選擇任一版本，下載其壓縮包（![download 按鈕](https://github.com/danny0838/firefox-scrapbook/wiki/images/icon_download.jpg)），**將壓縮包之副檔名更改為 .xpi**，再拖曳至 Firefox 中即可安裝。
+更進階的，可以從[原始碼版本庫](https://github.com/danny0838/firefox-scrapbook)中選擇任一版本，下載其壓縮包（![download 按鈕](https://github.com/danny0838/firefox-scrapbook/wiki/images/github/download.jpg)），**將壓縮包之副檔名更改為 .xpi**，再拖曳至 Firefox 中即可安裝。
 
 **如先前有使用 ScrapBook 或 ScrapBook Plus 等附加元件，請將它們全部停用或移除，以避免衝突。**
