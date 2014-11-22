@@ -16,7 +16,7 @@
 1. [版本列表](https://github.com/danny0838/firefox-scrapbook/wiki/History-(zh-tw))
 1. 操作手冊
    1. [功能特色](https://github.com/danny0838/firefox-scrapbook/wiki/Features-(zh-tw))
-   1. [快捷鍵](https://github.com/danny0838/firefox-scrapbook/wiki/Hotkeys-(zh-tw))
+   1. [獨家功能](https://github.com/danny0838/firefox-scrapbook/wiki/Diffs-(zh-tw))
    1. [小技巧](https://github.com/danny0838/firefox-scrapbook/wiki/Tips-(zh-tw))
    1. [附加元件](https://github.com/danny0838/firefox-scrapbook/wiki/Addons-(zh-tw))
    1. [相容性](https://github.com/danny0838/firefox-scrapbook/wiki/Compatibility-(zh-tw))
