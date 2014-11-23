@@ -8,7 +8,7 @@ The following is a simple introduction of the primary differences of ScrapBook X
 
 ### No more annoying bugs
 
-ScrapBook has been powerful and popular since 10 years ago. However, the long-term accumulation of bugs results in a great distress in using it. <u>**Debugging is deemed as the top priority of ScrapBook X**, to give you back what ought to be experienced in scrapbooking!
+ScrapBook has been powerful and popular since 10 years ago. However, the long-term accumulation of bugs results in a great distress in using it. <u>**Debugging is deemed as the top priority of ScrapBook X**</u>, to give you back what ought to be experienced in scrapbooking!
 
 The following is a simple list of issues, which have been repaired in ScrapBook X!
 
@@ -24,7 +24,7 @@ The following is a simple list of issues, which have been repaired in ScrapBook 
   * Multiple dialogs are prompted in a single call of re-capture.
 * Fulltext search:
   * Keywords containing some chars, such as ``#``, ``%``, ``&``, ``*``, ``=``, or ``+``, causes an error of the search engine. (Now they are searched normally.)
-  * A keyword using exclusion and quote rule is mis-recognized as a regular expression. For example, a keyword ``-"1.5"`` excludes pages containing "125".
+  * A keyword using exclusion and quote rule is mis-recognized as a regular expression. For example, a keyword ``-"1.5"`` excludes pages containing ``125``.
   * There is not an adequate notice when there's a syntax error in the regular expression input causing an interruption of the search process.
   * The separator between the "Folder" and the "HTML" (renamed to "File" in ScrapBook X) fields cannot be dragged for adjustment.
   * Frame pages are not indexed properly in certain cases.
