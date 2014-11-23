@@ -1,6 +1,8 @@
 ## ScrapBook X 與 ScrapBook Plus 及 ScrapBook 之差異
 
-<table><tr><td>ScrapBook X 1.12.* 目前雖處於 alpha 測試狀態，但已大致穩定，亦修正了不少 1.11 之後發現的問題，即將釋出正式版本，即使您用不到新功能，原則上仍建議使用 1.12.*。舊版 1.11.* 與 ScrapBook (Plus) 的差異列表可參考<a href="https://github.com/danny0838/firefox-scrapbook/wiki/Diffs-1.11-(zh-tw)">這裡</a>。</td></tr></table>
+<table><tr><td>
+ScrapBook X 1.12.* 目前雖處於 alpha 測試狀態，但已大致穩定，亦修正了不少 1.11 之後發現的問題，即將釋出正式版本，即使您用不到新功能，原則上仍建議使用 1.12.*。舊版 1.11.* 與 ScrapBook (Plus) 的差異列表可參考<a href="https://github.com/danny0838/firefox-scrapbook/wiki/Diffs-1.11-(zh-tw)">這裡</a>。
+</td></tr></table>
 
 以下簡介 ScrapBook X (1.12.0a35) 與 ScrapBook Plus (1.9.24.40b3) 及 ScrapBook (1.5.11) 之主要差異，未特別提及者皆以上述版本為準。
 
