@@ -134,8 +134,7 @@ ScrapBook 的主要操作是從 **ScrapBook 工具列圖示**開始，初安裝�
     </td>
     <td>
       <strong>重新擷取 2</strong><br>
-      如果是多層擷取，除主頁面（index.html）以外，也可以只重新擷取目前瀏覽的頁面。方法是在狀態列選單 > [重新擷取]。<br>
-      （ScrapBook 狀態列選單：<strong>右擊</strong> ScrapBook 工具列圖示開啟；如有安裝 <a href="https://addons.mozilla.org/firefox/addon/status-4-evar/">Status-4-Evar</a> 或在 3.x Firefox 版本，亦可點擊狀態列圖示開啟）
+      如果是多層擷取，除主頁面（index.html）以外，也可以只重新擷取目前瀏覽的頁面。方法是在工具列按鈕下拉選單 > [重新擷取]。<br>
     </td>
   </tr>
 </table>
@@ -151,7 +150,7 @@ ScrapBook 支援多種擷取方式，一般可用「擷取網頁細節」指定�
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/009.jpg" title="編輯後擷取 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/009.jpg" alt="編輯後擷取 1" height="150"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/012.jpg" title="編輯後擷取 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/012.jpg" alt="編輯後擷取 2" height="150"></a>
 
-在 ScrapBook 狀態列選單點擊「編輯後擷取」，可先編輯網頁再擷取。
+在 ScrapBook 工具列按鈕下拉選單點擊「編輯後擷取」，可先編輯網頁再擷取。
 
 
 ### 大規模擷取
@@ -167,7 +166,7 @@ ScrapBook 支援多種擷取方式，一般可用「擷取網頁細節」指定�
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/InfoToolbar-4.png" title="進入網站導覽"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/InfoToolbar-4.png" alt="進入網站導覽" height="100"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/SiteMap-2.png" title="網站導覽"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/gomita/SiteMap-2.png" alt="網站導覽" height="100"></a>
 
-擷取細節中的「多層擷取」可將網頁連結的網頁也一併擷取下來。多層擷取會自動產生網站導覽地圖列出所有下載至本地的頁面，可在資訊工具列點擊「網站導覽」檢視之；資訊工具列如未顯示，可至 ScrapBook 狀態列選單設定。此外狀態列選單的「顯示連結標記」勾選後會為本地連結加上符號，以便與外部連結明確區隔。
+擷取細節中的「多層擷取」可將網頁連結的網頁也一併擷取下來。多層擷取會自動產生網站導覽地圖列出所有下載至本地的頁面，可在資訊工具列點擊「網站導覽」檢視之；資訊工具列如未顯示，可至 ScrapBook 工具列按鈕下拉選單設定。此外工具列按鈕下拉選單的「顯示連結標記」勾選後會為本地連結加上符號，以便與外部連結明確區隔。
 
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/027.png" title="擷取多重 URL"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/027.png" alt="擷取多重 URL" height="150"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/028.png" title="擷取多重 URL 視窗"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/028.png" alt="擷取多重 URL 視窗" height="150"></a>
@@ -228,9 +227,9 @@ ScrapBook 有豐富的編輯功能，可為擷取的資料加上評注、標示�
 * 編輯工具列可直接編輯**標題**及**文件評注**，可點擊 ![展開文件評注欄](https://github.com/danny0838/firefox-scrapbook/wiki/images/icons/edit_comment.png) 將評注欄位放大。
 * **標示工具** ![標示按鈕](https://github.com/danny0838/firefox-scrapbook/wiki/images/icons/edit_highlighter.png) 可為選取內容劃線或加上底色、粗體、底線等樣式變化，以突顯之。
 * **註解工具** ![註解按鈕](https://github.com/danny0838/firefox-scrapbook/wiki/images/icons/edit_annotation.png) 可在網頁中加入訊息，包括行內註腳、固定式自由註解（選取內容後插入）、浮動式自由註解（不選取內容而插入）、增加連結、增加內部連結、增加檔案等等。
-* **橡皮擦工具** ![橡皮擦按鈕](https://github.com/danny0838/firefox-scrapbook/wiki/images/icons/edit_cutter.png) 可用於清除不要的資料或 ScrapBook 加上的標示與註解。
-* **DOM 橡皮擦** ![DOMEraser 按鈕](https://github.com/danny0838/firefox-scrapbook/wiki/images/icons/edit_eraser.png) 可進入互動模式，之後可移動滑鼠選擇網頁中的元素做各種操作，比如左鍵點擊以移除選取元素，右鍵點擊以分離選取元素（將選取元素以外的內容移除），按 W 放大選取範圍，按 N 縮小選取範圍等等，可參見[快捷鍵列表](https://github.com/danny0838/firefox-scrapbook/wiki/Hotkeys-(zh-tw))。
-* **HTML 編輯器** ![HTML 編輯器按鈕](https://github.com/danny0838/firefox-scrapbook/wiki/images/icons/edit_html.png) 可進入編輯模式直接編輯網頁內容，亦提供多種快捷鍵功能如設定粗體、斜體、顏色、段落格式、檢視及修改𠩤始碼等等，可參見[快捷鍵列表](https://github.com/danny0838/firefox-scrapbook/wiki/Hotkeys-(zh-tw))。
+* **擦子工具** ![擦子按鈕](https://github.com/danny0838/firefox-scrapbook/wiki/images/icons/edit_cutter.png) 可用於清除不要的資料或 ScrapBook 加上的標示與註解。
+* **DOM 擦子** ![DOM 擦子按鈕](https://github.com/danny0838/firefox-scrapbook/wiki/images/icons/edit_eraser.png) 可進入互動模式，之後可移動滑鼠選擇網頁中的元素做各種操作，比如左鍵點擊以移除選取元素，右鍵點擊以分離選取元素（將選取元素以外的內容移除），按 + 放大選取範圍，按 - 縮小選取範圍等等。
+* **HTML 編輯器** ![HTML 編輯器按鈕](https://github.com/danny0838/firefox-scrapbook/wiki/images/icons/edit_html.png) 可進入編輯模式直接編輯網頁內容，亦提供多種功能如設定粗體、斜體、顏色、段落格式、檢視及修改原始碼等等，這些功能及其對應的快捷鍵可在右鍵選單中找到。
 
 ### 數位筆記
 
