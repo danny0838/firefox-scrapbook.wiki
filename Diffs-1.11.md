@@ -1,4 +1,4 @@
-## Differences of ScrapBook X 1.11.* with ScrapBook Plus and ScrapBook
+## Differences between ScrapBook X 1.11.* and ScrapBook Plus and ScrapBook
 
 The following is a simple introduction of the main differences of ScrapBook X (1.11.14) with ScrapBook Plus (1.9.24.40b3) and ScrapBook (1.5.9).
 
