@@ -39,3 +39,22 @@
 * ``scrapbook.rdf``：此 ScrapBook 資料庫的資料列表，記錄每一筆資料及其元資料，如 ID、標題、原始位址等等。
   * 可用外部程式編輯，但宜完全關閉 Firefox 後再編輯及儲存，否則 Firefox 可能也會寫入內容，造成衝突。
 * ``sitemap.xsl``：多層擷取後網站導覽所調用的樣式表，可自訂，或刪除令 ScrapBook 自動產生預設內容。
+
+#### 資料項主頁 ``data/<ID>/index.html`` 規格
+* 如資料型態為「筆記」，內容為：
+```html
+<html><head><meta http-equiv="Content-Type" content="text/html;Charset=UTF-8"></head><body><pre>
+<!-- 筆記內容 -->
+</pre></body></html>
+```
+* 如資料型態為「檔案」，內容為 HTML，用 meta refresh 重定向至檔案。
+* 原則上為 HTML 檔案。由於 Firefox 的限制，內容可符合 HTML 4.0 或 HTML 5.0 標準，但不會符合 XHTML 標準。
+* ScrapBook 保留特殊屬性：
+  * ``data-sb-obj``：表示此元素需要 ScrapBook X 特殊處理，目前己定義的類型有：
+    * ``linemarker`` 、 ``inline`` 、 ``annotation`` 、 ``link-url`` 、 ``link-inner`` 、 ``link-file`` 、 ``freenote`` 、 ``sticky`` 、 ``block-comment`` 、 ``title`` 、 ``title-src`` 、 ``stylesheet`` 、 ``stylesheet-temp`` 、 ``todo`` 等等
+    * ``custom``：保留值，可自行寫入（如 HTML 格式化模板），標示該元素為自訂的特殊 ScrapBook 元素，DOM 擦子可將之移除。
+    * ``custom-wrapper``：同上，但用於包覆內部內容，DOM 擦子將此元素移除時會留下內部內容。
+
+#### 筆記模版 ``note_template.html`` 規格
+
+#### 筆記頁面模版 ``notex_template.html`` 規格
