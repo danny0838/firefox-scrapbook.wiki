@@ -50,11 +50,16 @@
 * 如資料型態為「檔案」，內容為 HTML，用 meta refresh 重定向至檔案。
 * 原則上為 HTML 檔案。由於 Firefox 的限制，內容可符合 HTML 4.0 或 HTML 5.0 標準，但不會符合 XHTML 標準。
 * ScrapBook 保留特殊屬性：
-  * ``data-sb-obj``：表示此元素需要 ScrapBook X 特殊處理，目前己定義的類型有：
-    * ``linemarker`` 、 ``inline`` 、 ``annotation`` 、 ``link-url`` 、 ``link-inner`` 、 ``link-file`` 、 ``freenote`` 、 ``sticky`` 、 ``block-comment`` 、 ``title`` 、 ``title-src`` 、 ``stylesheet`` 、 ``stylesheet-temp`` 、 ``todo`` 等等
+  * ``data-sb-obj``：表示此元素需要 ScrapBook X 特殊處理，目前己定義的值有：
+    * ``linemarker`` 、 ``inline`` 、 ``annotation`` 、 ``link-url`` 、 ``link-inner`` 、 ``link-file`` 、 ``freenote`` 、 ``title`` 、 ``title-src`` 、 ``stylesheet`` 、 ``stylesheet-temp`` 、 ``todo`` 等等
+    * ``sticky`` 、 ``block-comment``：舊版定義的值，最新版 ScrapBook X 不會產生這些值，但可讀取。
     * ``custom``：保留值，可自行寫入（如 HTML 格式化模板），標示該元素為自訂的特殊 ScrapBook 元素，DOM 擦子可將之移除。
     * ``custom-wrapper``：同上，但用於包覆內部內容，DOM 擦子將此元素移除時會留下內部內容。
+  * ``data-sb-id``：主要用於 ScrapBook 加上的標示和行內註解，有同樣值的元素會被視為同一組。
 
 #### 筆記模版 ``note_template.html`` 規格
+* ``<%NOTE_TITLE%>``：代入筆記的標題（第一行）。
+* ``<%NOTE_CONTENT%>``：代入筆記的內容（第二行之後）。
 
 #### 筆記頁面模版 ``notex_template.html`` 規格
+
