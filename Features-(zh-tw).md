@@ -25,7 +25,7 @@ ScrapBook 提供多種擷取方式，可選擇最順手的方式操作。
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/048.png" title="自訂工具列 3"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/048.png" alt="自訂工具列 3" height="120"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/049.png" title="自訂工具列 4"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/049.png" alt="自訂工具列 4" height="120"></a>
 
-ScrapBook 的主要操作是從 **ScrapBook 工具列圖示**開始，初安裝時可能不會看到，可自訂 Firefox 選單加入之。
+ScrapBook 的主要操作是從 **ScrapBook 工具列按鈕**開始，初安裝時通常不會看到，可自訂 Firefox 選單加入之。
 
 <table width="100%">
   <colgroup><col width="180"><col></colgroup>
