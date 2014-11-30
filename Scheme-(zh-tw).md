@@ -12,7 +12,10 @@
 ### ScrapBook 目錄
 
 * ``backup``：存放定期備份的資料，供緊急救援使用。例如 ``scrapbook_20141103.rdf`` 為 ``<ScrapBook 目錄>/scrapbook.rdf`` 在 2014/11/03 的備份檔。
-* ``data``：存放擷取資料的目錄。
+* ``data``：存放擷取資料的目錄，以下每筆資料為一個子資料夾，例如 ID 為 ``20140717230909`` 之資料項所對應的目錄即是 ``<ScrapBook 目錄>/data/20140717230909``。
+  * ``index.dat``：此資料項之元資料之副本，使用 ScrapBook 更新資料庫元資料時會同步更新此檔，但外部編輯此檔不會反映在 ScrapBook 中。
+  * ``index.html``：此資料項之入口，例如從 ScrapBook 側欄開啟 ID 為 ``20140717230909`` 之資料項即是開啟 ``<ScrapBook 目錄>/data/20140717230909/index.html``。
+  * ``index.css``：ScrapBook 擷取網頁時會重組樣式表，將原網頁的所有樣式表整合儲存在這裡。
 * ``icon``：存放自訂圖示的目錄，設定自訂圖示時可選擇這裡面的檔案，可含子目錄。
 * ``tree``：[匯出 HTML 資料列表] 產生的檔案會放在這裡。
 * ``cache.rdf``：全文搜尋快取。
@@ -22,5 +25,5 @@
 * ``note.html``：筆記於 HTML 預覽時產生的暫存檔案，供瀏覽器檢視用。
 * ``note_template.html``：筆記的模版，可自行修改，或刪除令 ScrapBook 自動產生預設內容。
 * ``notex_template.html``：筆記頁面的模版，可自行修改，或刪除令 ScrapBook 自動產生預設內容。
-* ``scrapbook.rdf``：此 ScrapBook 的資料列表。
+* ``scrapbook.rdf``：此 ScrapBook 資料庫的資料列表，記錄每一筆資料及其元資料，如 ID、標題、原始位址等等。
 * ``sitemap.xsl``：多層擷取後網站導覽所調用的樣式表，可自行修改，或刪除令 ScrapBook 自動產生預設內容。
