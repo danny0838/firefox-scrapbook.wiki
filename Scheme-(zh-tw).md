@@ -1,4 +1,4 @@
-## ScrapBook X 資料結構
+## ScrapBook X 資料規格
 
 * ``<Firefox 設定檔目錄>``：於 Firefox 主選單 > [說明] > [疑難排解資訊] ，點擊「設定檔目錄」旁的 [開啟資料夾] 即可開啟。對於 Windows 下正常安裝的 Firefox，其預設路徑為 ``%AppData%\Mozilla\Firefox\Profiles\<一串很複雜的編號>``。
 * ``<ScrapBook 設定檔資料夾>``：位於 ``<Firefox 設定檔目錄>/ScrapBook``。是預設的 ScrapBook 目錄，也記錄一些 ScrapBook 目錄的相關資訊。
