@@ -19,5 +19,5 @@
    1. [小技巧](https://github.com/danny0838/firefox-scrapbook/wiki/Tips-(zh-tw))
    1. [附加元件](https://github.com/danny0838/firefox-scrapbook/wiki/Addons-(zh-tw))
    1. [相容性](https://github.com/danny0838/firefox-scrapbook/wiki/Compatibility-(zh-tw))
-   1. [進階功能](https://github.com/danny0838/firefox-scrapbook/wiki/Advanced-(zh-tw))
+   1. [資料規格](https://github.com/danny0838/firefox-scrapbook/wiki/Scheme-(zh-tw))
 1. [參與我們](https://github.com/danny0838/firefox-scrapbook/wiki/Contribute-(zh-tw))
