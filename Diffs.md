@@ -4,7 +4,7 @@
 Although ScrapBook X 1.12.* is in the alpha status, it's quite stable so far, many issues since 1.11 have been fixed, and the standard version is releasing. Even if new features are beyond requirement, 1.12.* is more recommended for using. The list of differences between 1.11.* and ScrapBook (Plus) can be found <a href="https://github.com/danny0838/firefox-scrapbook/wiki/Diffs-1.11">here</a>.
 </td></tr></table>
 
-The following is a simple introduction of the primary differences of ScrapBook X (1.12.0a35) with ScrapBook Plus (1.9.24.40b3) and ScrapBook (1.5.11), if not otherwise specified.
+The following is a simple introduction of the primary differences of ScrapBook X (1.12.0a36) with ScrapBook Plus (1.9.24.40b3) and ScrapBook (1.5.11), if not otherwise specified.
 
 ### No more annoying bugs
 
@@ -43,6 +43,9 @@ The following is a simple list of issues, which have been repaired in ScrapBook 
   * The proper window caption is never provided by the "Before changing the location folder, you should close the window:" error alert.
   * A correct sorting result is not obtained from the initial run and must be obtained by switching repeatedly in the Import/Export Manager, the "Calculate" dialog, and so on.
   * HTML special chars (such as ``&``, ``"``, and ``'``) or consecutive spaces cannot be rendered properly sometimes by the combine page, combined-view, output HTML tree, or so.
+  * Sometimes link indicators are not applied to frame pages, and requires repetitive toggling.
+  * Unable to change the ScrapBook directory path until restarting Firefox if a bad path has been previously used.
+  * Fixed several potential issues related with the UI or data value of the highlight custimization dialog.
 
 ### Powerful editor tools
 
@@ -114,9 +117,10 @@ ScrapBook X improved the user interface, making it more convenient to use.
 * Items added to the sidebar now are placed at a more intuitive place.
 * Each item in the combined view now has its height adjusted by it content.
 * Operations such as move, delete, etc., in the "Manage" window are **no more limited to selecting a single folder**.
+* The item folder path is now displayed in the "Properties" dialog.
+* Folder paths are now separated with a less confusing char.
 * Changed the default choice of deleting item to "No", to decrease a risk of mis-deletion.
 * "Calculate" now checks and lists missing or redundant folders in the data directory.
-* The path of the external data in the Import/Export manager are now separated with ``/``s.
 * Added "Export folder items", which makes each folder be exported like a normal data item, to preserve its information such as data and comment.
 * Removed the status menu and integrated it into the dropdown list in the toolbar button. Removed the "Sitemap" and the "Open Source URL" buttons from it (to prevent a possible misunderstanding and to reduce redundant items, since they are more likely called from elsewhere).
 * The preference dialog can now be resized.
