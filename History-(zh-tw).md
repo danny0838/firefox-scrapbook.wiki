@@ -1,5 +1,17 @@
 # 版本歷史
 
+### [Scrapbook X 1.12.0a36](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a36.xpi)
+- 新增：「文件屬性」對話視窗現在會顯示文件的資料夾路徑。
+- 修正：在自訂工具列視窗中 ScrapBook 工具列按鈕的標示名稱遺失了。
+- 修正：未安裝 ScrapBook 工具列按鈕時，編輯工具列在儲存後將成為無法操作的狀態。
+- 修正：連結標記有時不會套用到框架頁。
+- 修正：DOM 擦子的幫助說明在某些頁面會呈現為不正常的大小。
+- 修正：如先前使用了無效的路徑導致出錯，將無法更改 ScrapBook 目錄的路徑，直到重新啟動 Firefox。
+- 修正：修正自訂標示對話視窗中在使用者界面及資料數值方面的一些潛在問題。
+- 修正：內建模版在第一次使用時可能無法正常作用。
+- 更動：改善「將資料列表匯出為 HTML」的輸出。
+
+
 ### [Scrapbook X 1.12.0a35](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a35.xpi)
 - 新增：增加進階選項「瀏覽擷取過的頁面時，顯示提醒視窗」。
 - 更動：強化 HTML 編輯器，右鍵選單新增編輯指令列表，並更動部分快捷鍵使之更有條理：
