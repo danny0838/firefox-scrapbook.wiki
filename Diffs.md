@@ -4,7 +4,7 @@
 Although ScrapBook X 1.12.* is in the alpha status, it's quite stable so far, many issues since 1.11 have been fixed, and the standard version is releasing. Even if new features are beyond requirement, 1.12.* is more recommended for using. The list of differences between 1.11.* and ScrapBook (Plus) can be found <a href="https://github.com/danny0838/firefox-scrapbook/wiki/Diffs-1.11">here</a>.
 </td></tr></table>
 
-The following is a simple introduction of the primary differences of ScrapBook X (1.12.0a36) with ScrapBook Plus (1.9.24.40b3) and ScrapBook (1.5.11), if not otherwise specified.
+The following is a simple introduction of the primary differences of ScrapBook X (1.12.0a37) with ScrapBook Plus (1.9.24.40b3) and ScrapBook (1.5.11), if not otherwise specified.
 
 ### No more annoying bugs
 
@@ -44,6 +44,7 @@ The following is a simple list of issues, which have been repaired in ScrapBook 
   * A correct sorting result is not obtained from the initial run and must be obtained by switching repeatedly in the Import/Export Manager, the "Calculate" dialog, and so on.
   * HTML special chars (such as ``&``, ``"``, and ``'``) or consecutive spaces cannot be rendered properly sometimes by the combine page, combined-view, output HTML tree, or so.
   * Sometimes link indicators are not applied to frame pages, and requires repetitive toggling.
+  * Fulltext search result is always opened in a new tab if the cache data is small.
   * Unable to change the ScrapBook directory path until restarting Firefox if a bad path has been previously used.
   * Fixed several potential issues related with the UI or data value of the highlight custimization dialog.
 
@@ -103,11 +104,14 @@ ScrapBook X is committed to optimize the data format to fit the international st
 
 ScrapBook X improved the fulltext search engine and the manage interface, making data finding easier.
 
+* **Improved the search syntax of fulltext and filtering search**. Commands like `title:`, `create:`, `re:` are available for a more detailed search condition. A literal double quote inside a double quoted term can be represented with two double quotes.
 * The fulltext search engine now **indexes and searches bookmarks and plain-text-like files**.
 * The fulltext search engine now excludes separators from the search result.
 * The fulltext search result are now sortable.
+* The fulltext search highlighting now works for regular expression terms.
 * Reworked "**List View**", which lists all data items (excluding folders) in the "Manage" window, and can be sorted.
 * ScrapBook X now records the creation and modification dates. It's easy to find "recently added", "recently modified", etc., items by taking the advantages of the new List View and the sorting features.
+* "Output HTML tree" now creates a search page so that searching is available without ScrapBook.
 
 ### User interface is more humane
 
