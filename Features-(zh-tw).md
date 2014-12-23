@@ -193,7 +193,7 @@ ScrapBook 配有全文搜尋引擎，可用關鍵字詞搜尋擷取資料的任�
   </tr>
   <tr>
     <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/018.jpg" title="全文搜尋"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/018.jpg" alt="全文搜尋" width="150"></a></td>
-    <td>輸入一些關鍵字詞做全文搜尋，以半形或全形<strong>空格</strong>分隔。找到的資料會將各關鍵字詞以不同顏色標示。</td>
+    <td>輸入一些關鍵字詞做全文搜尋，以半形或全形<strong>空格</strong>分隔。一般關鍵字詞會在標題、評註、全文中尋找符合的內容，找到的資料會將各關鍵字詞以不同顏色標示。</td>
   </tr>
   <tr>
     <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/019.jpg" title="精確詞搜尋"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/019.jpg" alt="精確詞搜尋" width="150"></a></td>
@@ -202,6 +202,27 @@ ScrapBook 配有全文搜尋引擎，可用關鍵字詞搜尋擷取資料的任�
   <tr>
     <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/020.jpg" title="排除搜尋"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/020.jpg" alt="排除搜尋" width="150"></a></td>
     <td>可用<strong>負號</strong>排除含有特定關鍵字詞的項目。</td>
+  </tr>
+  <tr>
+    <td> </td>
+    <td>可用 <code>指令:關鍵字詞</code> 或 <code>-指令:關鍵字詞</code> 加入或排除特殊的搜尋條件。可用的指令有：
+      <ul>
+        <li><code>id:</code>：項目 ID 包含該關鍵字詞</li>
+        <li><code>type:</code>：項目類型包含該關鍵字詞</li>
+        <li><code>title:</code>：項目標題包含該關鍵字詞</li>
+        <li><code>comment:</code>：項目評註包含該關鍵字詞</li>
+        <li><code>content:</code>：項目全文包含該關鍵字詞</li>
+        <li><code>source:</code>：項目 URL 包含該關鍵字詞</li>
+        <li><code>create:</code>：項目的建立日期在指定的時間範圍內</li>
+        <li><code>modify:</code>：項目的修改日期在指定的時間範圍內</li>
+      </ul>
+        另有一些開關式指令，可加負號表示關閉，可省略關鍵字詞（加了會視作普通的關鍵字詞），例如 <code>re:1.3 2.4 -re:3.5 4.6</code> 表示全文須包含 <code>1.3</code> 、 <code>2.4</code> 兩組規則運算式及 <code>3.5</code> 、 <code>4.6</code> 兩組一般關鍵詞（注意 <code>3.5</code> 是包含而非排除）。可用的指令有：
+      <ul>
+        <li><code>re:</code>：之後的關鍵字詞都當做規則運算式處理。</li>
+        <li><code>mc:</code>：之後的關鍵字詞都會比對大小寫。</li>
+      </ul>
+        時間範圍的格式為 0-14 個數字，後面接負號（可略），後面接 0-14 個數字。省略的部分會自動補 0，唯一例外是後者若完全省略會補 9 表示無限大。例如 <code>create:2014-2015</code> 表示 20140000000000 到 20150000000000 ， <code>create:-201309</code> 表示 00000000000000 到 20130900000000 ， <code>modify:20110825</code> 表示 20110825000000 到 99999999999999 。
+    </td>
   </tr>
 </table>
 
