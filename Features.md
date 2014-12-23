@@ -194,16 +194,36 @@ A fulltext engine is equipped on ScrapBook, and searching any keyword wherever i
   </tr>
   <tr>
     <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/018.jpg" title="Fulltext Search"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/018.jpg" alt="Fulltext Search" width="150"></a></td>
-    <td>Input keywords separated with a <strong>space</strong> for a fulltext search. Each keyword is marked with a unique color in the found content.</td>
+    <td>Input keywords separated with a <strong>space</strong> for a fulltext search (from the title, the comment, and the content text). Each keyword is marked with a unique color in the found content.</td>
   </tr>
   <tr>
     <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/019.jpg" title="Phrase Search"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/019.jpg" alt="Phrase Search" width="150"></a></td>
-    <td>Words enclosed with a pair of <strong>double quote</strong> are considered as a single phrase.</td>
+    <td>Words enclosed with a pair of <strong>double quotes</strong> are considered as a single phrase. If needed, double the double quote for a literal double quote character inside.</td>
   </tr>
   <tr>
     <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/020.jpg" title="Exclusive Search"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/020.jpg" alt="Exclusive Search" width="150"></a></td>
     <td>A <strong>minus sign</strong> can be used to exclude a keyword.</td>
   </tr>
+  <tr>
+    <td> </td>
+    <td>Use a <code>command:keyword</code> or <code>-command:keyword</code> to include or exclude a special search condition. Available commands are:
+      <ul>
+        <li><code>id:</code>: the item ID must include the keyword</li>
+        <li><code>type:</code>: the item type must include the keyword</li>
+        <li><code>title:</code>: the item title must include the keyword</li>
+        <li><code>comment:</code>: the item comment must include the keyword</li>
+        <li><code>content:</code>: the item content must include the keyword</li>
+        <li><code>source:</code>: the item source (URL) must include the keyword</li>
+        <li><code>create:</code>: the item create time must be within the specified date interval</li>
+        <li><code>modify:</code>: the item modify time must be within the specified date interval</li>
+      </ul>
+        There are also switching commands which can be added a minus sign for "switching off", and the keyword is optional (if added, it will be treated as a normal keyword). For example <code>mc:CIA FBI -mc:president announce</code> means that the fulltext must match <code>CIA</code> and <code>FBI</code> case-sensitively, and  <code>president</code> and <code>announce</code> case-insensitively (note that the <code>president</code> is inclusive instead of exclusive). Such commands are:
+      <ul>
+        <li><code>re:</code>: each subsequent keyword is treated as a RegExp</li>
+        <li><code>mc:</code>: each subsequent keyword matches the case</li>
+      </ul>
+        The format of a date interval is 0-14 digits followed by optionally a minus sign followed by 0-14 digits. For example: <code>create:2014-2015</code> means 20140000000000 to 20150000000000, <code>create:-201309</code> means 00000000000000 to 20130900000000, <code>modify:20110825</code> means 20110825000000 to 99999999999999.
+    </td>
 </table>
 
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/030.png" title="Filter Search 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/030.png" alt="Filter Search 1" height="150"></a>
