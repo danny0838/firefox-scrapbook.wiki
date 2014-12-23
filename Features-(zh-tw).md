@@ -193,11 +193,11 @@ ScrapBook 配有全文搜尋引擎，可用關鍵字詞搜尋擷取資料的任�
   </tr>
   <tr>
     <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/018.jpg" title="全文搜尋"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/018.jpg" alt="全文搜尋" width="150"></a></td>
-    <td>輸入一些關鍵字詞做全文搜尋，以<strong>半形空格</strong>分隔。找到的資料會將各關鍵字詞以不同顏色標示。</td>
+    <td>輸入一些關鍵字詞做全文搜尋，以半形或全形<strong>空格</strong>分隔。找到的資料會將各關鍵字詞以不同顏色標示。</td>
   </tr>
   <tr>
     <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/019.jpg" title="精確詞搜尋"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/019.jpg" alt="精確詞搜尋" width="150"></a></td>
-    <td>可用<strong>雙引號</strong>分隔以搜尋包含空格的精確字詞。</td>
+    <td>可用<strong>半形雙引號</strong>表達包含空格的關鍵字詞。如關鍵字詞中有半形雙引號，可用兩個半形雙引號表示。</td>
   </tr>
   <tr>
     <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/020.jpg" title="排除搜尋"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/020.jpg" alt="排除搜尋" width="150"></a></td>
