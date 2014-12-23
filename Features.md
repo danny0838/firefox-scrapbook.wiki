@@ -222,7 +222,7 @@ A fulltext engine is equipped on ScrapBook, and searching any keyword wherever i
         <li><code>re:</code>: each subsequent keyword is treated as a RegExp</li>
         <li><code>mc:</code>: each subsequent keyword matches the case</li>
       </ul>
-        The format of a date interval is 0-14 digits followed by optionally a minus sign followed by 0-14 digits. For example: <code>create:2014-2015</code> means 20140000000000 to 20150000000000, <code>create:-201309</code> means 00000000000000 to 20130900000000, <code>modify:20110825</code> means 20110825000000 to 99999999999999.
+        The format of a date interval is 0-14 digits followed by optionally a minus sign followed by 0-14 digits. Each omitted one is padded with a "0", except that a "9" is padded if the "until" date is totally omitted. For example: <code>create:2014-2015</code> means 20140000000000 to 20150000000000, <code>create:-201309</code> means 00000000000000 to 20130900000000, <code>modify:20110825</code> means 20110825000000 to 99999999999999.
     </td>
 </table>
 
