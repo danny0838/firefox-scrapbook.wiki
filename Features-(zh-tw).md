@@ -216,7 +216,7 @@ ScrapBook 配有全文搜尋引擎，可用關鍵字詞搜尋擷取資料的任�
         <li><code>create:</code>：項目的建立日期在指定的時間範圍內</li>
         <li><code>modify:</code>：項目的修改日期在指定的時間範圍內</li>
       </ul>
-        另有一些開關式指令，可加負號表示關閉，可省略關鍵字詞（加了會視作普通的關鍵字詞），例如 <code>re:1.3 2.4 -re:3.5 4.6</code> 表示全文須包含 <code>1.3</code> 、 <code>2.4</code> 兩組規則運算式及 <code>3.5</code> 、 <code>4.6</code> 兩組一般關鍵詞（注意 <code>3.5</code> 是包含而非排除）。可用的指令有：
+        另有一些開關式指令，可加負號表示關閉，可省略關鍵字詞（加了會視作普通的關鍵字詞），例如 <code>mc:CIA FBI -mc:president announce</code> 表示全文須包含 <code>CIA</code> 、 <code>FBI</code> 兩組區分大小寫的關鍵字詞及 <code>president</code> 、 <code>announce</code> 兩組不分大小寫的關鍵字詞（注意 <code>president</code> 是包含而非排除）。可用的指令有：
       <ul>
         <li><code>re:</code>：之後的關鍵字詞都當做規則運算式處理。</li>
         <li><code>mc:</code>：之後的關鍵字詞都會比對大小寫。</li>
