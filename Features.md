@@ -189,23 +189,23 @@ A fulltext engine is equipped on ScrapBook, and searching any keyword wherever i
 <table>
   <colgroup><col width="180"><col></colgroup>
   <tr>
-    <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/016.jpg" title="Update Cache"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/016.jpg" alt="Update Cache" width="150"></a></td>
+    <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/071.png" title="Update Cache"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/071.png" alt="Update Cache" width="150"></a></td>
     <td>The cache must be updated before a fulltext search is performed.</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/018.jpg" title="Fulltext Search"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/018.jpg" alt="Fulltext Search" width="150"></a></td>
+    <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/072.png" title="Fulltext Search"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/072.png" alt="Fulltext Search" width="150"></a></td>
     <td>Input keywords separated with a <strong>space</strong> for a fulltext search (from the title, the comment, and the content text). Each keyword is marked with a unique color in the found content.</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/019.jpg" title="Phrase Search"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/019.jpg" alt="Phrase Search" width="150"></a></td>
+    <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/073.png" title="Phrase Search"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/073.png" alt="Phrase Search" width="150"></a></td>
     <td>Words enclosed with a pair of <strong>double quotes</strong> are considered as a single phrase. If needed, double the double quote for a literal double quote character inside.</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/020.jpg" title="Exclusive Search"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/020.jpg" alt="Exclusive Search" width="150"></a></td>
+    <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/074.png" title="Exclusive Search"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/074.png" alt="Exclusive Search" width="150"></a></td>
     <td>A <strong>minus sign</strong> can be used to exclude a keyword.</td>
   </tr>
   <tr>
-    <td> </td>
+    <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/075.png" title="Special Search Condition"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/075.png" alt="Special Search Condition" width="150"></a></td>
     <td>Use a <code>command:keyword</code> or <code>-command:keyword</code> to include or exclude a special search condition. Available commands are:
       <ul>
         <li><code>id:</code>: the item ID must include the keyword</li>
@@ -217,12 +217,20 @@ A fulltext engine is equipped on ScrapBook, and searching any keyword wherever i
         <li><code>create:</code>: the item create time must be within the specified date interval</li>
         <li><code>modify:</code>: the item modify time must be within the specified date interval</li>
       </ul>
-        There are also switching commands which can be added a minus sign for "switching off", and the keyword is optional (if added, it will be treated as a normal keyword). For example <code>mc:CIA FBI -mc:president announce</code> means that the fulltext must match <code>CIA</code> and <code>FBI</code> case-sensitively, and  <code>president</code> and <code>announce</code> case-insensitively (note that the <code>president</code> is inclusive instead of exclusive). Such commands are:
+	</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/076.png" title="Switch Commands"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/076.png" alt="Switch Commands" width="150"></a></td>
+    <td>There are also switching commands which can be added a minus sign for "switching off", and the keyword is optional (if added, it will be treated as a normal keyword). For example <code>mc:CIA FBI -mc:president announce</code> means that the fulltext must match <code>CIA</code> and <code>FBI</code> case-sensitively, and  <code>president</code> and <code>announce</code> case-insensitively (note that the <code>president</code> is inclusive instead of exclusive). Such commands are:
       <ul>
         <li><code>re:</code>: each subsequent keyword is treated as a RegExp</li>
         <li><code>mc:</code>: each subsequent keyword matches the case</li>
       </ul>
-        The format of a date interval is 0-14 digits followed by optionally a minus sign followed by 0-14 digits. Each omitted one is padded with a "0", except that "9"s are padded for infinity if the "until" date is totally omitted. For example: <code>create:2014-2015</code> means 20140000000000 to 20150000000000, <code>create:-201309</code> means 00000000000000 to 20130900000000, <code>modify:20110825</code> means 20110825000000 to 99999999999999.
+	</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/077.png" title="Date Interval Search"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/077.png" alt="Date Interval Search" width="150"></a></td>
+    <td>The format of a date interval is 0-14 digits followed by optionally a minus sign followed by 0-14 digits. Each omitted one is padded with a "0", except that "9"s are padded for infinity if the "until" date is totally omitted. For example: <code>create:2014-2015</code> means 20140000000000 to 20150000000000, <code>create:-201309</code> means 00000000000000 to 20130900000000, <code>modify:20110825</code> means 20110825000000 to 99999999999999.
     </td>
 </table>
 
