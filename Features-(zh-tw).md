@@ -237,7 +237,7 @@ ScrapBook 配有全文搜尋引擎，可用關鍵字詞搜尋擷取資料的任�
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/030.png" title="過濾搜尋 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/030.png" alt="過濾搜尋 1" height="150"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/031.png" title="過濾搜尋 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/031.png" alt="過濾搜尋 2" height="150"></a>
 
-除全文搜尋外，亦可用資料的標題、評注、ID、URL等資訊過濾資料。搜尋方法與全文搜尋相似，在文字欄位輸入關鍵字詞並按下 Enter 即可。但過濾搜尋的關鍵字詞是整個輸入字串，並無空格、雙引號、負號等規則。
+除全文搜尋外，亦可用資料的標題、評注、ID、URL等資訊過濾資料。搜尋方法與全文搜尋相似，在文字欄位輸入關鍵字詞並按下 Enter 即可。
 
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/043.png" title="資料夾搜尋 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/043.png" alt="資料夾搜尋 1" height="150"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/044.png" title="資料夾搜尋 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/044.png" alt="資料夾搜尋 2" height="150"></a>
