@@ -1,5 +1,10 @@
 # 版本歷史
 
+### [Scrapbook X 1.12.0a38](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a38.xpi)
+- 修正：篩選搜尋「所有欄位」無法正確運作。
+- 更動：搜尋的 "type:" 指令現在只比對完全相符的名稱，可填入空白關鍵詞，並使用「或」的組合方式。
+- 更動：優化搜尋引擎相關程式碼。
+
 ### [Scrapbook X 1.12.0a37](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a37.xpi)
 - 新增：「將資料列表匯出為 HTML」現在會產生一個搜尋頁面。（**刪除 ScrapBook 目錄下的 tree/output.css 以完整更新**）
 - 更動：擴充全文搜尋及篩選搜尋的語法（以下方括號僅作為說明用）：

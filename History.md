@@ -1,5 +1,11 @@
 # Revision History
 
+### [Scrapbook X 1.12.0a38](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a38.xpi)
+- FIXED: Filtering search with "All" doesn't work as expected.
+- UPDATE: The "type:" command in a search now matches an exact text, allows an empty term, and uses 'or' clause.
+- UPDATE: Optimize the codes about the search engine.
+
+
 ### [Scrapbook X 1.12.0a37](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a37.xpi)
 - NEW: "Output HTML tree" now creates a search page. (**remove tree/output.css from the ScrapBook directory for a complete update**)
 - UPDATE: Extended the syntax for fulltext search and filtering search (following brackets are for representation only):
