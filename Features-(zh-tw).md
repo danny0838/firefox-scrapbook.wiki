@@ -208,11 +208,11 @@ ScrapBook 配有全文搜尋引擎，可用關鍵字詞搜尋擷取資料的任�
     <td>可用 <code>指令:關鍵字詞</code> 或 <code>-指令:關鍵字詞</code> 加入或排除特殊的搜尋條件。可用的指令有：
       <ul>
         <li><code>id:</code>：項目 ID 包含該關鍵字詞</li>
-        <li><code>type:</code>：項目類型包含該關鍵字詞</li>
         <li><code>title:</code>：項目標題包含該關鍵字詞</li>
         <li><code>comment:</code>：項目評註包含該關鍵字詞</li>
         <li><code>content:</code>：項目全文包含該關鍵字詞</li>
         <li><code>source:</code>：項目 URL 包含該關鍵字詞</li>
+        <li><code>type:</code>：項目類型符合指定的名稱（可空白）。多次指定時以「或」的方式組合</li>
         <li><code>create:</code>：項目的建立日期在指定的時間範圍內</li>
         <li><code>modify:</code>：項目的修改日期在指定的時間範圍內</li>
       </ul>

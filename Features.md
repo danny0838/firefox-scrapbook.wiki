@@ -209,11 +209,11 @@ A fulltext engine is equipped on ScrapBook, and searching any keyword wherever i
     <td>Use a <code>command:keyword</code> or <code>-command:keyword</code> to include or exclude a special search condition. Available commands are:
       <ul>
         <li><code>id:</code>: the item ID must include the keyword</li>
-        <li><code>type:</code>: the item type must include the keyword</li>
         <li><code>title:</code>: the item title must include the keyword</li>
         <li><code>comment:</code>: the item comment must include the keyword</li>
         <li><code>content:</code>: the item content must include the keyword</li>
         <li><code>source:</code>: the item source (URL) must include the keyword</li>
+        <li><code>type:</code>: the item type must match the keyword (can be empty). Multiple specifications are combined with "or" clause</li>
         <li><code>create:</code>: the item create time must be within the specified date interval</li>
         <li><code>modify:</code>: the item modify time must be within the specified date interval</li>
       </ul>
