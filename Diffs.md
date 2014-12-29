@@ -4,7 +4,7 @@
 Although ScrapBook X 1.12.* is in the alpha status, it's quite stable so far, many issues since 1.11 have been fixed, and the standard version is releasing. Even if new features are beyond requirement, 1.12.* is more recommended for using. The list of differences between 1.11.* and ScrapBook (Plus) can be found <a href="https://github.com/danny0838/firefox-scrapbook/wiki/Diffs-1.11">here</a>.
 </td></tr></table>
 
-The following is a simple introduction of the primary differences of ScrapBook X (1.12.0a37) with ScrapBook Plus (1.9.24.40b3) and ScrapBook (1.5.11), if not otherwise specified.
+The following is a simple introduction of the primary differences of ScrapBook X (1.12.0a39) with ScrapBook Plus (1.9.24.40b3) and ScrapBook (1.5.11), if not otherwise specified.
 
 ### No more annoying bugs
 
@@ -41,6 +41,7 @@ The following is a simple list of issues, which have been repaired in ScrapBook 
   * The combine wizard, combine-view, or the "Output HTML tree" could result in an error during the output or a chaotic layout when there are special chars (such as ``&``, ``"``, or ``'``) or syntax (such as a double quote pair or a ``-->``) in the titles, links, or stylesheets.
 * Others:
   * The proper window caption is never provided by the "Before changing the location folder, you should close the window:" error alert.
+  * When a filtering search is active, deleting a folder do not delete its descendant items properly. They no longer exist in any folder and will not be cleared until deactivating the filtering search and deleting some other items. (Since the version fixing this issue, items not deleted properly before can be detected and deleted via the "Calaulate" dialog)
   * A correct sorting result is not obtained from the initial run and must be obtained by switching repeatedly in the Import/Export Manager, the "Calculate" dialog, and so on.
   * HTML special chars (such as ``&``, ``"``, and ``'``) or consecutive spaces cannot be rendered properly sometimes by the combine page, combined-view, output HTML tree, or so.
   * Sometimes link indicators are not applied to frame pages, and requires repetitive toggling.
@@ -94,11 +95,13 @@ ScrapBook X is committed to optimize the data format to fit the international st
 * Freenotes and combined pages via the combine wizard are **independent of ScrapBook internal stylesheets** and can be browsed properly in a platform other than Firefox with ScrapBook.
 * Freenotes and combined pages via the combine wizard are **independent of ScrapBook internal stylesheets** and can be browsed properly in a platform other than Firefox with ScrapBook.
 * Minimized the source rewrite during an operation of capture, save, note, combine, export HTML tree, etc., and adjusted the output format to better fit HTML5 standard.
-* Improved the user interface of **Output HTML tree**:
+* Greatly improved the user interface of **Output HTML tree**:
   * Added a button to expand/collapse all items.
-  * Added the links to the source url of all data items.
-  * Added the title of the separators.
+  * Added a link to the source url for each data items.
+  * Every separators now shows its title.
   * A fixed link URL with hash is available for linking to the current browsed page in the framed index.
+  * Added a search page so that simple searching is available without ScrapBook.
+  * Allows customizing the style and the script of the "Output HTML tree" pages via `tree/custom.css` and `tree/custom.js`. Style file renamed to `tree/index.css` from `tree/output.css`, and updates automatically on every output.
 
 ### Data finding is easier
 
@@ -111,7 +114,6 @@ ScrapBook X improved the fulltext search engine and the manage interface, making
 * The fulltext search highlighting now works for regular expression terms.
 * Reworked "**List View**", which lists all data items (excluding folders) in the "Manage" window, and can be sorted.
 * ScrapBook X now records the creation and modification dates. It's easy to find "recently added", "recently modified", etc., items by taking the advantages of the new List View and the sorting features.
-* "Output HTML tree" now creates a search page so that searching is available without ScrapBook.
 
 ### User interface is more humane
 
@@ -124,7 +126,7 @@ ScrapBook X improved the user interface, making it more convenient to use.
 * The item folder path is now displayed in the "Properties" dialog.
 * Folder paths are now separated with a less confusing char.
 * Changed the default choice of deleting item to "No", to decrease a risk of mis-deletion.
-* "Calculate" now checks and lists missing or redundant folders in the data directory.
+* "Calculate" now checks for more problems, such as items with  missing or redundant data directory and items with missing index.html file. Viewing the properties for invalid items is now available.
 * Added "Export folder items", which makes each folder be exported like a normal data item, to preserve its information such as data and comment.
 * Removed the status menu and integrated it into the dropdown list in the toolbar button. Removed the "Sitemap" and the "Open Source URL" buttons from it (to prevent a possible misunderstanding and to reduce redundant items, since they are more likely called from elsewhere).
 * The preference dialog can now be resized.
