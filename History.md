@@ -6,9 +6,9 @@
 - FIXED: The item is not truly removed from the datasource if deleted from the "Calculate" dialog.
 - FIXED: The "Properties" dialog opened by "Calculate" gets an error if the data is changed.
 - FIXED: Some items do not show the correct icon in the "Calculate" dialog.
-- UPDATE: "Output HTML tree" now uses "tree/index.css" instead of "tree/output.css", and updates on every output.
+- UPDATE: "Output HTML tree" now uses `tree/index.css` instead of `tree/output.css`, and updates on every output.
 - UPDATE: Improve the styles of the "Output HTML tree" result, especially for separators.
-- NEW: Allows customizing the style and the script of the "Output HTML tree" pages via "tree/custom.css" and "tree/custom.js".
+- NEW: Allows customizing the style and the script of the "Output HTML tree" pages via `tree/custom.css` and `tree/custom.js`.
 - UPDATE: Custom item properties can now be exported.
 - FIXED: When a filtering search is active, deleting a folder do not delete its descendant items properly. They no longer exist in any folder, and are not cleared until deactivating the filtering search and deleting some other items. (Since this version, items not deleted properly before can be detected and deleted via the "Calaulate" dialog)
 - FIXED: "Insert or Edit Source" of the HTML Editor could get a wrong code range in Firefox < 11.0.
