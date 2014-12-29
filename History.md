@@ -1,5 +1,21 @@
 # Revision History
 
+### [Scrapbook X 1.12.0a39](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a39.xpi)
+- NEW: "Calculate" dialog now checks for items with missing index.html, items not reside in any folder, and directories with invalid name.
+- UPDATE: "Calculate" dialog now allows viewing properties for invalid items.
+- FIXED: The item is not truly removed from the datasource if deleted from the "Calculate" dialog.
+- FIXED: The "Properties" dialog opened by "Calculate" gets an error if the data is changed.
+- FIXED: Some items do not show the correct icon.
+- UPDATE: "Output HTML tree" now uses "tree/index.css" instead of "tree/output.css", and updates on every output.
+- UPDATE: Improve the styles of the "Output HTML tree" result, especially for separators.
+- NEW: Allows customizing the style and the script of the "Output HTML tree" pages via "tree/custom.css" and "tree/custom.js".
+- UPDATE: Custom item properties can now be exported.
+- FIXED: Items in a folder are not deleted properly when deleting with a filtering search active.
+- FIXED: "Insert or Edit Source" of the HTML Editor could get a wrong code range in Firefox < 11.0.
+- FIXED: Possible init error in some older Firefox versions.
+- UPDATE: Optimized the internal codes, especially improved the performance of deleting items.
+
+
 ### [Scrapbook X 1.12.0a38](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a38.xpi)
 - FIXED: Filtering search with "All" doesn't work as expected.
 - UPDATE: The "type:" command in a search now matches an exact text, allows an empty term, and uses 'or' clause.

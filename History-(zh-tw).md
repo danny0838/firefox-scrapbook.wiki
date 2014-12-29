@@ -1,9 +1,26 @@
 # 版本歷史
 
+### [Scrapbook X 1.12.0a39](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a39.xpi)
+- 新增：「計筫資料容量」現在也會檢查遺失 index.html 的項目、未存在於資料夾中的項目、以及不具正確 ID 名稱的資料夾。
+- 更動：「計筫資料容量」現在可以檢視無效項目的屬性。
+- 修正：「計筫資料容量」刪除項目時，不會從資料源中移除。
+- 修正：「計筫資料容量」開啟的「屬性」視窗如有更改資料會在儲存時出錯。
+- 修正：「計筫資料容量」有些項目的圖示無法正常顯示。
+- 更動：「將資料列表匯出為 HTML」匯出資料的樣式表從 `tree/output.css` 更名為 `tree/index.css`，且每次匯出時都會覆寫。
+- 更動：改善「將資料列表匯出為 HTML」的輸出樣式，尤其是分隔線的呈現。
+- 新增：「將資料列表匯出為 HTML」匯出頁面現在可使用 `tree/custom.css` 和 `tree/custom.js` 自訂樣式與腳本。
+- 更動：自訂的項目屬性現在能匯出了。
+- 修正：有篩選搜尋時刪除資料夾，其下的項目無法正常刪除。
+- 修正：在 Firefox < 11.0 版本，HTML 編輯器的「插入或編輯原始碼」可能會取到錯誤的程式碼範圍。
+- 修正：在某些舊版 Firefox ，載入頁面時的初始化設定會出錯。
+- 更動：優化內部程式碼，尤其是提升刪除資料項目的效能。
+
+
 ### [Scrapbook X 1.12.0a38](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a38.xpi)
 - 修正：篩選搜尋「所有欄位」無法正確運作。
 - 更動：搜尋的 "type:" 指令現在只比對完全相符的名稱，可填入空白關鍵詞，並使用「或」的組合方式。
 - 更動：優化搜尋引擎相關程式碼。
+
 
 ### [Scrapbook X 1.12.0a37](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a37.xpi)
 - 新增：「將資料列表匯出為 HTML」現在會產生一個搜尋頁面。（**刪除 ScrapBook 目錄下的 tree/output.css 以完整更新**）
