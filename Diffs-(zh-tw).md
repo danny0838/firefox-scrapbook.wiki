@@ -137,4 +137,4 @@ ScrapBook X 調整了一些操作介面的行為，用起來更舒服。
 * 進階設定增加「更動資料時，自動將資料列表匯出為 HTML」，勾選後每當資料庫有變動，就會在關閉 ScrapBook 時自動匯出 HTML 資料列表。
 
 ### 其他變動
-* 偏好設定從原先的 "scrapbook" 移動至 "extensions.scrapbook" 空間，以符合 Firefox 標準規範。
+* 偏好設定從原先的 `scrapbook` 移動至 `extensions.scrapbook` 空間，以符合 Firefox 標準規範。
