@@ -1,5 +1,16 @@
 # 版本歷史
 
+### [Scrapbook X 1.12.0a40](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a40.xpi)
+- 更動：現在可用 "sort:" 和 "-sort:" 指令排序搜尋結果。
+- 更動：「將資料列表匯出為 HTML」匯出之搜尋頁面現在使用跨平台支援性較佳的符號作為項目符號。
+- 修正：「將資料列表匯出為 HTML」匯出之搜尋頁面的資料項的路徑若含有特殊字元（如「#」）會導致超連結不正確。
+- 更動：「計筫資料容量」現在可以刪除正常的資料項。
+- 修正：「計筫資料容量」的項目若無資料目錄，則無法正常刪除。
+- 修正：若資料項的 ID 不存在，檢視資料目錄時不再發生錯誤。
+- 修正：有時 RDF 資料源檔案不會在更動資料項時更新，直至關閉 Firefox。
+- 更動：優化內部程式碼，尤其是提升排序全文搜尋結果的效能。
+
+
 ### [Scrapbook X 1.12.0a39](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a39.xpi)
 - 新增：「計筫資料容量」現在也會檢查遺失 index.html 的項目、未存在於資料夾中的項目、以及不具正確 ID 名稱的資料夾。
 - 更動：「計筫資料容量」現在可以檢視無效項目的屬性。
