@@ -1,5 +1,9 @@
 # Revision History
 
+### [Scrapbook X 1.12.0a41](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a41.xpi)
+- FIXED: Calculate and Export dialogs don't work correctly.
+
+
 ### [Scrapbook X 1.12.0a40](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a40.xpi)
 - UPDATE: Searches can now use "sort:" or "-sort:" command to sort the results.
 - UPDATE: The search page of "Output HTML tree" now uses a symbol that is wider supported as the item bullet.

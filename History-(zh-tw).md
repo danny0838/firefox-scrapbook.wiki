@@ -1,5 +1,8 @@
 # 版本歷史
 
+### [Scrapbook X 1.12.0a41](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a41.xpi)
+- 修正：「計筫資料容量」和「匯出匯入管理員」無法正常運作。
+
 ### [Scrapbook X 1.12.0a40](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a40.xpi)
 - 更動：現在可用 "sort:" 和 "-sort:" 指令排序搜尋結果。
 - 更動：「將資料列表匯出為 HTML」匯出之搜尋頁面現在使用跨平台支援性較佳的符號作為項目符號。
