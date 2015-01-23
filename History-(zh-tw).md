@@ -1,5 +1,9 @@
 # 版本歷史
 
+### [Scrapbook X 1.12.0a43](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a43.xpi)
+- 更動：解決 Firefox >= 36.0 在擷取時無法下載檔案的相容性問題。
+
+
 ### [Scrapbook X 1.12.0a42](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a42.xpi)
 - 修正：連結擷取或深層擷取程序遇到對 HEAD 請求不傳回 Location 指令而對 GET 請求會傳回的頁面會停住。
 - 修正：連結擷取或深層擷取程序有時會擷取到未載入完全的內容。
