@@ -1,7 +1,16 @@
 # 版本歷史
 
+### [Scrapbook X 1.12.0a42](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a42.xpi)
+- 修正：連結擷取或深層擷取程序遇到對 HEAD 請求不傳回 Location 指令而對 GET 請求會傳回的頁面會停住。
+- 修正：連結擷取或深層擷取程序有時會擷取到未載入完全的內容。
+- 修正：連結擷取或深層擷取程序遇到本地非 HTML 檔案的連結時會停住。
+- 修正：連結擷取或深層擷取程序遇到重定向至非 HTML 檔案的連結會擷取到錯誤內容。
+- 修正：擷取本地檔案完成時，不會觸動通知。
+
+
 ### [Scrapbook X 1.12.0a41](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a41.xpi)
 - 修正：「計筫資料容量」和「匯出匯入管理員」無法正常運作。
+
 
 ### [Scrapbook X 1.12.0a40](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a40.xpi)
 - 更動：現在可用 "sort:" 和 "-sort:" 指令排序搜尋結果。

@@ -1,5 +1,13 @@
 # Revision History
 
+### [Scrapbook X 1.12.0a42](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a42.xpi)
+- FIXED: A link capture or an indepth capture process might freeze on a web page whose response header has no "Location" instruction to a HEAD request and has to a GET request.
+- FIXED: A link capture or indepth capture process sometimes gets an incomplete content.
+- FIXED: A link capture or indepth capture process freezes on a link targeting to a local non-HTML file.
+- FIXED: A link capture or indepth capture process for a non-HTML file gets the wrong result if the link is redirected.
+- FIXED: No notification is fired when a capture process of a local file is complete.
+
+
 ### [Scrapbook X 1.12.0a41](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a41.xpi)
 - FIXED: Calculate and Export dialogs don't work correctly.
 
