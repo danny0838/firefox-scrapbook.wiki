@@ -1,5 +1,9 @@
 # Revision History
 
+### [Scrapbook X 1.12.0a44](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a44.xpi)
+- FIXED: Style rules for the HTML element are missing in a capture whose "Reorganize Styles" option is enabled.
+
+
 ### [Scrapbook X 1.12.0a43](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a43.xpi)
 - UPDATE: Resolved a compatibility issue that files cannot be downloaded during a capture process in Firefox >= 36.0.
 

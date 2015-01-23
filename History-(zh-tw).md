@@ -1,5 +1,9 @@
 # 版本歷史
 
+### [Scrapbook X 1.12.0a44](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a44.xpi)
+- 修正：勾選「重組樣式表」時，HTML 元素的樣式值會在擷取網頁時遺失。
+
+
 ### [Scrapbook X 1.12.0a43](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a43.xpi)
 - 更動：解決 Firefox >= 36.0 在擷取時無法下載檔案的相容性問題。
 
