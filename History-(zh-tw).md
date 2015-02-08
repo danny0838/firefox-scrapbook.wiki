@@ -1,5 +1,12 @@
 # 版本歷史
 
+### [Scrapbook X 1.12.0a46](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a46.xpi)
+- 修正：合併精靈在預覽頁面按下上一頁後無法正常運作。
+- 更動：調整合併精靈輸出的 HTML 的 "position" 樣式屬性設定。
+- 更動：「將資料列表匯出為 HTML」匯出之搜尋頁面的腳本現在會儲存到 `tree/search.js`。
+- 更動：優化內部程式碼。
+
+
 ### [Scrapbook X 1.12.0a45](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a45.xpi)
 - 修正：全文搜尋結果的關鍵字詞不會上色。
 

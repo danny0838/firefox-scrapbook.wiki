@@ -1,5 +1,12 @@
 # Revision History
 
+### [Scrapbook X 1.12.0a46](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a46.xpi)
+- FIXED: The combine wizard doesn't work properly if the user goes back from the preview page.
+- UPDATE: Adjusted the "position" style definition of the output HTML for the combine wizard.
+- UPDATE: Scripts for the search page of "Output HTML tree" are now saved to `tree/search.js`.
+- UPDATE: Optimized the internal codes.
+
+
 ### [Scrapbook X 1.12.0a45](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a45.xpi)
 - FIXED: Keywords are not highlighted in the fulltext search result.
 
