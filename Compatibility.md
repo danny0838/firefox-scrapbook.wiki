@@ -13,9 +13,9 @@ Generally speaking, data of new revision can be browsed normally in the old revi
 - Data items with sub folders cannot be deleted or calculated normally.
 
 ### Item property changes
-Some items are extended in ScrapBook X and are not existed in the old revisions. Known compatible conditions are as below:
-- Data in an old revision can be imported to a new revision. It is suggested that "import as latest ScrapBook X format" be checked when you are importing to a new revision so that some data are automatically added.
-- Data in a new revision can be imported to an old revision, but non-supported properties are missing; since Scrapbook X 1.12.0a5, non-supported properties are imported but are missing on exporting; since Scrapbook X 1.12.0a47, non-supported properties are imported and exported correctly.
+Some item properties are newly-added in ScrapBook X and do not exist in the old revisions. Known compatible conditions are as below:
+- Items in an old revision can be imported to a new revision. It is suggested that "import as latest ScrapBook X format" be checked when you are importing to a new revision so that item properties are automatically added.
+- Items in a new revision can be imported into an old revision, with non-supported properties missing. Since Scrapbook X 1.12.0a5, non-supported properties are imported but are missing on exporting. Since Scrapbook X 1.12.0a47, non-supported properties are imported, exported, and otherwise handled correctly.
 
 ### Fulltext cache changes
 ScrapBook X has changed the format of fulltext cache, which is incompatible with the old revisions. You have to update the fulltext cache before performing a fulltext search when shifting the revision to make it work normally.
