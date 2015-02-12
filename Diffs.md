@@ -4,7 +4,7 @@
 Although ScrapBook X 1.12.* is in the alpha status, it's quite stable so far, many issues since 1.11 have been fixed, and the standard version is releasing. Even if new features are beyond requirement, 1.12.* is more recommended for using. The list of differences between 1.11.* and ScrapBook (Plus) can be found <a href="https://github.com/danny0838/firefox-scrapbook/wiki/Diffs-1.11">here</a>.
 </td></tr></table>
 
-The following is a simple introduction of the primary differences of ScrapBook X (1.12.0a39) with ScrapBook Plus (1.9.24.40b3) and ScrapBook (1.5.11), if not otherwise specified.
+The following is a simple introduction of the primary differences of ScrapBook X (1.12.0a47) with ScrapBook Plus (1.9.24.40b3) and ScrapBook (1.5.11), if not otherwise specified.
 
 ### No more annoying bugs
 
@@ -17,6 +17,7 @@ The following is a simple list of issues, which have been repaired in ScrapBook 
   * Some CSS styles cannot be captured correctly, such as a style value containing "content:" or a data URI scheme.
   * The order of the frame pages (frame, iframe) are frequently messed up after captured.
   * The title of the data item is incorrect when a web page on the local device is captured (ScrapBook).
+  * Capture selection gets malformed result if `<pre>` tags are involved.
   * "All Links in the Selection", "All Open Tabs in the Window", and "All Local HTMLs in a Directory" do not work as expected in a multiple capture (ScrapBook Plus).
   * Some HTTP error codes, such as 400, 401, 402, and 502, cannot be recognized in an in-depth/multiple capture, which causes an error.
   * "ScrapBook" instead of the webpage title is always shown in the title field in an in-depth/multiple capture (ScrapBook Plus).
@@ -81,8 +82,8 @@ Besides, some functions useful for knowledge management are added:
 ScrapBook X is committed to optimize the data format to fit the international standard, to have the best compatibility, and to be accessed on any platform.
 
 * More capture detail options:
-  * Added a checkbox to determine whether media or fonts be downloaded.
-  * Add an option "Link to source for those not to capture": which makes the images, medias, or fonts be embedded and linked to the source rather than be removed if not checked for download.
+  * Added options to determine whether to download media, fonts, or frames.
+  * Added an option "Link to source for those not to capture": which makes the element of images, medias, fonts, or frames be embedded and linked to the source rather than be removed if not checked for downloading.
   * Added an option "Reorganize Styles": which makes the inline, internal, and external stylesheets of the page be saved as original.
   * Added an option "Save with UTF-8 encoding": which, when unchecked, makes the web page be saved using the original encoding.
   * Added an option "Capture as HTML": which captures plain text files, image files, XML files transformed to HTML via an XSLT, etc., be captured as HTML format, for latter editing and taking notes.
@@ -131,6 +132,7 @@ ScrapBook X improved the user interface, making it more convenient to use.
 * Removed the status menu and integrated it into the dropdown list in the toolbar button. Removed the "Sitemap" and the "Open Source URL" buttons from it (to prevent a possible misunderstanding and to reduce redundant items, since they are more likely called from elsewhere).
 * The preference dialog can now be resized.
 * The item property dialog now allows changing the charset. You can change it to match the data content if it's not UTF-8 encoded (more likely happens on txt files), to make sure that the fulltext search engine work correctly for it.
+* Added an option "Group by Type" to the "Sort" dialog.
 * Added an advanced preference "Show notification on browsing a page having been captured", which makes ScrapBook to prompt an alert if you are browsing a web page that is already captured.
 * Added an advanced preference "Automatically output tree as HTML when data is changed", which makes ScrapBook to output the HTML tree on closing the datasource if there's a change in the database.
 
