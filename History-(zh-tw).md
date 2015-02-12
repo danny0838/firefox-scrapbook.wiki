@@ -1,5 +1,19 @@
 # 版本歷史
 
+### [Scrapbook X 1.12.0a47](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a47.xpi)
+- 修正：由傳統 `<frame>` 組成的頁面無法正確擷取。
+- 修正：由 XML + XSLT 製成的頁面有時無法正確擷取為 HTML。
+- 修正：若頁面含有 `<pre>` 或相似標籤，擷取選取範圍會得到異常結果。
+- 修正：複製資料項導致未支援的屬性遺失。
+- 更動：增加擷取選項「頁框」以決定是否下載頁框。
+- 更動：調整資料樹的右鍵選單，尤其是選取多個資料項時。
+- 更動：排序對話視窗增加「依型態分組」的選項。
+- 更動：筆記頁面現在會於排序時自成一組。
+- 更動：「擷取細節」及「匯入/匯出」對話視窗的選項現在會維持。
+- 更動：部分選項不再以偏好設定的方式維持。
+- 更動：優化內部程式碼。
+
+
 ### [Scrapbook X 1.12.0a46](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a46.xpi)
 - 修正：合併精靈在預覽頁面按下上一頁後無法正常運作。
 - 更動：調整合併精靈輸出的 HTML 的 "position" 樣式屬性設定。
