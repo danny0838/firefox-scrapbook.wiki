@@ -57,7 +57,6 @@ One of the most important changes in ScrapBook X is adding the <u>**HTML Editor*
 Other improvements of the editor functions include:
 * Strengthened the **DOM Eraser**, which, besides "remove" with left click and "isolate" with right click, can now do "wider", "narrower", "de-width", "black on white", "undo", etc, to kick off the redundant elements with ease, as what [HackTheWeb](https://addons.mozilla.org/zh-tw/firefox/addon/hack-the-web/) or [Aardvark](http://karmatics.com/aardvark/) does.
 * Added the **inner link** function: ScrapBook X data items can link to each other easily. Select a link target in the sidebar, run "Attach Inner Link to Selection" in the annotation tools menu in editor toolbar, where the ID of the target item shall show if selected correctly, click "ok", and the link is created.
-* Added the **HTML annotation** function ("Add HTML Annotation after Selection"), which annotates the original text with a text in HTML.
 * **Replaced the sticky annotation with freenotes**, where a text annotation in HTML can be written in.
 * Increased the number of the available highlight tools is to 8.
 * The highlighter in button mode is no more supported, to prevent some problems. (ScrapBook Plus)
