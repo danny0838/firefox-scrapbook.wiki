@@ -4,7 +4,7 @@
 Although ScrapBook X 1.12.* is in the alpha status, it's quite stable so far, many issues since 1.11 have been fixed, and the standard version is releasing. Even if new features are beyond requirement, 1.12.* is more recommended for using. The list of differences between 1.11.* and ScrapBook (Plus) can be found <a href="https://github.com/danny0838/firefox-scrapbook/wiki/Diffs-1.11">here</a>.
 </td></tr></table>
 
-The following is a simple introduction of the primary differences of ScrapBook X (1.12.0a47) with ScrapBook Plus (1.9.24.40b3) and ScrapBook (1.5.11), if not otherwise specified.
+The following is a simple introduction of the primary differences of ScrapBook X (1.12.0a48) with ScrapBook Plus (1.9.24.40b3) and ScrapBook (1.5.11), if not otherwise specified.
 
 ### No more annoying bugs
 
@@ -41,6 +41,7 @@ The following is a simple list of issues, which have been repaired in ScrapBook 
   * The web page title of the combined page is the title of the first item being combined instead of the one provided (ScrapBook Plus).
   * The combine wizard, combine-view, or the "Output HTML tree" could result in an error during the output or a chaotic layout when there are special chars (such as ``&``, ``"``, or ``'``) or syntax (such as a double quote pair or a ``-->``) in the titles, links, or stylesheets.
 * Others:
+  * Sometimes the new folder is created relative to a previously selected item even if the "Root Folder" is checked in the "Pick Folder" dialog.
   * The proper window caption is never provided by the "Before changing the location folder, you should close the window:" error alert.
   * When a filtering search is active, deleting a folder do not delete its descendant items properly. They no longer exist in any folder and will not be cleared until deactivating the filtering search and deleting some other items. (Since the version fixing this issue, items not deleted properly before can be detected and deleted via the "Calaulate" dialog)
   * A correct sorting result is not obtained from the initial run and must be obtained by switching repeatedly in the Import/Export Manager, the "Calculate" dialog, and so on.
@@ -80,6 +81,7 @@ Besides, some functions useful for knowledge management are added:
 
 ScrapBook X is committed to optimize the data format to fit the international standard, to have the best compatibility, and to be accessed on any platform.
 
+* Capture selection now supports multiple ranges.
 * More capture detail options:
   * Added options to determine whether to download media, fonts, or frames.
   * Added an option "Link to source for those not to capture": which makes the element of images, medias, fonts, or frames be embedded and linked to the source rather than be removed if not checked for downloading.
@@ -121,6 +123,7 @@ ScrapBook X improved the user interface, making it more convenient to use.
 
 * Improved the tooltips and user interface of the main menu button, the toolbar button, the context menu, the editor toolbar, etc. Many error messages are also localized.
 * Items added to the sidebar now are placed at a more intuitive place.
+* Allow creating a new item in the child hierarchy by holding shift or ctrl key.
 * Each item in the combined view now has its height adjusted by it content.
 * Operations such as move, delete, etc., in the "Manage" window are **no more limited to selecting a single folder**.
 * The item folder path is now displayed in the "Properties" dialog.
