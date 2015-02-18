@@ -1,5 +1,11 @@
 # 版本歷史
 
+### [Scrapbook X 1.12.0a49](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a49.xpi)
+- 新增：現在可用 Ctrl+W 關閉「管理擷取資料」對話視窗。
+- 修正：從「管理擷取資料」對話視窗開啟「多重 ScrapBoook 管理員」並修改項目，可能在確定送出時出錯。
+- 修正：某些情況下，改動多重 ScrapBoook 下拉列表或「多重 ScrapBoook 管理員」的項目後，主視窗側欄標題及多重 ScrapBoook 下拉列表有異常行為或無法正常更新。
+
+
 ### [Scrapbook X 1.12.0a48](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a48.xpi)
 - 更動：擷取選取範圍現在支援多個選取範圍。
 - 更動：改善「更新擷取資料」對話視窗的標題及訊息。

@@ -1,5 +1,11 @@
 # Revision History
 
+### [Scrapbook X 1.12.0a49](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a49.xpi)
+- NEW: Add accesskey "Ctrl+W" to close the "Manage" dialog.
+- FIXED: Changing items in the "Multi-ScrapBook Manager" invoked from the "Manage" window could get an error on submitting.
+- FIXED: The UI of the main sidebar title and the Multi-ScrapBook dropdown list do not update or behave properly in several cases after a change in the Multi-ScrapBook dropdown list or the "Multi-ScrapBook Manager".
+
+
 ### [Scrapbook X 1.12.0a48](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a48.xpi)
 - UPDATE: Capture selection now supports multiple ranges.
 - UPDATE: Improve the title and the display message of the "Build Cache" dialog.
