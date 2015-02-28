@@ -19,3 +19,5 @@ Some item properties are newly-added in ScrapBook X and do not exist in the old 
 
 ### Fulltext cache changes
 ScrapBook X has changed the format of fulltext cache, which is incompatible with the old revisions. You have to update the fulltext cache before performing a fulltext search when shifting the revision to make it work normally.
+
+If the cache is built in an old version, updating the cache could cause an unresponsiveness of Firefox. In this case please shut off Firefox, remove the ``cache.rdf`` in the ScrapBook folder, and then start Firefox and update the cache again.
