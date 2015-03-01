@@ -3,7 +3,7 @@
 ### [Scrapbook X 1.12.0a50](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a50.xpi)
 - 更動：「計算資料容量」對話視窗刪除非錯誤項目時會跳出確認。
 - 更動：現在會在重建索引時顯示刪除舊索引的流程。
-- 修正：重建索引時若要刪除舊索引很多，可能導致 Firefox 沒有回應。
+- 修正：重建索引時若要刪除的舊索引數量過多，可能導致 Firefox 沒有回應。
 
 
 ### [Scrapbook X 1.12.0a49](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a49.xpi)
