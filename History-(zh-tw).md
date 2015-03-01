@@ -1,5 +1,11 @@
 # 版本歷史
 
+### [Scrapbook X 1.12.0a50](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a50.xpi)
+- 更動：「計算資料容量」對話視窗刪除非錯誤項目時會跳出確認。
+- 更動：現在會在重建索引時顯示刪除舊索引的流程。
+- 修正：重建索引時若要刪除舊索引很多，可能導致 Firefox 沒有回應。
+
+
 ### [Scrapbook X 1.12.0a49](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a49.xpi)
 - 新增：現在可用 Ctrl+W 關閉「管理擷取資料」對話視窗。
 - 修正：從「管理擷取資料」對話視窗開啟「多重 ScrapBoook 管理員」並修改項目，可能在確定送出時出錯。

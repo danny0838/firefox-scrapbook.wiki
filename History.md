@@ -1,5 +1,11 @@
 # Revision History
 
+### [Scrapbook X 1.12.0a50](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a50.xpi)
+- UPDATE: Now prompts a confirm when deleting a valid item in the "Calculate" dialog.
+- UPDATE: When rebuilding the cache, the process of removing existing entries is now visible.
+- FIXED: Firefox could be frozen on rebuilding the cache if there are too many existing entries to remove.
+
+
 ### [Scrapbook X 1.12.0a49](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a49.xpi)
 - NEW: Add accesskey "Ctrl+W" to close the "Manage" dialog.
 - FIXED: Changing items in the "Multi-ScrapBook Manager" invoked from the "Manage" window could get an error on submitting.
