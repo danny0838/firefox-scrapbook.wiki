@@ -1,5 +1,9 @@
 # 版本歷史
 
+### [Scrapbook X 1.12.0a51](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a51.xpi)
+- 修正：設定「新增資料時，應放在最前面」時，新擷取的頁面會建立在指定資料夾的最後面。
+
+
 ### [Scrapbook X 1.12.0a50](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a50.xpi)
 - 更動：「計算資料容量」對話視窗刪除非錯誤項目時會跳出確認。
 - 更動：現在會在重建索引時顯示刪除舊索引的流程。

@@ -1,5 +1,9 @@
 # Revision History
 
+### [Scrapbook X 1.12.0a51](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a51.xpi)
+- FIXED: New captured item is placed at the bottom even if "Put an item into the top of a folder" is set.
+
+
 ### [Scrapbook X 1.12.0a50](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a50.xpi)
 - UPDATE: Now prompts a confirm when deleting a valid item in the "Calculate" dialog.
 - UPDATE: When rebuilding the cache, the process of removing existing entries is now visible.
