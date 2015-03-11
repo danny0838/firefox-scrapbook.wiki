@@ -4,7 +4,7 @@
 Although ScrapBook X 1.12.* is in the alpha status, it's quite stable so far, many issues since 1.11 have been fixed, and the standard version is releasing. Even if new features are beyond requirement, 1.12.* is more recommended for using. The list of differences between 1.11.* and ScrapBook (Plus) can be found <a href="https://github.com/danny0838/firefox-scrapbook/wiki/Diffs-1.11">here</a>.
 </td></tr></table>
 
-The following is a simple introduction of the primary differences of ScrapBook X (1.12.0a48) with ScrapBook Plus (1.9.24.40b3) and ScrapBook (1.5.11), if not otherwise specified.
+The following is a simple introduction of the primary differences of ScrapBook X (1.12.0a51) with ScrapBook Plus (1.9.24.40b3) and ScrapBook (1.5.12), if not otherwise specified.
 
 ### No more annoying bugs
 
