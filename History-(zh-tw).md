@@ -1,5 +1,9 @@
 # 版本歷史
 
+### [Scrapbook X 1.12.0](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0.xpi)
+- 版本號增為 1.12.0。
+
+
 ### [Scrapbook X 1.12.0a52](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a52.xpi)
 - 修正：非 ScrapBook 頁面的 HTML 編輯模式會在切換至其他分頁再切換回來時關閉。
 

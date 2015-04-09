@@ -1,5 +1,9 @@
 # Revision History
 
+### [Scrapbook X 1.12.0](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0.xpi)
+- Bump version number to 1.12.0.
+
+
 ### [Scrapbook X 1.12.0a52](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a52.xpi)
 - FIXED: A non-ScrapBook page gets HTML edit mode turned off when switching to another tab and then back.
 
