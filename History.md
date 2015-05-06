@@ -1,5 +1,11 @@
 # Revision History
 
+### [Scrapbook X 1.12.1](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.1.xpi)
+- UPDATE: "All Links in the Selection" button of "Capture Multiple URLs" now detects all links when there are multiple selection ranges.
+- FIXED: "All Links in the Selection" button of "Capture Multiple URLs" doesn't work.
+- FIXED: An error occurs when a multiple capture process is completed.
+
+
 ### [Scrapbook X 1.12.0](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0.xpi)
 - Bump version number to 1.12.0.
 

@@ -1,5 +1,11 @@
 # 版本歷史
 
+### [Scrapbook X 1.12.1](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.1.xpi)
+- 更動：「擷取多重 URL」的「選取區中所有連結」現在可偵測多個選取區中的連結。
+- 修正：「擷取多重 URL」的「選取區中所有連結」無法正常作用。
+- 修正：多重擷取完成時會發生腳本錯誤，導致對話視窗無法正常關閉且無法顯示擷取完成通知。
+
+
 ### [Scrapbook X 1.12.0](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0.xpi)
 - 版本號增為 1.12.0。
 
