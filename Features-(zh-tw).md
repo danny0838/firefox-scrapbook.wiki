@@ -10,10 +10,10 @@
 
 ScrapBook 可忠實擷取瀏覽器呈現出的網頁原始樣貌，不漏失任何細節。
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/023.png" title="檢視文件屬性"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/023.png" alt="檢視文件屬性" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/024.png" title="文件屬性視窗"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/024.png" alt="文件屬性視窗" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/023.png" title="檢視屬性"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/023.png" alt="檢視屬性" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/024.png" title="屬性視窗"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/024.png" alt="屬性視窗" height="150"></a>
 
-ScrapBook 會自動記錄擷取時間、原始網址等資訊供後續查照。可在側欄中的資料項目上右擊 > [文件屬性] 檢視之，右擊 > [開啟原始網址] 可直接連往原始網址。
+ScrapBook 會自動記錄擷取時間、原始網址等資訊供後續查照。可在側欄中的資料項目上右擊 > [屬性] 檢視之，右擊 > [開啟原始網址] 可直接連往原始網址。
 
 
 ### 多樣的擷取方式
@@ -254,7 +254,7 @@ ScrapBook 配有全文搜尋引擎，可用關鍵字詞搜尋擷取資料的任�
 
 ScrapBook 有豐富的編輯功能，可為擷取的資料加上評注、標示、註解等等。
 
-* 編輯工具列可直接編輯**標題**及**文件評注**，可點擊 ![展開文件評注欄](https://github.com/danny0838/firefox-scrapbook/wiki/images/icons/edit_comment.png) 將評注欄位放大。
+* 編輯工具列可直接編輯**標題**及**評注**，可點擊 ![展開評注區](https://github.com/danny0838/firefox-scrapbook/wiki/images/icons/edit_comment.png) 將評注欄位放大。
 * **標示工具** ![標示按鈕](https://github.com/danny0838/firefox-scrapbook/wiki/images/icons/edit_highlighter.png) 可為選取內容劃線或加上底色、粗體、底線等樣式變化，以突顯之。
 * **註解工具** ![註解按鈕](https://github.com/danny0838/firefox-scrapbook/wiki/images/icons/edit_annotation.png) 可在網頁中加入訊息，包括行內註腳、固定式自由註解（選取內容後插入）、浮動式自由註解（不選取內容而插入）、增加連結、增加內部連結、增加檔案等等。
 * **擦子工具** ![擦子按鈕](https://github.com/danny0838/firefox-scrapbook/wiki/images/icons/edit_cutter.png) 可用於清除不要的資料或 ScrapBook 加上的標示與註解。
