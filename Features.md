@@ -169,10 +169,11 @@ ScrapBook supports many capture settings. Generally [capture as] can be used to 
 
 [In-Depth Capture] can be used to capture the web pages linked from the web page to be captured. A sitemap listing all downloaded web pages is automatically generated and can be viewed by Info Toolbar > [Sitemap]. The info toolbar can be turned on from the ScrapBook status menu if not shown. Additionally, a symbol is added to each local link (mostly from a downloaded web page to another downloaded web page) for better identification from external links if the [Show Link Indicators] option is checked.
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/027.png" title="Capture Multiple URL"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/027.png" alt="Capture Multiple URL" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/028.png" title="Capture Multiple URL Window"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/028.png" alt="Capture Multiple URL Window" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/027.png" title="Capture Multiple URLs"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/027.png" alt="Capture Multiple URLs" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/028.png" title="Capture Multiple URLs Window 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/028.png" alt="Capture Multiple URLs Window 1" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/078.png" title="Capture Multiple URLs Window 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/078.png" alt="Capture Multiple URLs Window 2" height="150"></a>
 
-[Capture Multiple URL Window] can be used to subsequently capture multiple web pages, such as all tabs in the current window, all links in a web page, etc.
+[Capture Multiple URLs] can be used to subsequently capture multiple web pages, such as all tabs in the current window, all links in a web page, etc.
 
 
 ### Manage data
