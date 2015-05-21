@@ -1,5 +1,11 @@
 # 版本歷史
 
+### [Scrapbook X 1.12.2](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.2.xpi)
+- 更動：改善「計算資料大小」對話視窗最後呈現之總容量大小之計數訊息。
+- 更動：「計算資料大小」對話視窗現在可以調整欄位寬度了。
+- 更動：改善中文（zh-TW 和 zh-CN）語系檔。
+
+
 ### [Scrapbook X 1.12.1](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.1.xpi)
 - 更動：「擷取多重 URL」的「選取區中所有連結」現在可偵測多個選取區中的連結。
 - 修正：「擷取多重 URL」的「選取區中所有連結」無法正常作用。

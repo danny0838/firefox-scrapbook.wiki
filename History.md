@@ -1,5 +1,11 @@
 # Revision History
 
+### [Scrapbook X 1.12.2](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.2.xpi)
+- UPDATE: Improve the comprehensibility of the result counting in the "calculate" dialog.
+- UPDATE: Allow column resizing in the "calculate" dialog.
+- UPDATE: Improve Chinese (zh-TW and zh-CN) language packs.
+
+
 ### [Scrapbook X 1.12.1](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.1.xpi)
 - UPDATE: "All Links in the Selection" button of "Capture Multiple URLs" now detects all links when there are multiple selection ranges.
 - FIXED: "All Links in the Selection" button of "Capture Multiple URLs" doesn't work.
