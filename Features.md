@@ -283,15 +283,17 @@ Images pasted in a note page are mostly linked to an external url or a temp file
 
 Use the [Combine Wizard] to combine multiple items into one, for a simplified contents or a better print.
 
-#### Exporting data list
+#### Output HTML tree
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/036.png" title="Exporting data list 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/036.png" alt="Exporting data list 1" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/037.png" title="Exporting data list 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/037.png" alt="Exporting data list 2" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/038.png" title="Exporting data list 3"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/038.png" alt="Exporting data list 3" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/062.png" title="Exporting data list 4"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/062.png" alt="Exporting data list 4" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/063.png" title="Exporting data list 5"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/063.png" alt="Exporting data list 5" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/036.png" title="Output HTML tree 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/036.png" alt="Output HTML tree 1" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/037.png" title="Output HTML tree 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/037.png" alt="Output HTML tree 2" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/038.png" title="Output HTML tree 3"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/038.png" alt="Output HTML tree 3" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/062.png" title="Output HTML tree 4"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/062.png" alt="Output HTML tree 4" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/063.png" title="Output HTML tree 5"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/063.png" alt="Output HTML tree 5" height="150"></a>
 
-The full ScrapBook data list can be exported into an HTML file, located at the *tree/frame.html* or *tree/index.html* in the Scrapbook directory. The hash-fixed address of an opened data page can be viewed and copied from the address bar. After exporting the data list, the ScrapBook directory can be browsed and shared as a static website.
+The full ScrapBook data list can be output into an HTML file, located at the *tree/frame.html* or *tree/index.html* in the Scrapbook directory. After that the ScrapBook directory can be browsed and shared just like a static website.
+
+The hash-fixed address of an opened data page can be viewed and copied from the address bar if the output is with a frame.
 
 #### Multiple ScrapBook
 
@@ -322,6 +324,7 @@ Besides backing up the whole ScrapBook directory, the [Import / Export] wizard c
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/060.png" title="ScrapBook addons"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/060.png" alt="ScrapBook addons" height="150"></a>
 
 Some Firefox addon can be integrated with ScrapBook and extends its power, such as [these ones](http://github.com/danny0838/firefox-scrapbook/wiki/Addons).
+
 
 ### More information
 You can visit the official site of the premier author of ScrapBook (site closed, archive pages: [1](http://web.archive.org/web/20130921151756/http://amb.vis.ne.jp/mozilla/scrapbook/feature1.php?lang=en), [2](http://web.archive.org/web/20130921151756/http://amb.vis.ne.jp/mozilla/scrapbook/feature2.php?lang=en), [3](http://web.archive.org/web/20130921151756/http://amb.vis.ne.jp/mozilla/scrapbook/feature3.php?lang=en), [4](http://web.archive.org/web/20130921153456/http://amb.vis.ne.jp/mozilla/scrapbook/tips.php?lang=en), [5](http://web.archive.org/web/20130921141700/http://amb.vis.ne.jp/mozilla/scrapbook/misc.php?lang=en))

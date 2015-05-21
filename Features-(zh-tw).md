@@ -261,6 +261,7 @@ ScrapBook 有豐富的編輯功能，可為擷取的資料加上評注、標示�
 * **DOM 擦子** ![DOM 擦子按鈕](https://github.com/danny0838/firefox-scrapbook/wiki/images/icons/edit_eraser.png) 可進入互動模式，之後可移動滑鼠選擇網頁中的元素做各種操作，比如左鍵點擊以移除選取元素，右鍵點擊以分離選取元素（將選取元素以外的內容移除），按 + 放大選取範圍，按 - 縮小選取範圍等等。
 * **HTML 編輯器** ![HTML 編輯器按鈕](https://github.com/danny0838/firefox-scrapbook/wiki/images/icons/edit_html.png) 可進入編輯模式直接編輯網頁內容，亦提供多種功能如設定粗體、斜體、顏色、段落格式、檢視及修改原始碼等等，這些功能及其對應的快捷鍵可在右鍵選單中找到。
 
+
 ### 數位筆記
 
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/032.png" title="建立筆記頁面"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/032.png" alt="建立筆記頁面" height="150"></a>
@@ -274,23 +275,27 @@ ScrapBook X 可建立筆記頁面，筆記頁面會自動進入 HTML 編輯模�
 
 ### 輸入與輸出資料
 
-#### 文件合併
+#### 資料合併
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/034.png" title="文件合併精靈 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/034.png" alt="文件合併精靈 1" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/035.png" title="文件合併精靈 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/035.png" alt="文件合併精靈 2" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/061.png" title="文件合併精靈 3"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/061.png" alt="文件合併精靈 3" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/034.png" title="合併精靈 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/034.png" alt="合併精靈 1" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/035.png" title="合併精靈 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/035.png" alt="合併精靈 2" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/061.png" title="合併精靈 3"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/061.png" alt="合併精靈 3" height="150"></a>
 
-ScrapBook 可用文件合併精靈將多份資料合併成一份，以便精省資訊或列印輸出。
+ScrapBook 可用合併精靈將多份資料合併成一份，以便精省資訊或列印輸出。
 
-#### 匯出資料列表
+#### 輸出 HTML 資料列表
 
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/036.png" title="匯出資料列表 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/036.png" alt="匯出資料列表 1" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/037.png" title="匯出資料列表 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/037.png" alt="匯出資料列表 2" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/038.png" title="匯出資料列表 3"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/038.png" alt="匯出資料列表 3" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/062.png" title="匯出資料列表 4"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/062.png" alt="匯出資料列表 4" height="150"></a>
-<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/063.png" title="匯出資料列表 - 行動版"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/063.png" alt="匯出資料列表 - 行動版" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/036.png" title="輸出 HTML 資料列表 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/036.png" alt="輸出 HTML 資料列表 1" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/037.png" title="輸出 HTML 資料列表 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/037.png" alt="輸出 HTML 資料列表 2" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/038.png" title="輸出 HTML 資料列表 3"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/038.png" alt="輸出 HTML 資料列表 3" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/062.png" title="輸出 HTML 資料列表 4"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/062.png" alt="輸出 HTML 資料列表 4" height="150"></a>
+<a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/063.png" title="輸出 HTML 資料列表 - 行動版"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/063.png" alt="輸出 HTML 資料列表 - 行動版" height="150"></a>
 
-ScrapBook 可將資料列表匯出成 HTML 檔案，匯出的目錄頁面將放在 ScrapBook 目錄下的 *tree/frame.html* 或 *tree/index.html*，開啟的資料頁面亦可從網址列複製含 hash 值的固定連結。配合 [備份及分享整個 ScrapBook 目錄] 一節便可將整個 ScrapBook 目錄當作靜態網站使用或分享，例如用手機瀏覽器瀏覽。
+ScrapBook 可將資料列表以 HTML 格式輸出到 ScrapBook 目錄下的 *tree/frame.html* 或 *tree/index.html*，之後只要開啟該資料列表頁面便可像瀏覽靜態網站般瀏覽所有 ScrapBook 資料。
+
+配合 [備份及分享整個 ScrapBook 目錄] 一節的技巧便可將整個 ScrapBook 目錄當作靜態網站使用或分享，例如用手機瀏覽器瀏覽。
+
+如有輸出頁框，在瀏覽特定資料頁面時，可從網址列複製含 hash 值的固定連結。
 
 #### 多重 ScrapBook
 
@@ -306,14 +311,14 @@ ScrapBook 可將資料列表匯出成 HTML 檔案，匯出的目錄頁面將放�
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/039.png" title="ScrapBook 目錄 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/039.png" alt="ScrapBook 目錄 1" height="150"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/040.png" title="ScrapBook 目錄 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/040.png" alt="ScrapBook 目錄 2" height="150"></a>
 
-「開啟 ScrapBook 目錄」會開啟目前的 ScrapBook 目錄，可將此目錄備份至其他機器、上傳至網路空間分享給他人，亦可透過 Dropbox 或 Google Drive 等雲端同步服務將此目錄同步或分享至他處。
+[開啟 ScrapBook 目錄] 會開啟目前的 ScrapBook 目錄，可將此目錄備份至其他機器、上傳至網路空間分享給他人，亦可透過 Dropbox 或 Google Drive 等雲端同步服務將此目錄同步或分享至他處。
 
 #### 匯入及匯出單筆資料
 
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/041.png" title="匯入與匯出 1"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/041.png" alt="匯入與匯出 1" height="150"></a>
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/042.png" title="匯入與匯出 2"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/042.png" alt="匯入與匯出 2" height="150"></a>
 
-除備份整個 ScrapBook 目錄以外，亦可用「匯入／匯出」精靈將 ScrapBook 資料庫中的資料項目備份到本機，或將本機資料匯入，可利用此功能備份保存或與他人交換資料。
+除備份整個 ScrapBook 目錄以外，亦可用 [匯入 / 匯出] 精靈將 ScrapBook 資料庫中的資料項目備份到本機，或將本機資料匯入，可利用此功能備份保存或與他人交換資料。
 
 
 ### 附加元件
@@ -321,6 +326,7 @@ ScrapBook 可將資料列表匯出成 HTML 檔案，匯出的目錄頁面將放�
 <a href="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/060.png" title="ScrapBook 的附加元件"><img src="https://github.com/danny0838/firefox-scrapbook/wiki/images/screenshots/060.png" alt="ScrapBook 的附加元件" height="150"></a>
 
 ScrapBook 可搭配專屬的附加元件擴充其功能，如[這裡](https://github.com/danny0838/firefox-scrapbook/wiki/Addons-(zh-tw))列出的附加元件。
+
 
 ### 更多資訊
 ScrapBook 自早期版本即廣受歡迎，連續三屆於台灣社群 Firefox TOP15 擴充套件均榜上有名（[第一屆](http://moztw.org/firefox/extension_top_15/1nd.shtml)、[第二屆](http://moztw.org/firefox/extension_top_15/2nd.shtml)、[第三屆](http://moztw.org/firefox/extension_top_15/)），網路上有不少資訊，您可上網[搜尋相關介紹](https://www.google.com.tw/#q=firefox+scrapbook)或參考最初開發者官網的介紹（己關站，封存頁面：[1](http://web.archive.org/web/20130921151756/http://amb.vis.ne.jp/mozilla/scrapbook/feature1.php?lang=en)、[2](http://web.archive.org/web/20130921151756/http://amb.vis.ne.jp/mozilla/scrapbook/feature2.php?lang=en)、[3](http://web.archive.org/web/20130921151756/http://amb.vis.ne.jp/mozilla/scrapbook/feature3.php?lang=en)、[4](http://web.archive.org/web/20130921153456/http://amb.vis.ne.jp/mozilla/scrapbook/tips.php?lang=en)、[5](http://web.archive.org/web/20130921141700/http://amb.vis.ne.jp/mozilla/scrapbook/misc.php?lang=en)）
