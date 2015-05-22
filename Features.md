@@ -327,4 +327,4 @@ Some Firefox addon can be integrated with ScrapBook and extends its power, such 
 
 
 ### More information
-You can visit the official site of the premier author of ScrapBook (site closed, archive pages: [1](http://web.archive.org/web/20130921151756/http://amb.vis.ne.jp/mozilla/scrapbook/feature1.php?lang=en), [2](http://web.archive.org/web/20130921151756/http://amb.vis.ne.jp/mozilla/scrapbook/feature2.php?lang=en), [3](http://web.archive.org/web/20130921151756/http://amb.vis.ne.jp/mozilla/scrapbook/feature3.php?lang=en), [4](http://web.archive.org/web/20130921153456/http://amb.vis.ne.jp/mozilla/scrapbook/tips.php?lang=en), [5](http://web.archive.org/web/20130921141700/http://amb.vis.ne.jp/mozilla/scrapbook/misc.php?lang=en))
+* [ScrapBook official site](http://www.xuldev.org/scrapbook/), built by Gomita, the premier author of ScrapBook.
