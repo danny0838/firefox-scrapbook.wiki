@@ -1,6 +1,6 @@
 ## ScrapBook X 與 ScrapBook Plus 及 ScrapBook 之差異
 
-以下簡介 ScrapBook X (1.12.0) 與 ScrapBook Plus (1.9.24.40b3) 及 ScrapBook (1.5.12) 之主要差異，未特別提及者皆以上述版本為準。
+以下簡介 ScrapBook X (1.12.3) 與 ScrapBook Plus (1.9.24.40b3) 及 ScrapBook (1.5.13) 之主要差異，未特別提及者皆以上述版本為準。
 
 ### 不再有惱人臭蟲
 
@@ -9,6 +9,7 @@ ScrapBook 在 10 多年前即功能強大且廣受歡迎，但長期下來也累
 以下為簡要的問題列表，它們在 ScrapBook X 都修好了！
 
 * 擷取頁面：
+  * `<xmp>` 及其後同級節點的內容無法正常擷取。
   * 某些 HTML 屬性無法正常擷取，如 body、table 等元素的 background、bgcolor、text 屬性。
   * 某些 CSS 樣式無法正常擷取，如含有 "content:" 的樣式值、含有 data URI scheme 的樣式值等等。
   * 網頁的框架頁 (frame, iframe) 經常在擷取後順序大亂。

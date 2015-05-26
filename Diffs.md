@@ -1,6 +1,6 @@
 ## Differences between ScrapBook X and ScrapBook Plus and ScrapBook
 
-The following is a simple introduction of the primary differences of ScrapBook X (1.12.0) with ScrapBook Plus (1.9.24.40b3) and ScrapBook (1.5.12), if not otherwise specified.
+The following is a simple introduction of the primary differences of ScrapBook X (1.12.3) with ScrapBook Plus (1.9.24.40b3) and ScrapBook (1.5.13), if not otherwise specified.
 
 ### No more annoying bugs
 
@@ -9,6 +9,7 @@ ScrapBook has been powerful and popular since 10 years ago. However, the long-te
 The following is a simple list of issues, which have been repaired in ScrapBook X!
 
 * Page capturing:
+  * Contents in an `<xmp>` node and its subsequent sibling nodes are sometimes not correctly captured.
   * Some HTML attributes cannot be captured correctly, such as the background, bgcolor, or text attributes of the body or table elements.
   * Some CSS styles cannot be captured correctly, such as a style value containing "content:" or a data URI scheme.
   * The order of the frame pages (frame, iframe) are frequently messed up after captured.
