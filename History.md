@@ -1,7 +1,7 @@
 # Revision History
 
 ### [Scrapbook X 1.12.2](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.2.xpi)
-- UPDATE: Add missing suffix "..." for several indirect commands.
+- FIXED: Add missing suffix "..." for several indirect commands.
 - UPDATE: Improve the comprehensibility of the result counting in the "calculate" dialog.
 - UPDATE: Allow column resizing in the "calculate" dialog.
 - UPDATE: Improve Chinese (zh-TW and zh-CN) language packs.
