@@ -1,5 +1,15 @@
 # 版本歷史
 
+### [Scrapbook X 1.12.3](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.3.xpi)
+- 更動：改善「擷取細節」對話視窗自動修正欄位的智能。
+- 更動：如果資料沒有更動，便不會於全文搜尋時自動更新快取。
+- 更動：全文搜尋結果中的訊息字串於太長時會自動截斷。
+- 更動：全文搜尋結果中的錯誤訊息會以紅色顯示。
+- 更動：「輸出 HTML 資料列表」的頁框現在於 URL hash 指向非 index.html 頁面時也會正確標示對應的資料項。
+- 更動：「輸出 HTML 資料列表」的搜尋頁面會顯示非 index.html 頁面的子路徑。
+- 修正：`<xmp>` 及其後同級節點的內容無法正常擷取。
+
+
 ### [Scrapbook X 1.12.2](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.2.xpi)
 - 修正：為一些非直接的指令加上 "..." 後綴。
 - 更動：改善「計算資料大小」對話視窗最後呈現之總容量大小之計數訊息。
