@@ -1,5 +1,10 @@
 # 版本歷史
 
+### [Scrapbook X 1.12.4](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.4.xpi)
+- 更動：於 about:blank 頁面指定在新分頁開啟筆記時不再將筆記開啟於目前分頁。
+- 更動：調整一些內部程式碼，以符合 Firefox 附加元件協議。
+
+
 ### [Scrapbook X 1.12.3](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.3.xpi)
 - 更動：改善「擷取細節」對話視窗自動修正欄位的智能。
 - 更動：如果資料沒有更動，便不會於全文搜尋時自動更新快取。

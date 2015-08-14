@@ -1,5 +1,10 @@
 # Revision History
 
+### [Scrapbook X 1.12.4](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.4.xpi)
+- UPDATE: No more open a note in the current tab if it's currently an about:blank page.
+- UPDATE: Adjust several internal codes to fit Firefox addon protocol.
+
+
 ### [Scrapbook X 1.12.3](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.3.xpi)
 - UPDATE: Improve the intelligence of auto-adjustment of "Capture Detail" dialog field values.
 - UPDATE: Do not automatically update the cache when searching if the data is not actually newer.
