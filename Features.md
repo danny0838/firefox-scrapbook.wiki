@@ -135,7 +135,7 @@ Main manipulations starts from **ScrapBook toolbar icon**. Customize the Firefox
     <td>
       <strong>Capture Again 2</strong><br>
       Status menu > [Capture Again] to re-capture the current web page (that is other than index.html) captured by an in-depth capture. <br>
-      (<strong>Right-click</strong> on the ScrapBook toolbar icon to open the status menu)
+      (In Firefox >= 4.0, the status menu is the dropdown list of the ScrapBook toolbar icon)
     </td>
   </tr>
 </table>
