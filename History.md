@@ -1,5 +1,9 @@
 # Revision History
 
+### [Scrapbook X 1.12.5](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.5.xpi)
+- FIXED: "ScrapBook X" item is absent in the View > Sitebar.
+
+
 ### [Scrapbook X 1.12.4](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.4.xpi)
 - UPDATE: No more open a note in the current tab if it's currently an about:blank page.
 - UPDATE: Adjust several internal codes to fit Firefox addon protocol.

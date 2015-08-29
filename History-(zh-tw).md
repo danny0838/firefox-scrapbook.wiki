@@ -1,5 +1,9 @@
 # 版本歷史
 
+### [Scrapbook X 1.12.5](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.5.xpi)
+- 修正：主選單 > [檢視] > [側邊欄] 無法看到 ScrapBook X 項目。
+
+
 ### [Scrapbook X 1.12.4](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.4.xpi)
 - 更動：於 about:blank 頁面指定在新分頁開啟筆記時不再將筆記開啟於目前分頁。
 - 更動：調整一些內部程式碼，以符合 Firefox 附加元件協議。
