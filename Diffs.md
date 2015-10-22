@@ -27,10 +27,10 @@ The following is a simple list of issues, which have been repaired in ScrapBook 
   * The separator between the "Folder" and the "HTML" (renamed to "File" in ScrapBook X) fields cannot be dragged for adjustment.
   * Frame pages are not indexed properly in certain cases.
 * Editor tool:
-  * Certain operations are get recorded and cannot be undone, such as editing the content of an inline annotation or a sticky annotation. (Now all edit operations can be undone)
+  * Certain operations are not recorded and cannot be undone, such as editing the content of an inline annotation or a sticky annotation. (Now all edit operations can be undone)
   * A page reload is triggered if "Don't Save" is selected in the "Page is changed. Save changes?" confirm dialog, causing a loss of the current status.
   * Only the last edit operation can be undone. If a second request is given, a confirm of "Save changes?" is prompted, in which a "Don't Save" answer causes a loss of the current status, as above mentioned. (Now edit operations can be undone unlimited times.)
-  * Editing pages in multiple tabs causes interference and results a chaos undo history. (Now the undo history is handled properly in each tab.)
+  * Editing pages alternatively between different tabs results a chaos undo history. (Now the undo history is handled properly in each tab.)
   * A source file deletion is caused by an error on saving a page or file. (Now the source is never deleted even if there's an error on saving.)
   * A highlight is sometimes drawn on an incorrect range, or on space areas.
   * An edit or delete causes a partial change on a highlight or an inline annotation consists of multiple HTML elements by creation on a crossing selection range.
