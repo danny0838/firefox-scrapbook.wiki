@@ -1,15 +1,15 @@
 # Revision History
 
-### [Scrapbook X 1.12.5](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.5.xpi)
+### Scrapbook X 1.12.5
 - FIXED: "ScrapBook X" item is absent in the View > Sitebar.
 
 
-### [Scrapbook X 1.12.4](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.4.xpi)
+### Scrapbook X 1.12.4
 - UPDATE: No more open a note in the current tab if it's currently an about:blank page.
 - UPDATE: Adjust several internal codes to fit Firefox addon protocol.
 
 
-### [Scrapbook X 1.12.3](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.3.xpi)
+### Scrapbook X 1.12.3
 - UPDATE: Improve the intelligence of auto-adjustment of "Capture Detail" dialog field values.
 - UPDATE: Do not automatically update the cache when searching if the data is not actually newer.
 - UPDATE: Message strings in the fulltext search result window are now truncated if they are too long.
@@ -19,44 +19,44 @@
 - FIXED: Contents in an `<xmp>` node and its subsequent sibling nodes are sometimes not correctly captured.
 
 
-### [Scrapbook X 1.12.2](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.2.xpi)
+### Scrapbook X 1.12.2
 - FIXED: Add missing suffix "..." for several indirect commands.
 - UPDATE: Improve the comprehensibility of the result counting in the "calculate" dialog.
 - UPDATE: Allow column resizing in the "calculate" dialog.
 - UPDATE: Improve Chinese (zh-TW and zh-CN) language packs.
 
 
-### [Scrapbook X 1.12.1](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.1.xpi)
+### Scrapbook X 1.12.1
 - UPDATE: "All Links in the Selection" button of "Capture Multiple URLs" now detects all links when there are multiple selection ranges.
 - FIXED: "All Links in the Selection" button of "Capture Multiple URLs" doesn't work.
 - FIXED: An error occurs when a multiple capture process is completed.
 
 
-### [Scrapbook X 1.12.0](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0.xpi)
+### Scrapbook X 1.12.0
 - Bump version number to 1.12.0.
 
 
-### [Scrapbook X 1.12.0a52](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a52.xpi)
+### Scrapbook X 1.12.0a52
 - FIXED: A non-ScrapBook page gets HTML edit mode turned off when switching to another tab and then back.
 
 
-### [Scrapbook X 1.12.0a51](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a51.xpi)
+### Scrapbook X 1.12.0a51
 - FIXED: New captured item is placed at the bottom even if "Put an item into the top of a folder" is set.
 
 
-### [Scrapbook X 1.12.0a50](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a50.xpi)
+### Scrapbook X 1.12.0a50
 - UPDATE: Now prompts a confirm when deleting a valid item in the "Calculate" dialog.
 - UPDATE: When rebuilding the cache, the process of removing existing entries is now visible.
 - FIXED: Firefox could be frozen on rebuilding the cache if there are too many existing entries to remove.
 
 
-### [Scrapbook X 1.12.0a49](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a49.xpi)
+### Scrapbook X 1.12.0a49
 - NEW: Add accesskey "Ctrl+W" to close the "Manage" dialog.
 - FIXED: Changing items in the "Multi-ScrapBook Manager" invoked from the "Manage" window could get an error on submitting.
 - FIXED: The UI of the main sidebar title and the Multi-ScrapBook dropdown list do not update or behave properly in several cases after a change in the Multi-ScrapBook dropdown list or the "Multi-ScrapBook Manager".
 
 
-### [Scrapbook X 1.12.0a48](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a48.xpi)
+### Scrapbook X 1.12.0a48
 - UPDATE: Capture selection now supports multiple ranges.
 - UPDATE: Improve the title and the display message of the "Build Cache" dialog.
 - UPDATE: Improve the UI of the "Capture Detail" dialog.
@@ -68,7 +68,7 @@
 - FIXED: Sometimes the new folder is created relative to a previously selected item even if the "Root Folder" is checked in the "Pick Folder" dialog.
 
 
-### [Scrapbook X 1.12.0a47](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a47.xpi)
+### Scrapbook X 1.12.0a47
 - FIXED: Web pages made up of traditional `<frame>`s cannot be correctly captured.
 - FIXED: Web pages made up of XML + XSLT cannot be correctly captured as HTML in some cases.
 - FIXED: Capture selection gets malformed result if `<pre>` tags are involved.
@@ -82,26 +82,26 @@
 - UPDATE: Optimized the internal codes.
 
 
-### [Scrapbook X 1.12.0a46](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a46.xpi)
+### Scrapbook X 1.12.0a46
 - FIXED: The combine wizard doesn't work properly if the user goes back from the preview page.
 - UPDATE: Adjusted the "position" style definition of the output HTML for the combine wizard.
 - UPDATE: Scripts for the search page of "Output HTML tree" are now saved to `tree/search.js`.
 - UPDATE: Optimized the internal codes.
 
 
-### [Scrapbook X 1.12.0a45](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a45.xpi)
+### Scrapbook X 1.12.0a45
 - FIXED: Keywords are not highlighted in the fulltext search result.
 
 
-### [Scrapbook X 1.12.0a44](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a44.xpi)
+### Scrapbook X 1.12.0a44
 - FIXED: Style rules for the HTML element are missing in a capture whose "Reorganize Styles" option is enabled.
 
 
-### [Scrapbook X 1.12.0a43](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a43.xpi)
+### Scrapbook X 1.12.0a43
 - UPDATE: Resolved a compatibility issue that files cannot be downloaded during a capture process in Firefox >= 36.0.
 
 
-### [Scrapbook X 1.12.0a42](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a42.xpi)
+### Scrapbook X 1.12.0a42
 - FIXED: A link capture or an indepth capture process might freeze on a web page whose response header has no "Location" instruction to a HEAD request and has to a GET request.
 - FIXED: A link capture or indepth capture process sometimes gets an incomplete content.
 - FIXED: A link capture or indepth capture process freezes on a link targeting to a local non-HTML file.
@@ -109,11 +109,11 @@
 - FIXED: No notification is fired when a capture process of a local file is complete.
 
 
-### [Scrapbook X 1.12.0a41](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a41.xpi)
+### Scrapbook X 1.12.0a41
 - FIXED: Calculate and Export dialogs don't work correctly.
 
 
-### [Scrapbook X 1.12.0a40](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a40.xpi)
+### Scrapbook X 1.12.0a40
 - UPDATE: Searches can now use "sort:" or "-sort:" command to sort the results.
 - UPDATE: The search page of "Output HTML tree" now uses a symbol that is wider supported as the item bullet.
 - FIXED: Special chars (e.g. "#") in the item subpath causes the link broken in the search page of "Output HTML tree".
@@ -124,7 +124,7 @@
 - UPDATE: Optimized the internal codes, especially improved the performance of sorting fulltext search results.
 
 
-### [Scrapbook X 1.12.0a39](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a39.xpi)
+### Scrapbook X 1.12.0a39
 - NEW: "Calculate" dialog now checks for items with missing index.html, items not reside in any folder, and directories with invalid name.
 - UPDATE: "Calculate" dialog now allows viewing properties for invalid items.
 - FIXED: The item is not truly removed from the datasource if deleted from the "Calculate" dialog.
@@ -140,13 +140,13 @@
 - UPDATE: Optimized the internal codes, especially improved the performance of deleting items.
 
 
-### [Scrapbook X 1.12.0a38](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a38.xpi)
+### Scrapbook X 1.12.0a38
 - FIXED: Filtering search with "All" doesn't work as expected.
 - UPDATE: The "type:" command in a search now matches an exact text, allows an empty term, and uses 'or' clause.
 - UPDATE: Optimize the codes about the search engine.
 
 
-### [Scrapbook X 1.12.0a37](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a37.xpi)
+### Scrapbook X 1.12.0a37
 - NEW: "Output HTML tree" now creates a search page. (**remove tree/output.css from the ScrapBook directory for a complete update**)
 - UPDATE: Extended the syntax for fulltext search and filtering search (following brackets are for representation only):
   - Use commands `[id:]`, `[type:]`, `[title:]`, `[comment:]`, `[content:]`, `[source:]`, `[create:]`, `[modify:]` that follows a term for a conditional search. Use `[re:]`, `[mc:]` to switch subsequent terms's type.
@@ -164,7 +164,7 @@
 - UPDATE: Minor code optimizations.
 
 
-### [Scrapbook X 1.12.0a36](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a36.xpi)
+### Scrapbook X 1.12.0a36
 - NEW: Now displays the item folder path in the "Properties" dialog.
 - FIXED: Missing label of the ScrapBook toolbar button in the toolbar customization dialog.
 - FIXED: The editor toolbar gets disabled after saving if the ScrapBook toolbar button is not installed.
@@ -177,7 +177,7 @@
 - UPDATE: Slightly improved the output of "Output HTML tree".
 
 
-### [Scrapbook X 1.12.0a35](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a35.xpi)
+### Scrapbook X 1.12.0a35
 - NEW: Added an advanced option "Show notification on browsing a page having been captured".
 - UPDATE: Improved the HTML Editor. Context menu with edit commands was added, and several hotkey commands were adjusted for HTML Editor for better organization:
   - "Align Justify" added with Alt+/
@@ -206,14 +206,14 @@
 - FIXED: Consecutive spaces and HTML special chars (&, ", ') could be misprocessed in some cases, such as combined page, combined view, output tree, and insert link/file of the HTML Editor.
 
 
-### [Scrapbook X 1.12.0a34](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a34.xpi)
+### Scrapbook X 1.12.0a34
 - FIXED: A redundant undo history is created if there is no input for creating or editing an inline or HTML annotation.
 - FIXED: Editor functions still work even if the editor toolbar is closed.
 - UPDATE: A highlight or an inline annotation consisting of multiple HTML elements is edited or removed as an individual unit.
 - UPDATE: Minor code optimizations.
 
 
-### [Scrapbook X 1.12.0a33](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a33.xpi)
+### Scrapbook X 1.12.0a33
 - FIXED: "Multiple Capture" containing a link different only in hash with the previous one gets a freeze.
 - FIXED: Every capture process containing multiple URLs gets script error messages.
 - FIXED: A frame having no body element in a web page causes a capture error.
@@ -221,16 +221,16 @@
 - UPDATE: Minor code optimizations.
 
 
-### [Scrapbook X 1.12.0a32](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a32.xpi)
+### Scrapbook X 1.12.0a32
 - FIXED: Several unintuitive behaviors in the sidebar of the "Manage" window concerning switching on and off of the combine or import wizard.
 - UPDATE: Minor code optimizations.
 
 
-### [Scrapbook X 1.12.0a31](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a31.xpi)
+### Scrapbook X 1.12.0a31
 - FIXED: No more leave stylesheet &lt;link> tags when "Reorganize Styles" is checked.
 
 
-### [Scrapbook X 1.12.0a30](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a30.xpi)
+### Scrapbook X 1.12.0a30
 - NEW: Added capture option "Fonts" to determine whether to download fonts.
 - UPDATE: Redefined capture options "Images" and "Media" to blanking the image/media in the page. Added capture option "Link to source for files not to capture" for the previous behavior.
 - UPDATE: Filter out most unused style entries when capturing pages.
@@ -240,15 +240,15 @@
 - FIXED: No more output HTML tree automatically if it has already been done manually.
 
 
-### [Scrapbook X 1.12.0a29](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a29.xpi)
+### Scrapbook X 1.12.0a29
 - FIXED: URLs escaped in the form %xx%xx with non UTF-8 encoding causes an error on capture.
 
 
-### [Scrapbook X 1.12.0a28](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a28.xpi)
+### Scrapbook X 1.12.0a28
 - FIXED: HTML editor of note pages is always automatically turned off if the user has viewed a locked note page previously.
 
 
-### [Scrapbook X 1.12.0a27](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a27.xpi)
+### Scrapbook X 1.12.0a27
 - UPDATE: The status popup is now available via the toolbar button and the status bar icon, in all supported Firefox versions.
 - UPDATE: Removed "SiteMap" and "Open Source URL" buttons from the status popup.
 - UPDATE: Smarter "Auto edit Note Pages".
@@ -264,7 +264,7 @@
 - FIXED: Prevent potential script errors in some situations of the fulltext search result.
 
 
-### [Scrapbook X 1.12.0a26](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a26.xpi)
+### Scrapbook X 1.12.0a26
 
 - NEW: Added an advanced option "Automatically output tree as HTML when data is changed".
 - UPDATE: Replace "Capture Text Files as HTML" with "Capture as HTML", which attempts to capture the current browsed content as HTML if possible, eg. images or XML files transformed to HTML via XSLT.
@@ -283,20 +283,20 @@
 - FIXED: Use a different library for date insertion of the HTML editor to prevent possible conflicts.
 
 
-### [Scrapbook X 1.12.0a25](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a25.xpi)
+### Scrapbook X 1.12.0a25
 
 - UPDATE: Display folder path separator in the import/export manager.
 - FIXED: A file captured by dropping into ScrapBook is always named "untitled.dat".
 
 
-### [Scrapbook X 1.12.0a24](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a24.xpi)
+### Scrapbook X 1.12.0a24
 
 - FIXED: Added some locale entries back and fixed some errorneous internal functions for compatibility with addons.
 - FIXED: Frames with malformed URI causes the capture freeze.
 - UPDATE: Added back the changelog file RELEASE.txt in the pack.
 
 
-### [Scrapbook X 1.12.0a23](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a23.xpi)
+### Scrapbook X 1.12.0a23
 
 - NEW: Middle click on the eraser button to remove highlights from the selection.
 - UPDATE: Download link now supports more file formats by default, such as .aac .ogg .mp4 .flv .tar .7z etc.
@@ -305,13 +305,13 @@
 - FIXED: Adjust some entries in the language packs.
 
 
-### [Scrapbook X 1.12.0a22](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a22.xpi)
+### Scrapbook X 1.12.0a22
 
 - UPDATE: Display an error message if the RegExp is invalid for a filter search.
 - FIXED: README.txt is not added to the pack in previous versions.
 
 
-### [Scrapbook X 1.12.0a21](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a21.xpi)
+### Scrapbook X 1.12.0a21
 
 - UPDATE: New data items now place at more natural position. Also adjusted the UI behavior.
 - UPDATE: A sticky note anchored on the page is now placed at a more appropriate position on creating.
@@ -322,13 +322,13 @@
 - FIXED: Sometimes a sticky note anchored on the page be misplaced after saving and re-loading.
 
 
-### [Scrapbook X 1.12.0a20](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a20.xpi)
+### Scrapbook X 1.12.0a20
 
 - FIXED: Sometimes an access denied error happens and causes the original file deleted on saving a page or a file.
 - FIXED: Now reports the exact file having an error to remove during deleting a data item.
 
 
-### [Scrapbook X 1.12.0a19](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a19.xpi)
+### Scrapbook X 1.12.0a19
 
 - UPDATE: Note page template can now use &lt;%DATA_DIR%> to insert the relative path of the main data directory respectively on creating.
 - UPDATE: The container tag fields of insert source of HTML editor can now be selected and copied.
@@ -338,7 +338,7 @@
 - FIXED: Insert source of HTML editor sometimes extends to an inappropriate HTML tag (such as TR), causing an abnormal result.
 
 
-### [Scrapbook X 1.12.0a18](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a18.xpi)
+### Scrapbook X 1.12.0a18
 
 - UPDATE: Remove README and RELEASE files from the source (moved to the wiki).
 - UPDATE: Insert source of HTML editor now uses monospace font.
@@ -346,13 +346,13 @@
 - FIXED: Backup rdf files are not auto cleaned normally.
 
 
-### [Scrapbook X 1.12.0a17](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a17.xpi)
+### Scrapbook X 1.12.0a17
 
 - UPDATE: Insert source of HTML editor now shows editable source context fragments in blue color.
 - FIXED: Insert source of HTML editor gets wrong fragments if the selection extends to exactly the end of an HTML element.
 
 
-### [Scrapbook X 1.12.0a16](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a16.xpi)
+### Scrapbook X 1.12.0a16
 
 - UPDATE: Improved combine view of folder. Each item height is auto-adjusted by the data item content.
 - UPDATE: Adjusted the behavior of insert source of HTML editor. Now edits only the selected range but displays important context fragments for reference and modification.
@@ -365,19 +365,19 @@
 - UPDATE: Output HTML tree now adds the source URL of data items.
 
 
-### [Scrapbook X 1.12.0a15](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a15.xpi)
+### Scrapbook X 1.12.0a15
 
 - FIXED: Relative URLs with patterns like "//some.url" cannot be correctly resolved.
 - FIXED: An error message is generated when creating a sticky note.
 
 
-### [Scrapbook X 1.12.0a14](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a14.xpi)
+### Scrapbook X 1.12.0a14
 
 - FIXED: Deep capture and page combine doesn't work normally if the page contains a meta refresh containing some frequently used characters.
 - FIXED: Fulltext search result items which are in a sub-directory or with special chars cannot be opened correctly.
 
 
-### [Scrapbook X 1.12.0a13](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a13.xpi)
+### Scrapbook X 1.12.0a13
 
 - UPDATE: URLs that are only different in hash are not captured repeatedly.
 - UPDATE: Preserves the original filename case on capturing a page.
@@ -388,7 +388,7 @@
 - FIXED: Files that title has special characters cause abnormal output of the combination page.
 
 
-### [Scrapbook X 1.12.0a12](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a12.xpi)
+### Scrapbook X 1.12.0a12
 
 - NEW: Add a new option to the preference that allows exporting data items, which enables us to preserve and reconstruct the original data precisely (Note: must re-import with identical order, or the result could be messed up).
 - NEW: Automatically detect file status and renew the create and modify time properties of the data item.
@@ -399,7 +399,7 @@
 - FIXED: A link is created after inserting sub-page even though there has been an error during file creation.
 
 
-### [Scrapbook X 1.12.0a11](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a11.xpi)
+### Scrapbook X 1.12.0a11
 
 - NEW: Added create and modify time properties for data items. (These properties will be added on export if not set. Export and then re-import old data to create these records)
 - NEW: Manage window now lists more data properties.
@@ -411,14 +411,14 @@
 - FIXED: Several file names of a sub page will cause the generated link be broken.
 
 
-### [Scrapbook X 1.12.0a10](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a10.xpi)
+### Scrapbook X 1.12.0a10
 
 - UPDATE: Fulltext search not tells the reason of error and abort.
 - FIXED: Fulltext search containing some special chars causes error.
 - FIXED: Multiple capture with local files gets abort.
 
 
-### [Scrapbook X 1.12.0a9](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a9.xpi)
+### Scrapbook X 1.12.0a9
 
 - NEW: "Insert file" in HTML editor can create a sub-page.
 - NEW: HTML editor to insert horizontal line with Alt+H.
@@ -431,12 +431,12 @@
 - FIXED: An image from "Capture Link" is not saved with type "file".
 
 
-### [Scrapbook X 1.12.0a8](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a8.xpi)
+### Scrapbook X 1.12.0a8
 
 - FIXED: Capture selection does not work if frames are included.
 
 
-### [Scrapbook X 1.12.0a7](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a7.xpi)
+### Scrapbook X 1.12.0a7
 
 - UPDATE: Improve the style of "Output Tree as HTML" (remove tree/output.css and re-output to renew).
 - UPDATE: Add toggle all folder function to "Output Tree as HTML".
@@ -449,12 +449,12 @@
 - FIXED: Title and icon of a ScrapBook page often do not apply to the tab label.
 
 
-### [Scrapbook X 1.12.0a6](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a6.xpi)
+### Scrapbook X 1.12.0a6
 
 - FIXED: Fulltext search does not work.
 
 
-### [Scrapbook X 1.12.0a5](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a5.xpi)
+### Scrapbook X 1.12.0a5
 
 - UPDATE: Redesign the lock function. Now pages, files, and note pages can be set locked, in which state they cannot be edited or saved.
 - UPDATE: Adjust the style and title of ScrapBook prompts.
@@ -469,7 +469,7 @@
 - FIXED: The fulltext index do not work normally when a meta refresh in index.html points to a sub-directory.
 
 
-### [Scrapbook X 1.12.0a4](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a4.xpi)
+### Scrapbook X 1.12.0a4
 
 - FIXED: Pages in a subdirectory attach inner link with wrong path.
 - FIXED: Disallow non-ScrapBook pages to insert inner links or files.
@@ -477,12 +477,12 @@
 - FIXED: Some non-main page URI are reguarded as the main page.
 
 
-### [Scrapbook X 1.12.0a3](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a3.xpi)
+### Scrapbook X 1.12.0a3
 
 - FIXED: Initialization error of edit toolbar on "Edit Before Capture".
 
 
-### [Scrapbook X 1.12.0a2](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a2.xpi)
+### Scrapbook X 1.12.0a2
 
 - UPDATE: Add Shift+Enter and Shift+Space shortcuts for DOMEraser, to isolate the selected element.
 - UPDATE: Allow respecifying the charset of tree items. (NOTE: the charset of the data files are not changed by this. This is for fulltext index to determine the data encoding, and you should recreate the cache after changing this)
@@ -491,7 +491,7 @@
 - FIXED: Improve compatibility for ScrapBook addons.
 
 
-### [Scrapbook X 1.12.0a](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.12.0a.xpi)
+### Scrapbook X 1.12.0a
 
 - NEW: Capture option "Reorganize Styles".
 - NEW: Edit tool "Attach Inner Link".
@@ -511,32 +511,32 @@
 - FIXED: Several wrong behaviors of the edit toolbar.
 
 
-### [Scrapbook X 1.11.14](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.11.14.xpi)
+### Scrapbook X 1.11.14
 
 - UPDATE: Adjust linefeeds between &lt;html> and &lt;head>, and after &lt;/html>.
 - FIXED: Drag and drop in the export manager doesn't work.
 
 
-### [Scrapbook X 1.11.13](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.11.13.xpi)
+### Scrapbook X 1.11.13
 
 - UPDATE: Replace save confirm before exit with exit confirm, and it works for all unsaved pages.
 - FIXED: Minor internal code fix.
 
 
-### [Scrapbook X 1.11.12](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.11.12.xpi)
+### Scrapbook X 1.11.12
 
 - FIXED: Several preference change do not take effect immediately.
 - FIXED: Minor internal code fix.
 
 
-### [Scrapbook X 1.11.11](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.11.11.xpi)
+### Scrapbook X 1.11.11
 
 - FIXED: Save page no more records some temporary styles permanently.
 - FIXED: Pages moved to another window causes edit history undoable.
 - FIXED: Minor inproper undo history recording behaviors.
 
 
-### [Scrapbook X 1.11.10](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.11.10.xpi)
+### Scrapbook X 1.11.10
 
 - UPDATE: Data property now reports total folders count.
 - UPDATE: Added a mouseover title to Attach File link.
@@ -545,12 +545,12 @@
 - FIXED: Several bad UI text and localization.
 
 
-### [Scrapbook X 1.11.9](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.11.9.xpi)
+### Scrapbook X 1.11.9
 
 - FIXED: Cannot rebuild fulltext cache.
 
 
-### [Scrapbook X 1.11.8](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.11.8.xpi)
+### Scrapbook X 1.11.8
 
 - NEW: Output Tree with frame now provides an URL hash for explicity targeting the current viewed page.
 - UPDATE: Output Tree now outputs the latest version of HTML format.
@@ -558,7 +558,7 @@
 - FIXED: Entities in the title gets decoded in the Output Tree.
 
 
-### [Scrapbook X 1.11.7](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.11.7.xpi)
+### Scrapbook X 1.11.7
 
 - UPDATE: Optimized the internal code and should improved the performance.
 - FIXED: Data tree sometimes not refreshed correctly.
@@ -566,20 +566,20 @@
 - FIXED: Some translation.
 
 
-### [Scrapbook X 1.11.6](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.11.6.xpi)
+### Scrapbook X 1.11.6
 
 - FIXED: Sitemap sometimes become empty after re-capture.
 - FIXED: The title column in multiple capture and deep capture now updates as it ought to.
 
 
-### [Scrapbook X 1.11.5](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.11.5.xpi)
+### Scrapbook X 1.11.5
 
 - FIXED: Changing data property sometimes change back after restarting Firefox.
 - FIXED: Wrong CSS output for background images for Firefox &lt; 3.6.
 - FIXED: Remove extra linefeeds in the HTML output for Firefox &lt; 3.6.
 
 
-### [Scrapbook X 1.11.4](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.11.4.xpi)
+### Scrapbook X 1.11.4
 
 - UPDATE: Localized system messages. Fixed several translations.
 - UPDATE: If a linked page A is redirected to B, the name is now B (instead of A) in deep capture.
@@ -591,12 +591,12 @@
 - FIXED: Pages with "-->" in title gets error output after combining.
 
 
-### [Scrapbook X 1.11.3](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.11.3.xpi)
+### Scrapbook X 1.11.3
 
 - UPDATE: extends compatibility down to Firefox 3.0.
 
 
-### [Scrapbook X 1.11.2](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.11.2.xpi)
+### Scrapbook X 1.11.2
 
 - UPDATE: extends compatibility down to Firefox 4.0.
 - FIXED: hotkey 5 and 6 doesn't work in edit mode.
@@ -604,12 +604,12 @@
 - FIXED: some zh-CN localization.
 
 
-### [Scrapbook X 1.11.1](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.11.1.xpi)
+### Scrapbook X 1.11.1
 
 - FIXED: media attribute of stylesheet links are ignored on capture.
 
 
-### [Scrapbook X 1.11.0](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.11.0.xpi)
+### Scrapbook X 1.11.0
 
 - NEW: add "Media" option, media is only saved with it checked.
 - NEW: capture page with the original encoding.
@@ -621,12 +621,12 @@
 - FIXED: charset for deep capture doesn't work.
 
 
-### [Scrapbook X 1.10.7](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.10.7.xpi)
+### Scrapbook X 1.10.7
 
 - FIXED: web pages with non-ASCII name cause the link rebuilding process to freeze.
 
 
-### [Scrapbook X 1.10.6](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.10.6.xpi)
+### Scrapbook X 1.10.6
 
 - UPDATE: Fulltext search now excludes separators.
 - UPDATE: Confirm of deleting data from the export directory now defaults to select "No".
@@ -634,7 +634,7 @@
 - FIXED: the negative matching words in fulltext search sometimes work wrong.
 
 
-### [Scrapbook X 1.10.5](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.10.5.xpi)
+### Scrapbook X 1.10.5
 
 - FIXED: resource files using chrome:// link can be lost after capture.
 - FIXED: urls targeting undownloadable file are messed up in the CSS.
@@ -646,31 +646,31 @@
 - FIXED: missing templateHelp.html of zh-TW locale.
 
 
-### [Scrapbook X 1.10.4](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.10.4.xpi)
+### Scrapbook X 1.10.4
 
 - Fix an issue that highlighters cannot be set to empty style.
 
 
-### [Scrapbook X 1.10.3](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.10.3.xpi)
+### Scrapbook X 1.10.3
 
 - The combination page now outputs with latest html doctype declaration. (Fixed some style rendering problems in the browser)
 - Integrated hotkey customization.
 - Internal code optimization.
 
 
-### [Scrapbook X 1.10.2](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.10.2.xpi)
+### Scrapbook X 1.10.2
 
 - Fixed an issue that pages cannot be saved.
 
 
-### [Scrapbook X 1.10.1](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.10.1.xpi)
+### Scrapbook X 1.10.1
 
 - Fixed an issue that "All Local HTMLs in a Directory" does not work correctly.
 - Meta refresh now point to the source URL after captured.
 - Internal code optimization.
 
 
-### [Scrapbook X 1.10.0](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.10.0.xpi)
+### Scrapbook X 1.10.0
 
 - Rebased on ScrapBook Plus 1.9.23.40. Features since ScrapBook X 1.6.1 are preserved.
 - Reintegrated several features since ScrapBook 1.3.3.7:
@@ -682,27 +682,27 @@
 - Delete confirm prompt now defaults to "no" instead of "yes".
 
 
-### [Scrapbook X 1.7.4](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.7.4.xpi)
+### Scrapbook X 1.7.4
 
 - Fixed the min compatible Firefox version.
 
 
-### [Scrapbook X 1.7.3](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.7.3.xpi)
+### Scrapbook X 1.7.3
 
 - Fixed an issue that web pages with non-ASCII name cause the link rebuilding process to freeze.
 
 
-### [Scrapbook X 1.7.2](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.7.2.xpi)
+### Scrapbook X 1.7.2
 
 - Further fix wrong locales.
 
 
-### [Scrapbook X 1.7.1](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.7.1.xpi)
+### Scrapbook X 1.7.1
 
 - Fix wrong locales and remove error inserted files.
 
 
-### [Scrapbook X 1.7.0](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.7.0.xpi)
+### Scrapbook X 1.7.0
 
 Basic:
 - Move preference settings to "extensions.scrapbook" from "scrapbook" to fit Firefox standard policy.
@@ -725,7 +725,7 @@ Bug fixes:
 - Linked files to be download no more be added to the list in deep capture mode.
 
 
-### [Scrapbook X 1.6.3](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.6.3.xpi)
+### Scrapbook X 1.6.3
 
 - Fixed an issue capturing a local file gets a bad title.
 - Fixed an issue that the dialog does not close at the end of a multiple-capture process.
@@ -737,13 +737,13 @@ Bug fixes:
   - That some files linked by a page get lost after combined.
 
 
-### [Scrapbook X 1.6.2](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.6.2.xpi)
+### Scrapbook X 1.6.2
 
 - Adjusts handling of sticky annotations. They are now draggable only in the edit mode, have undo history saved only once at the pre-edit, and are automatically saved on page saving.
 - Updatea a component interface for better compatibility.
 
 
-### [Scrapbook X 1.6.1](https://github.com/danny0838/firefox-scrapbook/wiki/files/firefox-scrapbookx-1.6.1.xpi)
+### Scrapbook X 1.6.1
 
 Bug fixes:
 - Fixed an issue that frame pages are messed up after capture and that some of them are not captured.
