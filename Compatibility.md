@@ -1,7 +1,7 @@
 ## Compatibility
 If you are cross-using ScrapBook X with ScrapBook Plus or ScrapBook, or are moving data between these versions, please pay attention to this section, to prevent unexpected problems.
 
-"Old revisions" below means ScrapBook Plus (1.9.24.40b3) and ScrapBook (1.5.12). This section is talking about the compatibility of the latest version (ScrapBook X 1.12.0) with them.
+"Old revisions" below means ScrapBook Plus (1.9.24.40b3) and ScrapBook (1.5.12). This section is talking about the compatibility of the latest version (ScrapBook X 1.12.6) with them.
 
 ### Configs
 - ScrapBook X has moved the preferences to `extensions.scrapbook.*`, and do not use them in common with the old revisions. To find the previous settings, type `aboug:config` in the address bar, and you can copy the values of `scrapbook.*` to the corresponding `extensions.scrapbook.*` manually.

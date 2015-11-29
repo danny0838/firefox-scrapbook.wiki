@@ -1,6 +1,6 @@
 ## ScrapBook X 與 ScrapBook Plus 及 ScrapBook 之差異
 
-以下簡介 ScrapBook X (1.12.5) 與 ScrapBook Plus (1.9.24.40b3) 及 ScrapBook (1.5.13) 之主要差異，未特別提及者皆以上述版本為準。
+以下簡介 ScrapBook X (1.12.6) 與 ScrapBook Plus (1.9.24.40b3) 及 ScrapBook (1.5.13) 之主要差異，未特別提及者皆以上述版本為準。
 
 ### 不再有惱人臭蟲
 
