@@ -1,5 +1,10 @@
 # 版本歷史
 
+### Scrapbook X 1.12.6
+- 更動：支援 HTML5 `<img>` 和 `<source>` 元素的 "srcset"。
+- 更動：加入 AMO 審核註記供 AMO 審核者或其他有意參與開發的人參考。
+
+
 ### Scrapbook X 1.12.5
 - 修正：主選單 > [檢視] > [側邊欄] 無法看到 ScrapBook X 項目。
 
