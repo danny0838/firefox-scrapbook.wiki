@@ -2,7 +2,7 @@
 [ScrapBook X](https://addons.mozilla.org/firefox/addon/scrapbook-x/) is a Firefox addon based on [ScrapBook Plus](https://addons.mozilla.org/firefox/addon/scrapbook-plus/) and also integrated several features in the latest versions of [ScrapBook](https://addons.mozilla.org/firefox/addon/scrapbook/).
 
 ## Features
-* **Capture the webpage faithfully**: Perfectly capture the screen displayed one the browser without losing any subtle style. Also records the capture time and source URL for later reference.
+* **Capture the webpage faithfully**: Perfectly capture the screen displayed on the browser without losing any subtle style. Also records the capture time and source URL for later reference.
 * **Capture partial content**: Can capture only partial web content, capture without images and vedios, capture without styles, capture without scripts, edit before capture, ... and more capture methods available.
 * **Extensive capture**: Can capture web pages and files linked by the web page, capture multiple opened tabs, and more batch capture functions available.
 * **Manage data**: Manages captured data items with tree structure, just as easy as managing the bookmarks.
