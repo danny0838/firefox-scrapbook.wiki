@@ -1,5 +1,5 @@
 ## ScrapBook 操作小技巧
-以下為一些 ScrapBook 操作小技巧，不限 ScrapBook X 使用。
+以下為一些 ScrapBook X 操作小技巧，有些也可在 ScrapBook 或 ScrapBook Plus 上使用。
 
 ### 直接編輯網頁
 ScrapBook 一般只會編輯擷取下來的網頁，但其實 ScrapBook 也可以直接編輯網路上的網頁再擷取，方法是瀏覽網路時在 ScrapBook 的工具列圖示上按右鍵，便會看到**「編輯後擷取」**的按鈕了。（適用 ScrapBook X 及 ScrapBook Plus）
@@ -7,21 +7,26 @@ ScrapBook 一般只會編輯擷取下來的網頁，但其實 ScrapBook 也可�
 如果沒有 ScrapBook 工具列圖示，請到 [檢視] > [工具列] > [自訂] 把它擺上去。
 
 ### 在特定資料夾下搜尋
-有時我們希望 ScrapBook 只搜尋特定資料夾下的內容，有沒有辦法呢？答案是有的。方法是在 ScrapBook 側欄中用右鍵點擊資料夾選**[管理資料夾]**，此時會開出一個管理視窗，裡面只列出此資料夾下的內容。在這個視窗中輸入搜尋關鍵字，就只會列出此資料夾以內的結果。
+有時我們希望 ScrapBook 只搜尋特定資料夾下的內容，有沒有辦法呢？答案是有的。方法是在 ScrapBook 側欄中用右鍵點擊資料夾選**[管理資料夾]**，此時會開出一個管理視窗，裡面只列出此資料夾下的內容。在這個視窗中輸入搜尋關鍵字，就只會列出此資料夾內的搜尋結果。
 
 ### 雲端讀取剪貼簿
-不少人知道 ScrapBook 可以利用 Dropbox 或 Google Drive 把資料夾放在雲端備份及拿到其他 PC 上使用，但備份歸備份，如在外使用手機，難道要全部抓下來儲存嗎？
+不少人知道 ScrapBook 可以利用 Dropbox 或 Google Drive 把資料夾放在雲端備份及拿到其他 PC 上使用，但如果是在外使用手機，要怎麼看這些剪貼資料呢？
 
-一個折衷的方法是使用**[工具] > [將資料列表匯出為 HTML]**，如此會在 ScrapBook 資料夾下的 tree 目錄產生 index.html（或 frames.html），即是所有資料的樹狀目錄。我們可以把 ScrapBook 放在 Dropbox Public 資料夾或 Google Drive 開啟公開分享，然後把這個 tree/freames.html 的公開網址記下來，以後便能用手機閱覽 ScrapBook 剪貼簿了。
+一個方法是使用**[工具] > [將資料列表匯出為 HTML]**，如此會在 ScrapBook 資料夾下的 tree 目錄產生 index.html（或 frames.html）等頁面，該頁面是所有資料項目的樹狀目錄。我們可以把 ScrapBook 放在 Dropbox Public 資料夾或 Google Drive 公開分享的資料夾，用手機連入該頁面就能瀏覽整個 ScrapBook 剪貼簿了。
 
-如需要常常匯出樹狀列表，可在進階設定中勾選 [更動資料時，自動將資料匯出為 HTML]，以後在關閉資料時便會自動匯出最新的列表。
+如需要常常匯出資料列表，可在進階設定中勾選 [更動資料時，自動將資料匯出為 HTML]，以後在關閉瀏覽器時便會自動匯出最新的 HTML 列表。
 
-就目前所知 Dropbox 和 Google Drive 的公共分享不會主動通知搜尋引擎，只要不主動把連結公開在網路上便沒人知道，可安心使用。
+使用公開網址會不會有隱私風險？就目前所知 Dropbox 和 Google Drive 並不會主動通知搜尋引擎那些公開資料夾的位址，因此只要不主動把公開網址的連結公開在網路上，理論上不會有人知道。
 
 ### 將整本剪貼簿放到手機上
-手機如為 Android 系統，可將 ScrapBook 資料夾放到 Dropbox 或 Google Drive，一樣使用**[工具] > [將資料列表匯出為 HTML]**產生樹狀目錄，然後用 [FolderSync Lite](https://play.google.com/store/apps/details?id=dk.tacit.android.foldersync.lite) 將它同步到手機上，就可以用瀏覽器看了（要使用支援瀏覽本機檔案的瀏覽器，如 [Dolphin Browser](https://play.google.com/store/apps/details?id=mobi.mgeek.TunnyBrowser)、[Firefox Android](https://play.google.com/store/apps/details?id=org.mozilla.firefox)，建議後者相容性較佳）。
+手機如為 Android 系統，可將 ScrapBook 資料夾放到 Dropbox 或 Google Drive，一樣使用**[工具] > [將資料列表匯出為 HTML]**產生樹狀目錄，然後用 [FolderSync Lite](https://play.google.com/store/apps/details?id=dk.tacit.android.foldersync.lite) 將它同步到手機上，就可以用瀏覽器看了。
 
-手機上沒 ScrapBook，有沒有辦法搜尋全文呢？有一個陽春的做法是用 [aGrep](https://play.google.com/store/apps/details?id=jp.sblo.pandora.aGrep) 搜尋 data 資料夾，便可以很快找到關鍵字了。
+請注意：要在本機端存取整個 ScrapBook 剪貼簿，得使用支援瀏覽本機檔案的瀏覽器，如 [Dolphin Browser](https://play.google.com/store/apps/details?id=mobi.mgeek.TunnyBrowser) 或 [Firefox Android](https://play.google.com/store/apps/details?id=org.mozilla.firefox)，建議後者相容性較佳。
+
+如果是 iOS，可使用支援存取雲端硬碟及支援本地 HTML 網頁瀏覽的應用程式，[Good Reader](https://itunes.apple.com/tw/app/goodreader/id777310222?mt=8) 是一個可以考慮的選擇。
+
+### 在沒有安裝 ScrapBook 的地方搜尋剪貼簿
+進入 index.html 資料列表頁面後，點擊 ScrapBook 標題右邊的放大鏡，會進入搜尋引擎頁面，可在這裡對整本剪貼簿做全文搜尋。不過搜尋功能需要透過 AJAX 技術存取資料檔，如果是在本地存取，有些瀏覽器會基於安全性理由禁止用 AJAX 存取本地檔案，目前 Firefox 不需設定即可支援，其他瀏覽器則不一定。相對地，如果剪貼簿是放在雲端，不會有 AJAX 無法存取的問題，但每次都需要把 rdf 資料檔下載下來才能搜尋，載入速度會比較慢，也會產生較大的網路流量（手機網路若沒吃到飽請小心）。
 
 ### (偽) hashtag 系統
 ScrapBook X 目前沒有原生的標籤(tag)系統，基於許多理由，加上開發完整的標籤系統有其複雜性，目前暫無實做打算。
