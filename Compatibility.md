@@ -1,7 +1,7 @@
 ## Compatibility
 If you are cross-using ScrapBook X with ScrapBook Plus or ScrapBook, or are moving data between these versions, please pay attention to this section, to prevent unexpected problems.
 
-"Old revisions" below means ScrapBook Plus (1.9.24.40b3) and ScrapBook (1.5.12). This section is talking about the compatibility of the latest version (ScrapBook X 1.12.6) with them.
+"Old revisions" below means ScrapBook Plus (1.9.24.40b3) and ScrapBook (1.5.12). This section is talking about the compatibility of the latest version (ScrapBook X 1.12.12) with them.
 
 ### Configs
 - ScrapBook X has moved the preferences to `extensions.scrapbook.*`, and do not use them in common with the old revisions. To find the previous settings, type `aboug:config` in the address bar, and you can copy the values of `scrapbook.*` to the corresponding `extensions.scrapbook.*` manually.
@@ -19,5 +19,3 @@ Some item properties are newly-added in ScrapBook X and do not exist in the old 
 
 ### Fulltext cache changes
 ScrapBook X has changed the format of fulltext cache, which is incompatible with the old revisions. You have to update the fulltext cache before performing a fulltext search when shifting the revision to make it work normally.
-
-If the cache is built in an old version, updating the cache could cause an unresponsiveness of Firefox. In this case please shut off Firefox, remove the ``cache.rdf`` in the ScrapBook folder, and then start Firefox and update the cache again.
