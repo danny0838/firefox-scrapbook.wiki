@@ -11,7 +11,7 @@
 
 
 ### Scrapbook X 1.12.6
-- UPDATE: Now suports the HTML5 "srcset" attribute for `<img>` and `<source>` elements.
+- UPDATE: Now suports the HTML5 `srcset` attribute for `<img>` and `<source>` elements.
 - UPDATE: Add review notes for AMO reviewers and possibly other developers.
 
 
