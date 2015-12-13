@@ -1,7 +1,7 @@
 ## 相容性
 如果您會交替使用 ScrapBook X 及 ScrapBook Plus 或 ScrapBook，或在它們之間轉移資料，請稍加留意本節提到的相容性問題，以免發生非預期意外。
 
-以下「舊版」泛指 ScrapBook Plus (1.9.24.40b3) 、 ScrapBook (1.5.12)、或較舊版的 ScrapBook X。本頁主要說明「最新版」(ScrapBook X 1.12.6) 與它們的相容情況。
+以下「舊版」泛指 ScrapBook Plus (1.9.24.40b3) 、 ScrapBook (1.5.12)、或較舊版的 ScrapBook X。本頁主要說明「最新版」(ScrapBook X 1.12.12) 與它們的相容情況。
 
 ### 配置設定的改變
 - ScrapBook X 已將偏好設定移至 `extensions.scrapbook.*` ，因此與舊版不共用偏好設定。如要查詢之前的設定，可在網址列輸入 `aboug:config` ，然後您可以手動將 `scrapbook.*` 的設定值複製到對應的 `extensions.scrapbook.*` 。
@@ -19,5 +19,3 @@ ScrapBook X 擴充了一些舊版沒有的資料屬性。目前已知的不相�
 
 ### 搜尋快取的改變
 ScrapBook X 調整了全文搜尋快取的規格，因此與舊版不相容。換用不同版本後，您必須更新全文搜尋快取，才能正常使用全文搜尋。
-
-如果快取是由舊版建立，更新快取有可能可能導致 Firefox 死當，此時請關閉 Firefox，手動移除 ScrapBook 目錄下的 ``cache.rdf`` 檔案，再重新啟動 Firefox 及更新快取。
