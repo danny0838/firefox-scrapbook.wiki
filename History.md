@@ -1,5 +1,15 @@
 # Revision History
 
+### Scrapbook X 1.12.12
+- UPDATE: No more record the original URL for not captured objects.
+- UPDATE: Adjusted the tooltip for some capture options.
+
+
+### Scrapbook X 1.12.10
+- UPDATE: Improve Output HTML user interface.
+- UPDATE: "Output HTML" no more creates "tree/search.js", which is merged into "search.html".
+
+
 ### Scrapbook X 1.12.6
 - UPDATE: Now suports the HTML5 "srcset" attribute for `<img>` and `<source>` elements.
 - UPDATE: Add review notes for AMO reviewers and possibly other developers.

@@ -1,5 +1,15 @@
 # 版本歷史
 
+### Scrapbook X 1.12.12
+- 更動：不再記錄未擷取物件的原始網址。
+- 更動：調整擷取細節中數個選項的提示文字。
+
+
+### Scrapbook X 1.12.10
+- 更動：改善「輸出 HTML 資料列表」的使用者界面。
+- 更動：「輸出 HTML 資料列表」不再產生 `tree/search.js`，將之併入 `search.html`。
+
+
 ### Scrapbook X 1.12.6
 - 更動：支援 HTML5 `<img>` 和 `<source>` 元素的 "srcset"。
 - 更動：加入 AMO 審核註記供 AMO 審核者或其他有意參與開發的人參考。
