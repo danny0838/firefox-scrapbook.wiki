@@ -35,7 +35,7 @@ ScrapBook 一般只會編輯擷取下來的網頁，但其實 ScrapBook 也可�
 - Firefox：不需額外設定即可使用。如要自行修改搜尋引擎以搜尋不同目錄中的本地剪貼簿，可在 `about:config` 設定 `security.fileuri.strict_origin_policy=false`。
 - Chrome：建立捷徑並在路徑後面加上參數 `--allow-file-access-from-files`。
 - Opera：`opera:config#UserPrefs|AllowFileXMLHttpRequest`。
-- Safari：Advanced -> "Show develop menu in menu bar"，"Develop" -> "Disable local file restrictions"、"Disable caches"。
+- Safari：`Advanced` -> `Show develop menu in menu bar`，`Develop` -> `Disable local file restrictions`、`Disable caches`。
 
 Then from the safari "Develop" menu, select "Disable local file restrictions",
 
