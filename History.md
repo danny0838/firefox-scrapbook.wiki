@@ -1,5 +1,10 @@
 # Revision History
 
+### Scrapbook X 1.12.13
+- FIXED: Search script of "Output HTML tree" doesn't handle user-denied http connection correctly.
+- UPDATE: Search script of "Output HTML tree" now defaults to answer "no" for http traffic confirmation.
+
+
 ### Scrapbook X 1.12.12
 - UPDATE: No more record the original URL for not captured objects.
 - UPDATE: Adjusted the tooltip for some capture options.
