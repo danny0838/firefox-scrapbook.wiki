@@ -81,10 +81,10 @@ ScrapBook X is committed to optimize the data format to fit the international st
 * Capture selection now supports multiple ranges.
 * More capture detail options:
   * Added options to determine whether to download media, fonts, or frames.
-  * Added an option "Link to source for those not to capture": which makes the element of images, medias, fonts, or frames be embedded and linked to the source rather than be removed if not checked for downloading.
+  * Added an option "Keep linking to the source for not-captured objects": which makes the element of images, medias, fonts, or frames be embedded and linked to the source rather than be removed if not checked for downloading.
   * Added an option "Reorganize Styles": which makes the inline, internal, and external stylesheets of the page be saved as original.
   * Added an option "Save with UTF-8 encoding": which, when unchecked, makes the web page be saved using the original encoding.
-  * Added an option "Capture as HTML": which captures plain text files, image files, XML files transformed to HTML via an XSLT, etc., be captured as HTML format, for latter editing and taking notes.
+  * Added an option "Capture presenting HTML for non-HTML files": which captures plain text files, image files, or XML files transformed to HTML via an XSLT, etc., as HTML format, for latter editing and taking notes.
 * "Download linked files" now supports more file extensions.
 * Options in the "In-depth capture" can be input a value more freely.
 * The current status and values of the form are no more saved when captured, due to a privacy concern.
