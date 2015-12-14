@@ -30,10 +30,14 @@ ScrapBook 一般只會編輯擷取下來的網頁，但其實 ScrapBook 也可�
 
 請注意：搜尋引擎會透過 AJAX 技術存取資料檔，由於需要把 rdf 資料檔下載下來才能搜尋，載入速度會比較慢，也會產生較大的網路流量，手機網路若沒吃到飽請小心使用。
 
-如果剪貼簿是放在本機，許多瀏覽器會基於安全性理由禁止用 AJAX 存取本機檔案，因而可能無法運作或需要額外設定：
+如果剪貼簿是放在本機，許多瀏覽器會基於安全性理由禁止用 AJAX 存取本機檔案，因而可能無法運作或需要修改設定，但請注意修改這些設定可能會帶來風險：
 
-- Firefox：不需額外設定即可使用。
+- Firefox：不需額外設定即可使用。如要自行修改搜尋引擎以搜尋不同目錄中的本地剪貼簿，可在 `about:config` 設定 `security.fileuri.strict_origin_policy=false`。
 - Chrome：建立捷徑並在路徑後面加上參數 `--allow-file-access-from-files`。
+- Opera：`opera:config#UserPrefs|AllowFileXMLHttpRequest`。
+- Safari：Advanced -> "Show develop menu in menu bar"，"Develop" -> "Disable local file restrictions"、"Disable caches"。
+
+Then from the safari "Develop" menu, select "Disable local file restrictions",
 
 ### (偽) hashtag 系統
 ScrapBook X 目前沒有原生的標籤(tag)系統，基於許多理由，加上開發完整的標籤系統有其複雜性，目前暫無實做打算。
