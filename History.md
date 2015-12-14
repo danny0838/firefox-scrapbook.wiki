@@ -1,5 +1,9 @@
 # Revision History
 
+### Scrapbook X 1.12.14
+- UPDATE: Search script of "Output HTML tree" now defaults to answer "yes" for http traffic confirmation again.
+
+
 ### Scrapbook X 1.12.13
 - FIXED: Search script of "Output HTML tree" doesn't handle user-denied http connection correctly.
 - UPDATE: Search script of "Output HTML tree" now defaults to answer "no" for http traffic confirmation.
