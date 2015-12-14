@@ -99,7 +99,7 @@ ScrapBook X is committed to optimize the data format to fit the international st
   * Added a link to the source url for each data items.
   * Every separators now shows its title.
   * A fixed link URL with hash is available for linking to the current browsed page in the framed index.
-  * Added a search page so that simple searching is available without ScrapBook.
+  * <u>**Added a search page**</u> so that fulltext searching is available without ScrapBook.
   * Allows customizing the style and the script of the "Output HTML tree" pages via `tree/custom.css` and `tree/custom.js`. Style file renamed to `tree/index.css` from `tree/output.css`, and updates automatically on every output.
 
 ### Data finding is easier
