@@ -212,10 +212,13 @@ ScrapBook 配有全文搜尋引擎，可用關鍵字詞搜尋擷取資料的任�
         <li><code>title:</code>：項目標題包含該關鍵字詞</li>
         <li><code>comment:</code>：項目評註包含該關鍵字詞</li>
         <li><code>content:</code>：項目全文包含該關鍵字詞</li>
+        <li><code>tcc:</code>：項目標題、全文或評註包含該關鍵字詞</li>
         <li><code>source:</code>：項目 URL 包含該關鍵字詞</li>
         <li><code>type:</code>：項目類型符合指定的名稱（可空白）。多次指定時以「或」的方式組合</li>
         <li><code>create:</code>：項目的建立日期在指定的時間範圍內</li>
         <li><code>modify:</code>：項目的修改日期在指定的時間範圍內</li>
+        <li><code>file:</code>：項目檔名包含該關鍵字詞</li>
+        <li><code>sort:</code>：將搜尋結果按指定的方式排序。可填入：id, title, comment, content, source, type, create, modify。</li>
       </ul>
     </td>
   </tr>
