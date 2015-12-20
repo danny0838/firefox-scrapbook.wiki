@@ -1,5 +1,9 @@
 # Revision History
 
+### Scrapbook X 1.12.16
+- Update: Adjust internal coding style. (No semantic change.)
+
+
 ### Scrapbook X 1.12.15
 - NEW: Add exporting, importing, and reseting preferences in Options > Advanced.
 - NEW: Add `tcc:` and `file:` commands to the search engine.
