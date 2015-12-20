@@ -134,6 +134,7 @@ ScrapBook X improved the user interface, making it more convenient to use.
 * Added an option "Group by Type" to the "Sort" dialog.
 * Added an advanced preference "Show notification on browsing a page having been captured", which makes ScrapBook to prompt an alert if you are browsing a web page that is already captured.
 * Added an advanced preference "Automatically output tree as HTML when data is changed", which makes ScrapBook to output the HTML tree on closing the datasource if there's a change in the database.
+* Added an advanced function to export, import, and reset preferences.
 
 ### Other changes
 
