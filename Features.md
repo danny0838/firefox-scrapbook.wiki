@@ -213,10 +213,13 @@ A fulltext engine is equipped on ScrapBook, and searching any keyword wherever i
         <li><code>title:</code>: the item title must include the keyword</li>
         <li><code>comment:</code>: the item comment must include the keyword</li>
         <li><code>content:</code>: the item content must include the keyword</li>
+        <li><code>tcc:</code>: the item title, content, or comment must include the keyword</li>
         <li><code>source:</code>: the item source (URL) must include the keyword</li>
         <li><code>type:</code>: the item type must match the keyword (can be empty). Multiple specifications are combined with "or" clause</li>
         <li><code>create:</code>: the item create time must be within the specified date interval</li>
         <li><code>modify:</code>: the item modify time must be within the specified date interval</li>
+        <li><code>file:</code>: the item filename must include the keyword</li>
+        <li><code>sort:</code>: sort the results using the given key. Available values: id, title, comment, content, source, type, create, modify.</li>
       </ul>
 	</td>
   </tr>
