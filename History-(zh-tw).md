@@ -7,8 +7,8 @@
 
 
 ### Scrapbook X 1.12.17
-- 更動：「將資料列表匯出為 HTML」現在會把開啟的資料夾顯示為不同風格。
-- 更動：「將資料列表匯出為 HTML」建立的 frame.html 再次使用 frame 技術，但仍支援獨立 ID 及自訂腳本。
+- 更動：「輸出 HTML 資料列表」現在會把開啟的資料夾顯示為不同風格。
+- 更動：「輸出 HTML 資料列表」建立的 frame.html 再次使用 frame 技術，但仍支援獨立 ID 及自訂腳本。
 
 
 ### Scrapbook X 1.12.16
@@ -20,18 +20,18 @@
 - 新增：搜尋引擎增加 `tcc:` 及 `file:` 指令。
 - 更動：DOM 擦子現在可作用於框架頁了。
 - 更動：DOM 擦子的 `de-widthify` 重新製作為 `de-wrapping`，可將目前選定物件及其所有父元素去除。
-- 更動：「將資料列表匯出為 HTML」建立的 frame.html 改為 HTML5 並使用 iframe 及 javascript，且可允許 `custom.js` 自訂腳本。
-- 更動：「將資料列表匯出為 HTML」建立的頁面現在有獨立的 ID 可供辨識。
+- 更動：「輸出 HTML 資料列表」建立的 frame.html 改為 HTML5 並使用 iframe 及 javascript，且可允許 `custom.js` 自訂腳本。
+- 更動：「輸出 HTML 資料列表」建立的頁面現在有獨立的 ID 可供辨識。
 - 修正：全文搜尋引擎的 `content:` 指令無法正常運作。
 
 
 ### Scrapbook X 1.12.14
-- 更動：「將資料列表匯出為 HTML」匯出之搜尋頁面改回預設允許 HTTP 連線。
+- 更動：「輸出 HTML 資料列表」產生之搜尋頁面改回預設允許 HTTP 連線。
 
 
 ### Scrapbook X 1.12.13
-- 修正：「將資料列表匯出為 HTML」匯出之搜尋頁面無法正常處理使用者拒絕 HTTP 連線的情況。
-- 更動：「將資料列表匯出為 HTML」匯出之搜尋頁面現在預設拒絕 HTTP 連線。
+- 修正：「輸出 HTML 資料列表」產生之搜尋頁面無法正常處理使用者拒絕 HTTP 連線的情況。
+- 更動：「輸出 HTML 資料列表」產生之搜尋頁面現在預設拒絕 HTTP 連線。
 
 
 ### Scrapbook X 1.12.12
