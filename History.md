@@ -1,5 +1,11 @@
 # Revision History
 
+### Scrapbook X 1.12.18
+- UPDATE: Use more precise create time for newly captured items.
+- UPDATE: "Combined View" now auto-adjusts frame heights on window resizing.
+- UPDATE: "Output HTML" page now loads more smoothly.
+
+
 ### Scrapbook X 1.12.17
 - UPDATE: "Output HTML tree" now displays opened folders in a different style.
 - UPDATE: "Output HTML tree" generated frame.html again uses frame, while supports id and custom scripting.
