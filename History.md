@@ -1,5 +1,9 @@
 # Revision History
 
+### Scrapbook X 1.12.19
+- FIXED: Prevent invalid UTF-8 characters be stored in the cache.rdf, which causes failure of the search script of "Output HTML tree".
+
+
 ### Scrapbook X 1.12.18
 - UPDATE: Use more precise create time for newly captured items.
 - UPDATE: "Combined View" now auto-adjusts frame heights on window resizing.
