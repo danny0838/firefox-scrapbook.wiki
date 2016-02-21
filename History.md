@@ -1,5 +1,9 @@
 # Revision History
 
+### Scrapbook X 1.12.21
+- Update: Adjust internal coding style. (No semantic change.)
+
+
 ### Scrapbook X 1.12.20
 - UPDATE: Now localizes the note template documentation with DTDs. (to fit Firefox protocol)
 
