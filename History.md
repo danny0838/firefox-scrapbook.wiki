@@ -1,5 +1,9 @@
 # Revision History
 
+### Scrapbook X 1.12.23
+- Update: Adjust internal coding style. (No semantic change.)
+
+
 ### Scrapbook X 1.12.22
 - NEW: Add an option to save files in ASCII filename in Options > Advanced.
 - UPDATE: Generates simpler codes for index.html when capturing files.
