@@ -1,6 +1,6 @@
 ## Differences between ScrapBook X and ScrapBook Plus and ScrapBook
 
-The following is a simple introduction of the primary differences of ScrapBook X (1.12.6) with ScrapBook Plus (1.9.24.40b3) and ScrapBook (1.5.13), if not otherwise specified.
+The following is a simple introduction of the primary differences of ScrapBook X (1.12.24) with ScrapBook Plus (1.9.24.40b3) and ScrapBook (1.5.13), if not otherwise specified.
 
 ### No more annoying bugs
 
@@ -15,14 +15,15 @@ The following is a simple list of issues, which have been repaired in ScrapBook 
   * The order of the frame pages (frame, iframe) are frequently messed up after captured.
   * The title of the data item is incorrect when a web page on the local device is captured (ScrapBook).
   * Capture selection gets malformed result if `<pre>` tags are involved.
+  * Capture link fails if the target is an attachment file.
   * "All Links in the Selection", "All Open Tabs in the Window", and "All Local HTMLs in a Directory" do not work as expected in a multiple capture (ScrapBook Plus).
   * Some HTTP error codes, such as 400, 401, 402, and 502, cannot be recognized in an in-depth/multiple capture, which causes an error.
   * "ScrapBook" instead of the webpage title is always shown in the title field in an in-depth/multiple capture (ScrapBook Plus).
   * The Sitemap function doesn't work after an in-depth capture (ScrapBook).
   * Multiple dialogs are prompted in a single call of re-capture.
 * Fulltext search:
-  * Keywords containing some chars, such as ``#``, ``%``, ``&``, ``*``, ``=``, or ``+``, causes an error of the search engine. (Now they are searched normally.)
-  * A keyword using exclusion and quote rule is mis-recognized as a regular expression. For example, a keyword ``-"1.5"`` excludes pages containing ``125``.
+  * Keywords containing some chars, such as `#`, `%`, `&`, `*`, `=`, or `+`, causes an error of the search engine. (Now they are searched normally.)
+  * A keyword using exclusion and quote rule is mis-recognized as a regular expression. For example, a keyword `-"1.5"` excludes pages containing `125`.
   * There is not an adequate notice when there's a syntax error in the regular expression input causing an interruption of the search process.
   * The separator between the "Folder" and the "HTML" (renamed to "File" in ScrapBook X) fields cannot be dragged for adjustment.
   * Frame pages are not indexed properly in certain cases.
@@ -36,13 +37,13 @@ The following is a simple list of issues, which have been repaired in ScrapBook 
   * An edit or delete causes a partial change on a highlight or an inline annotation consists of multiple HTML elements by creation on a crossing selection range.
   * The sticky annotation is sometimes anchored on an inappropriate HTML element, causing a dislocation after saved and reopened.
   * The web page title of the combined page is the title of the first item being combined instead of the one provided (ScrapBook Plus).
-  * The combine wizard, combine-view, or the "Output HTML tree" could result in an error during the output or a chaotic layout when there are special chars (such as ``&``, ``"``, or ``'``) or syntax (such as a double quote pair or a ``-->``) in the titles, links, or stylesheets.
+  * The combine wizard, combine-view, or the "Output HTML tree" could result in an error during the output or a chaotic layout when there are special chars (such as `&`, `"`, or `'`) or syntax (such as a double quote pair or a `-->`) in the titles, links, or stylesheets.
 * Others:
   * Sometimes the new folder is created relative to a previously selected item even if the "Root Folder" is checked in the "Pick Folder" dialog.
   * The proper window caption is never provided by the "Before changing the location folder, you should close the window:" error alert.
   * When a filtering search is active, deleting a folder do not delete its descendant items properly. They no longer exist in any folder and will not be cleared until deactivating the filtering search and deleting some other items. (Since the version fixing this issue, items not deleted properly before can be detected and deleted via the "Calaulate" dialog)
   * A correct sorting result is not obtained from the initial run and must be obtained by switching repeatedly in the Import/Export Manager, the "Calculate" dialog, and so on.
-  * HTML special chars (such as ``&``, ``"``, and ``'``) or consecutive spaces cannot be rendered properly sometimes by the combine page, combined-view, output HTML tree, or so.
+  * HTML special chars (such as `&`, `"`, and `'`) or consecutive spaces cannot be rendered properly sometimes by the combine page, combined-view, output HTML tree, or so.
   * Sometimes link indicators are not applied to frame pages, and requires repetitive toggling.
   * Fulltext search result is always opened in a new tab if the cache data is small.
   * Unable to change the ScrapBook directory path until restarting Firefox if a bad path has been previously used.
@@ -68,7 +69,7 @@ Another of the most important changes in ScrapBook X is adding the <u>**note pag
 
 Images or multimedia copied from web pages or applications are usually stored on the web or in a temporary directory, and could be lost easily. A feature "Localize Embedded External Media" is available for note pages to actually save them into the ScrapBook data directory, so that they wouldn't be lost anymore.
 
-Note pages have their template customizable (via the ``notex_template.html`` in the ScrapBook directory), are more precisely to be indexed, and are very suitable for taking notes freely.
+Note pages have their template customizable (via the `notex_template.html` in the ScrapBook directory), are more precisely to be indexed, and are very suitable for taking notes freely.
 
 Besides, some functions useful for knowledge management are added:
 * **Lock item**: for files with special importance or with an intension to have native HTML codes kept, right-clicking on an item in the ScrapBook sidebar and lock it using the property dialog, and they wouldn't be edited or saved by ScrapBook anymore. (You can still open the data directory and edit the source files with other applications)
