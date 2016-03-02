@@ -1,5 +1,13 @@
 # 版本歷史
 
+### Scrapbook X 1.12.26
+- 修正：目標 HTTP header contentType 未宣告時視為 HTML 頁面處理。
+
+
+### Scrapbook X 1.12.25
+- 修正：避免擷取連結遇到 URL 使用特殊 HTTP header 宣告時的問題。
+
+
 ### Scrapbook X 1.12.24
 - 修正：深層擷取在勾選「動態腳本」時很容易出錯中止。
 - 修正：擷取連結在目標是附檔時無法正常擷取。
