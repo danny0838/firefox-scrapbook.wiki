@@ -1,5 +1,9 @@
 # Revision History
 
+### Scrapbook X 1.12.30
+- FIXED: Adjusted the internal script of "Output HTML tree" page to prevent a potential compatibility issue in certain browsers.
+
+
 ### Scrapbook X 1.12.29
 - FIXED: Capture file or link now uses an appropraite file extension defined by the HTTP header.
 - FIXED: If "Keep linking to the source" is set and "Styles" is not set, make stylesheets links link to the source and preserves internal stylesheets.
