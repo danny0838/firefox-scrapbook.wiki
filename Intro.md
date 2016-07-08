@@ -20,3 +20,5 @@ Simply download and install a desired version from the [Firefox Addon](https://a
 Moreover, you can select a revision from the [source repository](https://github.com/danny0838/firefox-scrapbook), download the zip pack, **rename the downloaded file extension to .xpi**, and then drag it into Firefox to install the desired version.
 
 **If you were using ScrapBook or ScrapBook Plus, be sure to disable or remove them before using ScrapBook X, to prevent a possible conflict.**
+
+You can find the revision history [here](https://raw.githubusercontent.com/danny0838/firefox-scrapbook/master/RELEASE.txt).
