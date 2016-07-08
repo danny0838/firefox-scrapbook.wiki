@@ -21,4 +21,4 @@ ScrapBook X 與 ScrapBook Plus 及 ScrapBook 之差異可參考[這裡](https://
 
 **如先前有使用 ScrapBook 或 ScrapBook Plus 等附加元件，請將它們全部停用或移除，以避免衝突。**
 
-您可以在[這裡](https://raw.githubusercontent.com/danny0838/firefox-scrapbook/master/RELEASE.txt)找到過去所有版本的更動記錄。
+過去所有版本更動記錄可以在[這裡](https://raw.githubusercontent.com/danny0838/firefox-scrapbook/master/RELEASE.txt)找到。
