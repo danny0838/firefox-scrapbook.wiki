@@ -21,4 +21,4 @@ Moreover, you can select a revision from the [source repository](https://github.
 
 **If you were using ScrapBook or ScrapBook Plus, be sure to disable or remove them before using ScrapBook X, to prevent a possible conflict.**
 
-A list of all ScrapBook X revisions are available [here](https://raw.githubusercontent.com/danny0838/firefox-scrapbook/master/RELEASE.txt).
+A list of all ScrapBook X revisions are available [here](https://raw.githubusercontent.com/danny0838/firefox-scrapbook/master/RELEASE.txt) (may not include beta revisions).
