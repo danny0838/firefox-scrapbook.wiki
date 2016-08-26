@@ -1,1 +1,1 @@
-# Differences between ScrapBook X and ScrapBook Plus and ScrapBook
+# Differences between ScrapBook versions
