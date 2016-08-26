@@ -1,20 +1,9 @@
 ## Table of Contents
 
-### English
-1. [Introduction](https://github.com/danny0838/firefox-scrapbook/wiki/Intro)
-1. [Features](https://github.com/danny0838/firefox-scrapbook/wiki/Features)
-1. [Specificity](https://github.com/danny0838/firefox-scrapbook/wiki/Diffs)
-1. [Tips](https://github.com/danny0838/firefox-scrapbook/wiki/Tips)
-1. [Addons](https://github.com/danny0838/firefox-scrapbook/wiki/Addons)
-1. [Compatibility](https://github.com/danny0838/firefox-scrapbook/wiki/Compatibility)
-1. [Join Us](https://github.com/danny0838/firefox-scrapbook/wiki/Contribute)
-
-### 中文
-1. [簡介](https://github.com/danny0838/firefox-scrapbook/wiki/Intro-(zh-tw))
-1. [功能特色](https://github.com/danny0838/firefox-scrapbook/wiki/Features-(zh-tw))
-1. [獨家功能](https://github.com/danny0838/firefox-scrapbook/wiki/Diffs-(zh-tw))
-1. [小技巧](https://github.com/danny0838/firefox-scrapbook/wiki/Tips-(zh-tw))
-1. [附加元件](https://github.com/danny0838/firefox-scrapbook/wiki/Addons-(zh-tw))
-1. [相容性](https://github.com/danny0838/firefox-scrapbook/wiki/Compatibility-(zh-tw))
-1. [資料規格](https://github.com/danny0838/firefox-scrapbook/wiki/Scheme-(zh-tw))
-1. [參與我們](https://github.com/danny0838/firefox-scrapbook/wiki/Contribute-(zh-tw))
+1. [Introduction](./Intro)
+1. [Features](./Features)
+1. [Specificity](./Diffs)
+1. [Tips](./Tips)
+1. [Addons](./Addons)
+1. [Compatibility](./Compatibility)
+1. [Join Us](./Contribute)
