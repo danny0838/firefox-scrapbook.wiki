@@ -6,4 +6,5 @@
 1. [Tips](./Tips)
 1. [Addons](./Addons)
 1. [Compatibility](./Compatibility)
+1. [Data Scheme](./Scheme)
 1. [Join Us](./Contribute)
