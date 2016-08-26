@@ -10,9 +10,9 @@
 * **Edit data**: Can add highlights, comments, annotations, and even edits the source html for the captured pages.
 * **Take notes**: Can store local files or create note pages, and edit them as easy as editing web pages.
 * **Input and output data**: Can combine multiple data items into one; can generate HTML tree list and make a static scrapbook site; can config a multiple scrapbook structure and none interferes others; can import and export data items for backup or exchange.
-* **Addons**: Some Firefox addon can be integrated with ScrapBook and extends its power, such as [these ones](https://github.com/danny0838/firefox-scrapbook/wiki/Addons).
+* **Addons**: Some Firefox addon can be integrated with ScrapBook and extends its power, such as [these ones](./Addons).
 
-For differences of ScrapBook X with ScrapBook Plus and ScrapBook? See [here](https://github.com/danny0838/firefox-scrapbook/wiki/Diffs).
+For differences of ScrapBook X with ScrapBook Plus and ScrapBook? See [here](./Diffs).
 
 ## Installation
 Simply download and install a desired version from the [Firefox Addon](https://addons.mozilla.org/en-us/firefox/addon/scrapbook-x/).
