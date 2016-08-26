@@ -1,8 +1,8 @@
-## Differences between ScrapBook X and ScrapBook Plus and ScrapBook
+# Differences between ScrapBook X and ScrapBook Plus and ScrapBook
 
 The following is a summary of the primary differences of ScrapBook X (1.12.26) with ScrapBook Plus (1.9.24.40) and ScrapBook (1.5.13), if not otherwise specified.
 
-### No more annoying bugs
+## No more annoying bugs
 
 ScrapBook has been powerful and popular since 10 years ago. However, the long-term accumulation of bugs results in a great distress in using it. <u>**Debugging is deemed as the top priority of ScrapBook X**</u>, to give you back what ought to be experienced in scrapbooking!
 
@@ -49,7 +49,7 @@ The following is a simple list of issues, which have been repaired in ScrapBook 
   * Unable to change the ScrapBook directory path until restarting Firefox if a bad path has been previously used.
   * Fixed several potential issues related with the UI or data value of the highlight custimization dialog.
 
-### Powerful editor tools
+## Powerful editor tools
 
 One of the most important changes in ScrapBook X is adding the <u>**HTML Editor**</u> button in the editor toolbar. When activated, the web page content becomes completely editable, and commands, which and whose corresponding hotkeys are listed in the context menu, for modifying format, inserting links, inserting files, etc, becomes available.
 
@@ -63,7 +63,7 @@ Other improvements of the editor functions include:
 * New feature: middle-click on the eraser tool button to delete ScrapBook notes in the selection.
 * New feature: view the directory of the current page by clicking on the icon next to the title of the editor or info toolbar.
 
-### Evolved to a note-taking and knowledge management software
+## Evolved to a note-taking and knowledge management software
 
 Another of the most important changes in ScrapBook X is adding the <u>**note page**</u>, which can be created in the sidebar or the "Manage" windows and automatically enters the HTML edit mode (can be turned off in the preference options). Note pages are extremely useful for clipping, editing, and re-organizing the contents from web pages or elsewhere.
 
@@ -75,7 +75,7 @@ Besides, some functions useful for knowledge management are added:
 * **Lock item**: for files with special importance or with an intension to have native HTML codes kept, right-clicking on an item in the ScrapBook sidebar and lock it using the property dialog, and they wouldn't be edited or saved by ScrapBook anymore. (You can still open the data directory and edit the source files with other applications)
 * **Copy item**: which is useful for duplicating an item for further processing for different purposes.
 
-### Data preservation is more precise
+## Data preservation is more precise
 
 ScrapBook X is committed to optimize the data format to fit the international standard, to have the best compatibility, and to be accessed on any platform.
 
@@ -103,7 +103,7 @@ ScrapBook X is committed to optimize the data format to fit the international st
   * <u>**Added a search page**</u> so that fulltext searching is available without ScrapBook.
   * Allows customizing the style and the script of the index and search pages of "Output HTML tree" via `tree/custom.css` and `tree/custom.js`. The style file has been renamed to `tree/index.css` from `tree/output.css`, and updates automatically on every output.
 
-### Data finding is easier
+## Data finding is easier
 
 ScrapBook X improved the fulltext search engine and the manage interface, making data finding easier.
 
@@ -115,7 +115,7 @@ ScrapBook X improved the fulltext search engine and the manage interface, making
 * Reworked "**List View**", which lists all data items (excluding folders) in the "Manage" window, and can be sorted.
 * ScrapBook X now records the creation and modification dates. It's easy to find "recently added", "recently modified", etc., items by taking the advantages of the new List View and the sorting features.
 
-### User interface is more humane
+## User interface is more humane
 
 ScrapBook X improved the user interface, making it more convenient to use.
 
@@ -137,6 +137,6 @@ ScrapBook X improved the user interface, making it more convenient to use.
 * Added an advanced preference "Automatically output tree as HTML when data is changed", which makes ScrapBook to output the HTML tree on closing the datasource if there's a change in the database.
 * Added an advanced function to export, import, and reset preferences.
 
-### Other changes
+## Other changes
 
 * The namespace of the preferences moved from "scrapbook" to "extensions.scrapbook", to fit the Firefox protocol.

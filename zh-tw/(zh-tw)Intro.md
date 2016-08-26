@@ -1,4 +1,4 @@
-## 簡介
+# 簡介
 Firefox 附加元件 [ScrapBook X](https://addons.mozilla.org/firefox/addon/scrapbook-x/) 是基於 [ScrapBook Plus](https://addons.mozilla.org/firefox/addon/scrapbook-plus/) 的衍生作品，並整合了部分 [ScrapBook](https://addons.mozilla.org/firefox/addon/scrapbook/) 最新版本的特性。
 
 ## [功能特色](./(zh-tw)Features)

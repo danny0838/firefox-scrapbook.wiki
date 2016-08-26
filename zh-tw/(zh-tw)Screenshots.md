@@ -1,4 +1,4 @@
-## 螢幕截圖
+# 螢幕截圖
 
 <a href="./images/screenshots/064.png"><img src="./images/screenshots/064.png" alt="" width="500"></a><br> 
 用 ScrapBook 打造個人剪貼本

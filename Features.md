@@ -1,6 +1,6 @@
-## Features
+# Features
 
-### Capture the webpage faithfully
+## Capture the webpage faithfully
 
 <a href="./images/screenshots/021.png" title="Source page"><img src="./images/screenshots/021.png" alt="Source page" height="100"></a>
 <a href="./images/screenshots/050.png" title="Capture page 1"><img src="./images/screenshots/050.png" alt="Capture page 1" height="100"></a>
@@ -16,7 +16,7 @@ ScrapBook perfectly captures the screen displayed one the browser without losing
 The capture time, source url, and so on are recorded for later reference. Right-click on the item > [Properties] to view them. Additionally, right-click > [Source url] to head the source url.
 
 
-### Abundant capture methods
+## Abundant capture methods
 
 ScrapBook provides abundant methods to capture data. Just choose the easiest ones!
 
@@ -141,7 +141,7 @@ Main manipulations starts from **ScrapBook toolbar icon**. Customize the Firefox
 </table>
 
 
-### Capture partial content
+## Capture partial content
 
 <a href="./images/screenshots/025.png" title="Capture Detail"><img src="./images/screenshots/025.png" alt="Capture Detail" height="150"></a>
 <a href="./images/screenshots/026.png" title="Capture Detail Window"><img src="./images/screenshots/026.png" alt="Capture Detail Window" height="150"></a>
@@ -154,7 +154,7 @@ ScrapBook supports many capture settings. Generally [capture as] can be used to 
 [Edit before capture] in the ScrapBook status menu can be used to edit a page before a capture.
 
 
-### Extensive capture
+## Extensive capture
 
 <a href="./images/screenshots/054.png" title="Capture Detail Window"><img src="./images/screenshots/054.png" alt="Capture Detail Window" height="150"></a>
 <a href="./images/gomita/DownloadLinkedFiles.png" title="Download Linked Files"><img src="./images/gomita/DownloadLinkedFiles.png" alt="Download Linked Files" height="150"></a>
@@ -176,14 +176,14 @@ ScrapBook supports many capture settings. Generally [capture as] can be used to 
 [Capture Multiple URLs] can be used to subsequently capture multiple web pages, such as all tabs in the current window, all links in a web page, etc.
 
 
-### Manage data
+## Manage data
 
 <a href="./images/screenshots/029.png" title="Manage Captured Data"><img src="./images/screenshots/029.png" alt="Manage Captured Data" height="150"></a>
 
 ScrapBook data is stored and managed via a tree structure. Folders and separators can be added, using any title and having no char limit. ScrapBook data items can be moved and resorted just as simple as bookmarks.
 
 
-### Search data
+## Search data
 
 A fulltext engine is equipped on ScrapBook, and searching any keyword wherever in the data is available.
 
@@ -250,7 +250,7 @@ Filter search with item title, comment, ID, URL, or so is available besides full
 Right click > [Manage Folder], and input keyword in the manage window to limit the search range in a folder and its subfolders.
 
 
-### Edit data
+## Edit data
 
 <a href="./images/gomita/EditToolbar-2.png" title="Edit Comment"><img src="./images/gomita/EditToolbar-2.png" alt="Edit Comment" height="150"></a>
 <a href="./images/gomita/Highlighter-3.png" title="Edit Data"><img src="./images/gomita/Highlighter-3.png" alt="Edit Data" height="150"></a>
@@ -265,7 +265,7 @@ ScrapBook provides rich edit functions. You can add comments, hightlights, and a
 * Use the **HTML editor** ![HTML Editor Button](./images/icons/edit_html.png) to enter the edit mode to edit the web page content directly. Hotkey functions are available, such as bold, italic, color, paragraph foramt, and viewing and editing the source code, etc.
 
 
-### Take notes
+## Take notes
 
 <a href="./images/screenshots/032.png" title="Create a Note Page"><img src="./images/screenshots/032.png" alt="Create a Note P" height="150"></a>
 
@@ -276,9 +276,9 @@ ScrapBook X provides a feature to create note pages, which are web pages that en
 Images pasted in a note page are mostly linked to an external url or a temp file on the local disk. [Localize Embedded External Media] can be used to save them actually in the ScrapBook data folder.
 
 
-### Data input and output
+## Data input and output
 
-#### Combining pages
+### Combining pages
 
 <a href="./images/screenshots/034.png" title="Combine Wizard 1"><img src="./images/screenshots/034.png" alt="Combine Wizard 1" height="150"></a>
 <a href="./images/screenshots/035.png" title="Combine Wizard 2"><img src="./images/screenshots/035.png" alt="Combine Wizard 2" height="150"></a>
@@ -286,7 +286,7 @@ Images pasted in a note page are mostly linked to an external url or a temp file
 
 Use the [Combine Wizard] to combine multiple items into one, for a simplified contents or a better print.
 
-#### Output HTML tree
+### Output HTML tree
 
 <a href="./images/screenshots/036.png" title="Output HTML tree 1"><img src="./images/screenshots/036.png" alt="Output HTML tree 1" height="150"></a>
 <a href="./images/screenshots/037.png" title="Output HTML tree 2"><img src="./images/screenshots/037.png" alt="Output HTML tree 2" height="150"></a>
@@ -298,7 +298,7 @@ The full ScrapBook data list can be output into an HTML file, located at the *tr
 
 The hash-fixed address of an opened data page can be viewed and copied from the address bar if the output is with a frame.
 
-#### Multiple ScrapBook
+### Multiple ScrapBook
 
 <a href="./images/screenshots/056.png" title="Entering the Preference Setting"><img src="./images/screenshots/056.png" alt="Entering the Preference Setting" height="120"></a>
 <a href="./images/screenshots/057.png" title="Activating Multiple ScrapBook"><img src="./images/screenshots/057.png" alt="Activating Multiple ScrapBook" height="120"></a>
@@ -307,14 +307,14 @@ The hash-fixed address of an opened data page can be viewed and copied from the 
 
 The data store location can be configured at [Tools] > [Options] > [Organize]. A mulpitle-data-folder scheme can be activated via the [Enable Multi-ScrapBook] option. An extra button for switching and managing the data folder(s) to use is added to the sidebar after checking it.
 
-#### Backing up and sharing the Scrapbook directory
+### Backing up and sharing the Scrapbook directory
 
 <a href="./images/screenshots/039.png" title="Scrapbook Directory 1"><img src="./images/screenshots/039.png" alt="Scrapbook Directory 1" height="150"></a>
 <a href="./images/screenshots/040.png" title="Scrapbook Directory 2"><img src="./images/screenshots/040.png" alt="Scrapbook Directory 2" height="150"></a>
 
 Use [ScrapBook Directory] to open the current ScrapBook directory, which can be backuped to another machine, be uploaded to a web space for sharing, or be synced or shared to another place via Dropbox, Google Drive, or other cloud syncing service.
 
-#### Importing and exporting data items
+### Importing and exporting data items
 
 <a href="./images/screenshots/041.png" title="Importing and Exporting 1"><img src="./images/screenshots/041.png" alt="Importing and Exporting 1" height="150"></a>
 <a href="./images/screenshots/042.png" title="Importing and Exporting 2"><img src="./images/screenshots/042.png" alt="Importing and Exporting 2" height="150"></a>
@@ -322,12 +322,12 @@ Use [ScrapBook Directory] to open the current ScrapBook directory, which can be 
 Besides backing up the whole ScrapBook directory, the [Import / Export] wizard can be used to backup individual data item to local, or to import from local to ScrapBook, which can be used for backup or exchanging.
 
 
-### Addons
+## Addons
 
 <a href="./images/screenshots/060.png" title="ScrapBook addons"><img src="./images/screenshots/060.png" alt="ScrapBook addons" height="150"></a>
 
 Some Firefox addon can be integrated with ScrapBook and extends its power, such as [these ones](http://github.com/danny0838/firefox-scrapbook/wiki/Addons).
 
 
-### More information
+## More information
 * [ScrapBook official site](http://www.xuldev.org/scrapbook/), built by Gomita, the premier author of ScrapBook.

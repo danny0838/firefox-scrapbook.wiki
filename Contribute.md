@@ -1,4 +1,4 @@
-## Contribute
+# Contribute
 ScrapBook X is an open source project, released with [MPL 2.0](https://www.mozilla.org/MPL/2.0/).
 
 Any issue or feedback can be reported to the [Issues section of the source repository](https://github.com/danny0838/firefox-scrapbook/issues), and any contribution is wellcome. 

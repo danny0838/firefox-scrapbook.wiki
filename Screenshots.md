@@ -1,4 +1,4 @@
-## Screenshots
+# Screenshots
 
 <a href="./images/screenshots/064.png"><img src="./images/screenshots/064.png" alt="" width="500"></a><br> 
 ScrapBook as a personal scrapbook

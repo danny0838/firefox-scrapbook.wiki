@@ -1,6 +1,6 @@
-## 功能特色
+# 功能特色
 
-### 忠實擷取網頁
+## 忠實擷取網頁
 
 <a href="./images/screenshots/021.png" title="原始網頁"><img src="./images/screenshots/021.png" alt="原始網頁" height="100"></a>
 <a href="./images/screenshots/050.png" title="擷取網頁 1"><img src="./images/screenshots/050.png" alt="擷取網頁 1" height="100"></a>
@@ -16,7 +16,7 @@ ScrapBook 可忠實擷取瀏覽器呈現出的網頁原始樣貌，不漏失任�
 ScrapBook 會自動記錄擷取時間、原始網址等資訊供後續查照。可在側欄中的資料項目上右擊 > [屬性] 檢視之，右擊 > [開啟原始網址] 可直接連往原始網址。
 
 
-### 多樣的擷取方式
+## 多樣的擷取方式
 
 ScrapBook 提供多種擷取方式，可選擇最順手的方式操作。
 
@@ -140,7 +140,7 @@ ScrapBook 的主要操作是從 **ScrapBook 工具列按鈕**開始，初安裝�
 </table>
 
 
-### 擷取部分內容
+## 擷取部分內容
 
 <a href="./images/screenshots/025.png" title="擷取網頁細節"><img src="./images/screenshots/025.png" alt="擷取網頁細節" height="150"></a>
 <a href="./images/screenshots/026.png" title="擷取細節視窗"><img src="./images/screenshots/026.png" alt="擷取細節視窗" height="150"></a>
@@ -153,7 +153,7 @@ ScrapBook 支援多種擷取方式，一般可用「擷取網頁細節」指定�
 在 ScrapBook 工具列按鈕下拉選單點擊「編輯後擷取」，可先編輯網頁再擷取。
 
 
-### 大規模擷取
+## 大規模擷取
 
 <a href="./images/screenshots/054.png" title="擷取細節視窗"><img src="./images/screenshots/054.png" alt="擷取細節視窗" height="150"></a>
 <a href="./images/gomita/DownloadLinkedFiles.png" title="下載連結"><img src="./images/gomita/DownloadLinkedFiles.png" alt="下載連結" height="150"></a>
@@ -175,14 +175,14 @@ ScrapBook 支援多種擷取方式，一般可用「擷取網頁細節」指定�
 可用「擷取多重 URL」功能將多個網頁一一擷取下來，例如目前視窗開啟的所有分頁、網頁中的所有連結等等。
 
 
-### 管理擷取資料
+## 管理擷取資料
 
 <a href="./images/screenshots/029.png" title="管理擷取資料"><img src="./images/screenshots/029.png" alt="管理擷取資料" height="150"></a>
 
 ScrapBook 是以樹狀結構管理擷取資料，可自行建立資料夾、分隔線，可任意修改標題而無檔名的諸多字元限制，亦可任意移動及排序資料項目，就像管理書籤一般輕鬆寫意。
 
 
-### 搜尋擷取資料
+## 搜尋擷取資料
 
 ScrapBook 配有全文搜尋引擎，可用關鍵字詞搜尋擷取資料的任何片段。
 
@@ -250,7 +250,7 @@ ScrapBook 配有全文搜尋引擎，可用關鍵字詞搜尋擷取資料的任�
 右擊資料夾 > [管理資料夾]，然後在管理視窗輸入關鍵字詞搜尋，可限定搜尋範圍於該資料夾及其子資料夾中。
 
 
-### 編輯擷取資料
+## 編輯擷取資料
 
 <a href="./images/gomita/EditToolbar-2.png" title="編輯評注"><img src="./images/gomita/EditToolbar-2.png" alt="編輯評注" height="150"></a>
 <a href="./images/gomita/Highlighter-3.png" title="編輯資料"><img src="./images/gomita/Highlighter-3.png" alt="編輯資料" height="150"></a>
@@ -265,7 +265,7 @@ ScrapBook 有豐富的編輯功能，可為擷取的資料加上評注、標示�
 * **HTML 編輯器** ![HTML 編輯器按鈕](./images/icons/edit_html.png) 可進入編輯模式直接編輯網頁內容，亦提供多種功能如設定粗體、斜體、顏色、段落格式、檢視及修改原始碼等等，這些功能及其對應的快捷鍵可在右鍵選單中找到。
 
 
-### 數位筆記
+## 數位筆記
 
 <a href="./images/screenshots/032.png" title="建立筆記頁面"><img src="./images/screenshots/032.png" alt="建立筆記頁面" height="150"></a>
 
@@ -276,9 +276,9 @@ ScrapBook X 可建立筆記頁面，筆記頁面會自動進入 HTML 編輯模�
 複製貼上圖片時，通常是連結到外部網址或本機的暫存檔案，如要將這些外連圖片確實儲存進資料庫，可用「將內嵌的外部媒體存入資料目錄」。
 
 
-### 輸入與輸出資料
+## 輸入與輸出資料
 
-#### 資料合併
+### 資料合併
 
 <a href="./images/screenshots/034.png" title="合併精靈 1"><img src="./images/screenshots/034.png" alt="合併精靈 1" height="150"></a>
 <a href="./images/screenshots/035.png" title="合併精靈 2"><img src="./images/screenshots/035.png" alt="合併精靈 2" height="150"></a>
@@ -286,7 +286,7 @@ ScrapBook X 可建立筆記頁面，筆記頁面會自動進入 HTML 編輯模�
 
 ScrapBook 可用合併精靈將多份資料合併成一份，以便精省資訊或列印輸出。
 
-#### 輸出 HTML 資料列表
+### 輸出 HTML 資料列表
 
 <a href="./images/screenshots/036.png" title="輸出 HTML 資料列表 1"><img src="./images/screenshots/036.png" alt="輸出 HTML 資料列表 1" height="150"></a>
 <a href="./images/screenshots/037.png" title="輸出 HTML 資料列表 2"><img src="./images/screenshots/037.png" alt="輸出 HTML 資料列表 2" height="150"></a>
@@ -300,7 +300,7 @@ ScrapBook 可將資料列表以 HTML 格式輸出到 ScrapBook 目錄下的 *tre
 
 如有輸出頁框，在瀏覽特定資料頁面時，可從網址列複製含 hash 值的固定連結。
 
-#### 多重 ScrapBook
+### 多重 ScrapBook
 
 <a href="./images/screenshots/056.png" title="進入偏好設定"><img src="./images/screenshots/056.png" alt="進入偏好設定" height="120"></a>
 <a href="./images/screenshots/057.png" title="啟用多重 ScrapBook"><img src="./images/screenshots/057.png" alt="啟用多重 ScrapBook" height="120"></a>
@@ -309,14 +309,14 @@ ScrapBook 可將資料列表以 HTML 格式輸出到 ScrapBook 目錄下的 *tre
 
 [工具] > [設定] 可調整 ScrapBook 的許多設定，其中可在 [組織設定] 分頁設定資料存放目錄，如勾選 [啟用多重 ScrapBook 功能]，可設定使用多個資料庫目錄，啟用後會看到側欄多了一個圖示，點擊之可切換及管理要使用的資料庫。
 
-#### 備份及分享整個 ScrapBook 目錄
+### 備份及分享整個 ScrapBook 目錄
 
 <a href="./images/screenshots/039.png" title="ScrapBook 目錄 1"><img src="./images/screenshots/039.png" alt="ScrapBook 目錄 1" height="150"></a>
 <a href="./images/screenshots/040.png" title="ScrapBook 目錄 2"><img src="./images/screenshots/040.png" alt="ScrapBook 目錄 2" height="150"></a>
 
 [開啟 ScrapBook 目錄] 會開啟目前的 ScrapBook 目錄，可將此目錄備份至其他機器、上傳至網路空間分享給他人，亦可透過 Dropbox 或 Google Drive 等雲端同步服務將此目錄同步或分享至他處。
 
-#### 匯入及匯出單筆資料
+### 匯入及匯出單筆資料
 
 <a href="./images/screenshots/041.png" title="匯入與匯出 1"><img src="./images/screenshots/041.png" alt="匯入與匯出 1" height="150"></a>
 <a href="./images/screenshots/042.png" title="匯入與匯出 2"><img src="./images/screenshots/042.png" alt="匯入與匯出 2" height="150"></a>
@@ -324,12 +324,12 @@ ScrapBook 可將資料列表以 HTML 格式輸出到 ScrapBook 目錄下的 *tre
 除備份整個 ScrapBook 目錄以外，亦可用 [匯入 / 匯出] 精靈將 ScrapBook 資料庫中的資料項目備份到本機，或將本機資料匯入，可利用此功能備份保存或與他人交換資料。
 
 
-### 附加元件
+## 附加元件
 
 <a href="./images/screenshots/060.png" title="ScrapBook 的附加元件"><img src="./images/screenshots/060.png" alt="ScrapBook 的附加元件" height="150"></a>
 
 ScrapBook 可搭配專屬的附加元件擴充其功能，如[這裡](./(zh-tw)Addons)列出的附加元件。
 
 
-### 更多資訊
+## 更多資訊
 ScrapBook 自早期版本即廣受歡迎，連續三屆於台灣社群 Firefox TOP15 擴充套件均榜上有名（[第一屆](http://moztw.org/firefox/extension_top_15/1nd.shtml)、[第二屆](http://moztw.org/firefox/extension_top_15/2nd.shtml)、[第三屆](http://moztw.org/firefox/extension_top_15/)），網路上有不少資訊，您可上網[搜尋相關介紹](https://www.google.com.tw/#q=firefox+scrapbook)或參考[原 ScrapBook 官網](http://www.xuldev.org/scrapbook/)的介紹。
