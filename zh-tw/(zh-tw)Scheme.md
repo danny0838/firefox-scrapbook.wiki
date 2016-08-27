@@ -41,13 +41,13 @@
 * ``sitemap.xsl``：多層儲存後網站導覽所調用的樣式表，可自訂，或刪除令 ScrapBook 自動產生預設內容。
 
 ### 資料項主頁 ``data/<ID>/index.html`` 規格
-* 如資料型態為「筆記」，內容為：
+* 如資料類型為「筆記」，內容為：
 ```html
 <html><head><meta http-equiv="Content-Type" content="text/html;Charset=UTF-8"></head><body><pre>
 <!-- 筆記內容 -->
 </pre></body></html>
 ```
-* 如資料型態為「檔案」，內容為 HTML，用 meta refresh 重定向至檔案。
+* 如資料類型為「檔案」，內容為 HTML，用 meta refresh 重定向至檔案。
 * 原則上為 HTML 檔案。由於 Firefox 的限制，內容可符合 HTML 4.0 或 HTML 5.0 標準，但不會符合 XHTML 標準。
 * ScrapBook 保留特殊屬性：
   * ``data-sb-obj``：表示此元素需要 ScrapBook X 特殊處理，目前己定義的值有：
