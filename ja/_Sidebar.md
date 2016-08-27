@@ -7,4 +7,5 @@
 1. [Addons](./(ja)Addons)
 1. [Compatibility](./(ja)Compatibility)
 1. [Data Scheme](./(ja)Scheme)
+1. [Translation](./(ja)Translation)
 1. [Join Us](./(ja)Contribute)

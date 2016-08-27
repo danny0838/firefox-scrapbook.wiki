@@ -7,4 +7,5 @@
 1. [附加元件](./(zh-tw)Addons)
 1. [相容性](./(zh-tw)Compatibility)
 1. [資料規格](./(zh-tw)Scheme)
+1. [翻譯](./(zh-tw)Translation)
 1. [參與我們](./(zh-tw)Contribute)
