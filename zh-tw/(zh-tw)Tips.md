@@ -2,7 +2,7 @@
 以下為一些 ScrapBook X 操作小技巧，有些也可在 ScrapBook 或 ScrapBook Plus 上使用。
 
 ## 直接編輯網頁
-ScrapBook 一般只會編輯擷取下來的網頁，但其實 ScrapBook 也可以直接編輯網路上的網頁再擷取，方法是瀏覽網路時在 ScrapBook 的工具列圖示上按右鍵，便會看到**「編輯後擷取」**的按鈕了。（適用 ScrapBook X 及 ScrapBook Plus）
+ScrapBook 一般只會編輯儲存下來的網頁，但其實 ScrapBook 也可以直接編輯網路上的網頁再儲存，方法是瀏覽網路時在 ScrapBook 的工具列圖示上按右鍵，便會看到**「編輯後儲存」**的按鈕了。（適用 ScrapBook X 及 ScrapBook Plus）
 
 如果沒有 ScrapBook 工具列圖示，請到 [檢視] > [工具列] > [自訂] 把它擺上去。
 

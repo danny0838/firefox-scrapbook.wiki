@@ -1,24 +1,24 @@
 # Features
 
-## Capture the webpage faithfully
+## Save the webpage faithfully
 
 <a href="./images/screenshots/021.png" title="Source page"><img src="./images/screenshots/021.png" alt="Source page" height="100"></a>
-<a href="./images/screenshots/050.png" title="Capture page 1"><img src="./images/screenshots/050.png" alt="Capture page 1" height="100"></a>
-<a href="./images/screenshots/051.png" title="Capture page 2"><img src="./images/screenshots/051.png" alt="Capture page 2" height="100"></a>
-<a href="./images/screenshots/052.png" title="Capture page 3"><img src="./images/screenshots/052.png" alt="Capture page 3" height="100"></a>
-<a href="./images/screenshots/022.png" title="Captured page"><img src="./images/screenshots/022.png" alt="Captured page" height="100"></a>
+<a href="./images/screenshots/050.png" title="Save page 1"><img src="./images/screenshots/050.png" alt="Save page 1" height="100"></a>
+<a href="./images/screenshots/051.png" title="Save page 2"><img src="./images/screenshots/051.png" alt="Save page 2" height="100"></a>
+<a href="./images/screenshots/052.png" title="Save page 3"><img src="./images/screenshots/052.png" alt="Save page 3" height="100"></a>
+<a href="./images/screenshots/022.png" title="Saved page"><img src="./images/screenshots/022.png" alt="Saved page" height="100"></a>
 
-ScrapBook perfectly captures the screen displayed one the browser without losing any subtle detail.
+ScrapBook perfectly saves the screen displayed one the browser without losing any subtle detail.
 
 <a href="./images/screenshots/023.png" title="View item property"><img src="./images/screenshots/023.png" alt="View item property" height="150"></a>
 <a href="./images/screenshots/024.png" title="Property window"><img src="./images/screenshots/024.png" alt="Property window" height="150"></a>
 
-The capture time, source url, and so on are recorded for later reference. Right-click on the item > [Properties] to view them. Additionally, right-click > [Source url] to head the source url.
+The save time, source url, and so on are recorded for later reference. Right-click on the item > [Properties] to view them. Additionally, right-click > [Source url] to head the source url.
 
 
-## Abundant capture methods
+## Abundant save methods
 
-ScrapBook provides abundant methods to capture data. Just choose the easiest ones!
+ScrapBook provides abundant methods to save data. Just choose the easiest ones!
 
 <a href="./images/screenshots/046.png" title="Customize the toolbar 1"><img src="./images/screenshots/046.png" alt="Customize the toolbar 1" height="120"></a>
 <a href="./images/screenshots/047.png" title="Customize the toolbar 2"><img src="./images/screenshots/047.png" alt="Customize the toolbar 2" height="120"></a>
@@ -31,56 +31,56 @@ Main manipulations starts from **ScrapBook toolbar icon**. Customize the Firefox
   <colgroup><col width="180"><col></colgroup>
   <tr>
     <td>
-      <a href="./images/gomita/CapturePage-1.png"><img src="./images/gomita/CapturePage-1.png" alt="Capture Web Page 1" width="150"></a>
+      <a href="./images/gomita/CapturePage-1.png"><img src="./images/gomita/CapturePage-1.png" alt="Save Web Page 1" width="150"></a>
     </td>
     <td>
-      <strong>Capture Web Page</strong><br>
-      Right-click on a web page > [Capture Page] to capture the current web page.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="./images/gomita/CapturePage-2.png"><img src="./images/gomita/CapturePage-2.png" alt="Capture Web Page 2" width="150"></a>
-    </td>
-    <td>
-      <strong>Capture Web Page 2</strong><br>
-      Drag the location bar icon to the ScrapBook sidebar to capture the current web page, alternatively.
+      <strong>Save Web Page</strong><br>
+      Right-click on a web page > [Save Page] to save the current web page.
     </td>
   </tr>
   <tr>
     <td>
-      <a href="./images/gomita/CaptureSelection-1.png"><img src="./images/gomita/CaptureSelection-1.png" alt="Capture Selected Area 1" width="150"></a>
+      <a href="./images/gomita/CapturePage-2.png"><img src="./images/gomita/CapturePage-2.png" alt="Save Web Page 2" width="150"></a>
     </td>
     <td>
-      <strong>Capture Selected Area</strong><br>
-      Right-click on the web page > [Capture Selection] to capture the selected area of the current web page.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="./images/gomita/CaptureSelection-2.png"><img src="./images/gomita/CaptureSelection-2.png" alt="Capture Selected Area 2" width="150"></a>
-    </td>
-    <td>
-      <strong>Capture Selected Area 2</strong><br>
-      Drag the selected area to the ScrapBook sidebar to capture the selected area of the web page, alternatively.
+      <strong>Save Web Page 2</strong><br>
+      Drag the location bar icon to the ScrapBook sidebar to save the current web page, alternatively.
     </td>
   </tr>
   <tr>
     <td>
-      <a href="./images/gomita/CaptureLink-1.png"><img src="./images/gomita/CaptureLink-1.png" alt="Capture Linked Web Page 1" width="150"></a>
+      <a href="./images/gomita/CaptureSelection-1.png"><img src="./images/gomita/CaptureSelection-1.png" alt="Save Selected Area 1" width="150"></a>
     </td>
     <td>
-      <strong>Capture Linked Web Page</strong><br>
-      Right-click on a link > [Capture Link] to capture the web page it links to.
+      <strong>Save Selected Area</strong><br>
+      Right-click on the web page > [Save Selection] to save the selected area of the current web page.
     </td>
   </tr>
   <tr>
     <td>
-      <a href="./images/gomita/CaptureLink-2.png"><img src="./images/gomita/CaptureLink-2.png" alt="Capture Linked Web Page 2" width="150"></a>
+      <a href="./images/gomita/CaptureSelection-2.png"><img src="./images/gomita/CaptureSelection-2.png" alt="Save Selected Area 2" width="150"></a>
     </td>
     <td>
-      <strong>Capture Linked Web Page 2</strong><br>
-      Drag the link to the ScrapBook sidebar to capture the web page it links to, alternatively.
+      <strong>Save Selected Area 2</strong><br>
+      Drag the selected area to the ScrapBook sidebar to save the selected area of the web page, alternatively.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="./images/gomita/CaptureLink-1.png"><img src="./images/gomita/CaptureLink-1.png" alt="Save Linked Web Page 1" width="150"></a>
+    </td>
+    <td>
+      <strong>Save Linked Web Page</strong><br>
+      Right-click on a link > [Save Link] to save the web page it links to.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="./images/gomita/CaptureLink-2.png"><img src="./images/gomita/CaptureLink-2.png" alt="Save Linked Web Page 2" width="150"></a>
+    </td>
+    <td>
+      <strong>Save Linked Web Page 2</strong><br>
+      Drag the link to the ScrapBook sidebar to save the web page it links to, alternatively.
     </td>
   </tr>
   <tr>
@@ -88,97 +88,97 @@ Main manipulations starts from **ScrapBook toolbar icon**. Customize the Firefox
       <a href="./images/gomita/CaptureFrame.png"><img src="./images/gomita/CaptureFrame.png" alt="Capture Frame" width="150"></a>
     </td>
     <td>
-      <strong>Capture Frame</strong><br>
-      Right-click in a frame or inner-frame > [Capture Frame] to capture the frame/inner-frame.
+      <strong>Save Frame</strong><br>
+      Right-click in a frame or inner-frame > [Save Frame] to save the frame/inner-frame.
     </td>
   </tr>
   <tr>
     <td>
-      <a href="./images/gomita/CaptureImage.png"><img src="./images/gomita/CaptureImage.png" alt="Capture Image" width="150"></a>
+      <a href="./images/gomita/CaptureImage.png"><img src="./images/gomita/CaptureImage.png" alt="Save Image" width="150"></a>
     </td>
     <td>
-      <strong>Capture Image</strong><br>
-      Drag an image to the ScrapBook sidebar to capture it.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="./images/screenshots/007.jpg"><img src="./images/screenshots/007.jpg" alt="Capture File" width="150"></a>
-    </td>
-    <td>
-      <strong>Capture File</strong><br>
-      Drag a file from the file explorer to the ScrapBook sidebar to capture it.
+      <strong>Save Image</strong><br>
+      Drag an image to the ScrapBook sidebar to save it.
     </td>
   </tr>
   <tr>
     <td>
-      <a href="./images/screenshots/015.jpg"><img src="./images/screenshots/015.jpg" alt="Capture as Bookmark" width="150"></a>
+      <a href="./images/screenshots/007.jpg"><img src="./images/screenshots/007.jpg" alt="Save File" width="150"></a>
     </td>
     <td>
-      <strong>Capture as Bookmark</strong><br>
-      Right-click on a web page > [Bookmark with ScrapBook] to save the web page as a ScrapBook bookmark, which records the metadata rather than the whole contents. Bookmark items are shown green in the ScrapBook tree for better identification. You can use [Capture Again] to capture the complete page from a ScrapBook bookmark.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="./images/screenshots/053.png"><img src="./images/screenshots/053.png" alt="Capture Again 1" width="150"></a>
-    </td>
-    <td>
-      <strong>Capture Again</strong><br>
-      Right-click on a data item > [Tools] > [Capture Again] to re-capture the data from the source URL and overwrite the current.
+      <strong>Save File</strong><br>
+      Drag a file from the file explorer to the ScrapBook sidebar to save it.
     </td>
   </tr>
   <tr>
     <td>
-      <a href="./images/gomita/Recapture-2.png"><img src="./images/gomita/Recapture-2.png" alt="Capture Again 2" width="150"></a>
+      <a href="./images/screenshots/015.jpg"><img src="./images/screenshots/015.jpg" alt="Save as Bookmark" width="150"></a>
     </td>
     <td>
-      <strong>Capture Again 2</strong><br>
-      Status menu > [Capture Again] to re-capture the current web page (that is other than index.html) captured by an in-depth capture. <br>
+      <strong>Save as Bookmark</strong><br>
+      Right-click on a web page > [Bookmark with ScrapBook] to save the web page as a ScrapBook bookmark, which records the metadata rather than the whole contents. Bookmark items are shown green in the ScrapBook tree for better identification. You can use [Save Again] to save the complete page from a ScrapBook bookmark.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="./images/screenshots/053.png"><img src="./images/screenshots/053.png" alt="Save Again 1" width="150"></a>
+    </td>
+    <td>
+      <strong>Save Again</strong><br>
+      Right-click on a data item > [Tools] > [Save Again] to re-save the data from the source URL and overwrite the current.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="./images/gomita/Recapture-2.png"><img src="./images/gomita/Recapture-2.png" alt="Save Again 2" width="150"></a>
+    </td>
+    <td>
+      <strong>Save Again 2</strong><br>
+      Status menu > [Save Again] to re-save the current web page (that is other than index.html) saved by an in-depth save. <br>
       (In Firefox >= 4.0, the status menu is the dropdown list of the ScrapBook toolbar icon)
     </td>
   </tr>
 </table>
 
 
-## Capture partial content
+## Save partial content
 
-<a href="./images/screenshots/025.png" title="Capture Detail"><img src="./images/screenshots/025.png" alt="Capture Detail" height="150"></a>
-<a href="./images/screenshots/026.png" title="Capture Detail Window"><img src="./images/screenshots/026.png" alt="Capture Detail Window" height="150"></a>
+<a href="./images/screenshots/025.png" title="Save Detail"><img src="./images/screenshots/025.png" alt="Save Detail" height="150"></a>
+<a href="./images/screenshots/026.png" title="Save Detail Window"><img src="./images/screenshots/026.png" alt="Save Detail Window" height="150"></a>
 
-ScrapBook supports many capture settings. Generally [capture as] can be used to determine the details.
+ScrapBook supports many save settings. Generally [save as] can be used to determine the details.
 
-<a href="./images/screenshots/009.jpg" title="Edit Before Capture 1"><img src="./images/screenshots/009.jpg" alt="Edit Before Capture 1" height="150"></a>
-<a href="./images/screenshots/012.jpg" title="Edit Before Capture 2"><img src="./images/screenshots/012.jpg" alt="Edit Before Capture 2" height="150"></a>
+<a href="./images/screenshots/009.jpg" title="Edit Before Save 1"><img src="./images/screenshots/009.jpg" alt="Edit Before Save 1" height="150"></a>
+<a href="./images/screenshots/012.jpg" title="Edit Before Save 2"><img src="./images/screenshots/012.jpg" alt="Edit Before Save 2" height="150"></a>
 
-[Edit before capture] in the ScrapBook status menu can be used to edit a page before a capture.
+[Edit before save] in the ScrapBook status menu can be used to edit a page before a save.
 
 
-## Extensive capture
+## Extensive save
 
-<a href="./images/screenshots/054.png" title="Capture Detail Window"><img src="./images/screenshots/054.png" alt="Capture Detail Window" height="150"></a>
+<a href="./images/screenshots/054.png" title="Save Detail Window"><img src="./images/screenshots/054.png" alt="Save Detail Window" height="150"></a>
 <a href="./images/gomita/DownloadLinkedFiles.png" title="Download Linked Files"><img src="./images/gomita/DownloadLinkedFiles.png" alt="Download Linked Files" height="150"></a>
 
-[Download Linked Files] can be used to download the files linked from the web page besides the web page to be captured. For example, checking [Sound (aac, flac, mp3, ogg, ram, wav, wma)] makes all linked files with the extensions listed be downloaded when capturing the web page.
+[Download Linked Files] can be used to download the files linked from the web page besides the web page to be saved. For example, checking [Sound (aac, flac, mp3, ogg, ram, wav, wma)] makes all linked files with the extensions listed be downloaded when saving the web page.
 
-<a href="./images/screenshots/055.png" title="Capture Detail Window"><img src="./images/screenshots/055.png" alt="Capture Detail Window" height="100"></a>
-<a href="./images/gomita/InDepthCapture-2.png" title="In-Depth Capture"><img src="./images/gomita/InDepthCapture-2.png" alt="In-Depth Capture" height="100"></a>
+<a href="./images/screenshots/055.png" title="Save Detail Window"><img src="./images/screenshots/055.png" alt="Save Detail Window" height="100"></a>
+<a href="./images/gomita/InDepthCapture-2.png" title="In-Depth Save"><img src="./images/gomita/InDepthCapture-2.png" alt="In-Depth Save" height="100"></a>
 <a href="./images/gomita/InfoToolbar-3.png" title="Open the Info Toolbar"><img src="./images/gomita/InfoToolbar-3.png" alt="Open the Info Toolbar" height="100"></a>
 <a href="./images/gomita/InfoToolbar-4.png" title="Enter the Sitemap"><img src="./images/gomita/InfoToolbar-4.png" alt="Enter the Sitemap" height="100"></a>
 <a href="./images/gomita/SiteMap-2.png" title="Sitemap"><img src="./images/gomita/SiteMap-2.png" alt="Sitemap" height="100"></a>
 
-[In-Depth Capture] can be used to capture the web pages linked from the web page to be captured. A sitemap listing all downloaded web pages is automatically generated and can be viewed by Info Toolbar > [Sitemap]. The info toolbar can be turned on from the ScrapBook status menu if not shown. Additionally, a symbol is added to each local link (mostly from a downloaded web page to another downloaded web page) for better identification from external links if the [Show Link Indicators] option is checked.
+[In-Depth Save] can be used to save the web pages linked from the web page to be saved. A sitemap listing all downloaded web pages is automatically generated and can be viewed by Info Toolbar > [Sitemap]. The info toolbar can be turned on from the ScrapBook status menu if not shown. Additionally, a symbol is added to each local link (mostly from a downloaded web page to another downloaded web page) for better identification from external links if the [Show Link Indicators] option is checked.
 
-<a href="./images/screenshots/027.png" title="Capture Multiple URLs"><img src="./images/screenshots/027.png" alt="Capture Multiple URLs" height="150"></a>
-<a href="./images/screenshots/028.png" title="Capture Multiple URLs Window 1"><img src="./images/screenshots/028.png" alt="Capture Multiple URLs Window 1" height="150"></a>
-<a href="./images/screenshots/078.png" title="Capture Multiple URLs Window 2"><img src="./images/screenshots/078.png" alt="Capture Multiple URLs Window 2" height="150"></a>
+<a href="./images/screenshots/027.png" title="Save Multiple URLs"><img src="./images/screenshots/027.png" alt="Save Multiple URLs" height="150"></a>
+<a href="./images/screenshots/028.png" title="Save Multiple URLs Window 1"><img src="./images/screenshots/028.png" alt="Save Multiple URLs Window 1" height="150"></a>
+<a href="./images/screenshots/078.png" title="Save Multiple URLs Window 2"><img src="./images/screenshots/078.png" alt="Save Multiple URLs Window 2" height="150"></a>
 
-[Capture Multiple URLs] can be used to subsequently capture multiple web pages, such as all tabs in the current window, all links in a web page, etc.
+[Save Multiple URLs] can be used to subsequently save multiple web pages, such as all tabs in the current window, all links in a web page, etc.
 
 
 ## Manage data
 
-<a href="./images/screenshots/029.png" title="Manage Captured Data"><img src="./images/screenshots/029.png" alt="Manage Captured Data" height="150"></a>
+<a href="./images/screenshots/029.png" title="Manage Saved Data"><img src="./images/screenshots/029.png" alt="Manage Saved Data" height="150"></a>
 
 ScrapBook data is stored and managed via a tree structure. Folders and separators can be added, using any title and having no char limit. ScrapBook data items can be moved and resorted just as simple as bookmarks.
 
@@ -255,7 +255,7 @@ Right click > [Manage Folder], and input keyword in the manage window to limit t
 <a href="./images/gomita/EditToolbar-2.png" title="Edit Comment"><img src="./images/gomita/EditToolbar-2.png" alt="Edit Comment" height="150"></a>
 <a href="./images/gomita/Highlighter-3.png" title="Edit Data"><img src="./images/gomita/Highlighter-3.png" alt="Edit Data" height="150"></a>
 
-ScrapBook provides rich edit functions. You can add comments, hightlights, and annotations in the captured data.
+ScrapBook provides rich edit functions. You can add comments, hightlights, and annotations in the saved data.
 
 * The **title** and **comment** of a data item can be edited directly in the editor toolbar. Use the ![Expand Comment Area](./images/icons/edit_comment.png) to enlarge the comment editing area.
 * Use the **highlighter tool** ![Highlighter Button](./images/icons/edit_highlighter.png) to add a highlight, bold, underline, or another style for the selected content.

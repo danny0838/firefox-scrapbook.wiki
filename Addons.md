@@ -3,7 +3,7 @@
 The power of ScrapBook can be extended via several Firefox addons. Those known compatible with the latest ScrapBook X (1.12.0a24) are listed below.
 
 ## AutoSave
-[ScrapBook X AutoSave](https://addons.mozilla.org/firefox/addon/scrapbookx-autosave/) captures the web pages on browsing them automatically.
+[ScrapBook X AutoSave](https://addons.mozilla.org/firefox/addon/scrapbookx-autosave/) saves the web pages on browsing them automatically.
 
 ## BackupHelper
 [ScrapBook BackupHelper](https://addons.mozilla.org/firefox/addon/scrapbook-backuphelper-bumped-/) backups the ScrapBook data folder with an external application.

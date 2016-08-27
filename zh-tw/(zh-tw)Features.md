@@ -1,24 +1,24 @@
 # 功能特色
 
-## 忠實擷取網頁
+## 忠實儲存網頁
 
 <a href="./images/screenshots/021.png" title="原始網頁"><img src="./images/screenshots/021.png" alt="原始網頁" height="100"></a>
-<a href="./images/screenshots/050.png" title="擷取網頁 1"><img src="./images/screenshots/050.png" alt="擷取網頁 1" height="100"></a>
-<a href="./images/screenshots/051.png" title="擷取網頁 2"><img src="./images/screenshots/051.png" alt="擷取網頁 2" height="100"></a>
-<a href="./images/screenshots/052.png" title="擷取網頁 3"><img src="./images/screenshots/052.png" alt="擷取網頁 3" height="100"></a>
-<a href="./images/screenshots/022.png" title="擷取的網頁"><img src="./images/screenshots/022.png" alt="擷取的網頁" height="100"></a>
+<a href="./images/screenshots/050.png" title="儲存網頁 1"><img src="./images/screenshots/050.png" alt="儲存網頁 1" height="100"></a>
+<a href="./images/screenshots/051.png" title="儲存網頁 2"><img src="./images/screenshots/051.png" alt="儲存網頁 2" height="100"></a>
+<a href="./images/screenshots/052.png" title="儲存網頁 3"><img src="./images/screenshots/052.png" alt="儲存網頁 3" height="100"></a>
+<a href="./images/screenshots/022.png" title="儲存的網頁"><img src="./images/screenshots/022.png" alt="儲存的網頁" height="100"></a>
 
-ScrapBook 可忠實擷取瀏覽器呈現出的網頁原始樣貌，不漏失任何細節。
+ScrapBook 可忠實儲存瀏覽器呈現出的網頁原始樣貌，不漏失任何細節。
 
 <a href="./images/screenshots/023.png" title="檢視屬性"><img src="./images/screenshots/023.png" alt="檢視屬性" height="150"></a>
 <a href="./images/screenshots/024.png" title="屬性視窗"><img src="./images/screenshots/024.png" alt="屬性視窗" height="150"></a>
 
-ScrapBook 會自動記錄擷取時間、原始網址等資訊供後續查照。可在側欄中的資料項目上右擊 > [屬性] 檢視之，右擊 > [開啟原始網址] 可直接連往原始網址。
+ScrapBook 會自動記錄儲存時間、原始網址等資訊供後續查照。可在側欄中的資料項目上右擊 > [屬性] 檢視之，右擊 > [開啟原始網址] 可直接連往原始網址。
 
 
-## 多樣的擷取方式
+## 多樣的儲存方式
 
-ScrapBook 提供多種擷取方式，可選擇最順手的方式操作。
+ScrapBook 提供多種儲存方式，可選擇最順手的方式操作。
 
 <a href="./images/screenshots/046.png" title="自訂工具列 1"><img src="./images/screenshots/046.png" alt="自訂工具列 1" height="120"></a>
 <a href="./images/screenshots/047.png" title="自訂工具列 2"><img src="./images/screenshots/047.png" alt="自訂工具列 2" height="120"></a>
@@ -31,160 +31,160 @@ ScrapBook 的主要操作是從 **ScrapBook 工具列按鈕**開始，初安裝�
   <colgroup><col width="180"><col></colgroup>
   <tr>
     <td>
-      <a href="./images/gomita/CapturePage-1.png"><img src="./images/gomita/CapturePage-1.png" alt="擷取網頁 1" width="150"></a>
+      <a href="./images/gomita/CapturePage-1.png"><img src="./images/gomita/CapturePage-1.png" alt="儲存網頁 1" width="150"></a>
     </td>
     <td>
-      <strong>擷取網頁</strong><br>
-      在網頁上右擊 > [擷取網頁] 便能擷取目前網頁。
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="./images/gomita/CapturePage-2.png"><img src="./images/gomita/CapturePage-2.png" alt="擷取網頁 2" width="150"></a>
-    </td>
-    <td>
-      <strong>擷取網頁 2</strong><br>
-      把網址列圖示拖曳到 ScrapBook 側欄中也能擷取目前網頁。
+      <strong>儲存網頁</strong><br>
+      在網頁上右擊 > [儲存網頁] 便能儲存目前網頁。
     </td>
   </tr>
   <tr>
     <td>
-      <a href="./images/gomita/CaptureSelection-1.png"><img src="./images/gomita/CaptureSelection-1.png" alt="擷取選取區域 1" width="150"></a>
+      <a href="./images/gomita/CapturePage-2.png"><img src="./images/gomita/CapturePage-2.png" alt="儲存網頁 2" width="150"></a>
     </td>
     <td>
-      <strong>擷取選取區域</strong><br>
-      選取想擷取的範圍，在網頁上右擊 > [擷取選取區域] 便可擷取。
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="./images/gomita/CaptureSelection-2.png"><img src="./images/gomita/CaptureSelection-2.png" alt="擷取選取區域 2" width="150"></a>
-    </td>
-    <td>
-      <strong>擷取選取區域 2</strong><br>
-      把選取內容拖曳到 ScrapBook 側欄中也能擷取該選取區域。
+      <strong>儲存網頁 2</strong><br>
+      把網址列圖示拖曳到 ScrapBook 側欄中也能儲存目前網頁。
     </td>
   </tr>
   <tr>
     <td>
-      <a href="./images/gomita/CaptureLink-1.png"><img src="./images/gomita/CaptureLink-1.png" alt="擷取連結頁面 1" width="150"></a>
+      <a href="./images/gomita/CaptureSelection-1.png"><img src="./images/gomita/CaptureSelection-1.png" alt="儲存選取區域 1" width="150"></a>
     </td>
     <td>
-      <strong>擷取連結</strong><br>
-      在超連結上右擊 > [擷取連結] 便能擷取超連結連往的頁面。
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="./images/gomita/CaptureLink-2.png"><img src="./images/gomita/CaptureLink-2.png" alt="擷取連結頁面 2" width="150"></a>
-    </td>
-    <td>
-      <strong>擷取連結 2</strong><br>
-      把超連結拖曳到 ScrapBook 側欄中也能擷取該連結頁面。
+      <strong>儲存選取區域</strong><br>
+      選取想儲存的範圍，在網頁上右擊 > [儲存選取區域] 便可儲存。
     </td>
   </tr>
   <tr>
     <td>
-      <a href="./images/gomita/CaptureFrame.png"><img src="./images/gomita/CaptureFrame.png" alt="擷取頁框" width="150"></a>
+      <a href="./images/gomita/CaptureSelection-2.png"><img src="./images/gomita/CaptureSelection-2.png" alt="儲存選取區域 2" width="150"></a>
     </td>
     <td>
-      <strong>擷取頁框</strong><br>
-      在頁框 (frame) 或內置頁框 (iframe) 中點擊右鍵 > [擷取頁框] 可只擷取該頁框。
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="./images/gomita/CaptureImage.png"><img src="./images/gomita/CaptureImage.png" alt="擷取圖片" width="150"></a>
-    </td>
-    <td>
-      <strong>擷取圖片</strong><br>
-      將圖片拖曳至 ScrapBook 側欄中，便可擷取。
+      <strong>儲存選取區域 2</strong><br>
+      把選取內容拖曳到 ScrapBook 側欄中也能儲存該選取區域。
     </td>
   </tr>
   <tr>
     <td>
-      <a href="./images/screenshots/007.jpg"><img src="./images/screenshots/007.jpg" alt="擷取檔案" width="150"></a>
+      <a href="./images/gomita/CaptureLink-1.png"><img src="./images/gomita/CaptureLink-1.png" alt="儲存連結頁面 1" width="150"></a>
     </td>
     <td>
-      <strong>擷取檔案</strong><br>
+      <strong>儲存連結</strong><br>
+      在超連結上右擊 > [儲存連結] 便能儲存超連結連往的頁面。
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="./images/gomita/CaptureLink-2.png"><img src="./images/gomita/CaptureLink-2.png" alt="儲存連結頁面 2" width="150"></a>
+    </td>
+    <td>
+      <strong>儲存連結 2</strong><br>
+      把超連結拖曳到 ScrapBook 側欄中也能儲存該連結頁面。
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="./images/gomita/CaptureFrame.png"><img src="./images/gomita/CaptureFrame.png" alt="儲存頁框" width="150"></a>
+    </td>
+    <td>
+      <strong>儲存頁框</strong><br>
+      在頁框 (frame) 或內置頁框 (iframe) 中點擊右鍵 > [儲存頁框] 可只儲存該頁框。
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="./images/gomita/CaptureImage.png"><img src="./images/gomita/CaptureImage.png" alt="儲存圖片" width="150"></a>
+    </td>
+    <td>
+      <strong>儲存圖片</strong><br>
+      將圖片拖曳至 ScrapBook 側欄中，便可儲存。
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="./images/screenshots/007.jpg"><img src="./images/screenshots/007.jpg" alt="儲存檔案" width="150"></a>
+    </td>
+    <td>
+      <strong>儲存檔案</strong><br>
       將檔案拖曳至 ScrapBook 側欄即可將其存入 ScrapBook。
     </td>
   </tr>
   <tr>
     <td>
-      <a href="./images/screenshots/015.jpg"><img src="./images/screenshots/015.jpg" alt="擷取為書籤" width="150"></a>
+      <a href="./images/screenshots/015.jpg"><img src="./images/screenshots/015.jpg" alt="儲存為書籤" width="150"></a>
     </td>
     <td>
-      <strong>擷取為書籤</strong><br>
-      在網頁上右擊 > [加入 ScrapBook 書籤] ，書籤只記錄原始網址而不儲存內容，會呈現為綠色以茲區別，此後可透過重新擷取將完整頁面擷取下來。
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="./images/screenshots/053.png"><img src="./images/screenshots/053.png" alt="重新擷取 1" width="150"></a>
-    </td>
-    <td>
-      <strong>重新擷取</strong><br>
-      擷取資料後，可以重新擷取並覆蓋目前內容。方法是在側欄資料項目上右擊 > [工具] > [重新擷取]。
+      <strong>儲存為書籤</strong><br>
+      在網頁上右擊 > [加入 ScrapBook 書籤] ，書籤只記錄原始網址而不儲存內容，會呈現為綠色以茲區別，此後可透過重新儲存將完整頁面儲存下來。
     </td>
   </tr>
   <tr>
     <td>
-      <a href="./images/gomita/Recapture-2.png"><img src="./images/gomita/Recapture-2.png" alt="重新擷取 2" width="150"></a>
+      <a href="./images/screenshots/053.png"><img src="./images/screenshots/053.png" alt="重新儲存 1" width="150"></a>
     </td>
     <td>
-      <strong>重新擷取 2</strong><br>
-      如果是多層擷取，除主頁面（index.html）以外，也可以只重新擷取目前瀏覽的頁面。方法是在工具列按鈕下拉選單 > [重新擷取]。<br>
+      <strong>重新儲存</strong><br>
+      儲存資料後，可以重新儲存並覆蓋目前內容。方法是在側欄資料項目上右擊 > [工具] > [重新儲存]。
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="./images/gomita/Recapture-2.png"><img src="./images/gomita/Recapture-2.png" alt="重新儲存 2" width="150"></a>
+    </td>
+    <td>
+      <strong>重新儲存 2</strong><br>
+      如果是多層儲存，除主頁面（index.html）以外，也可以只重新儲存目前瀏覽的頁面。方法是在工具列按鈕下拉選單 > [重新儲存]。<br>
     </td>
   </tr>
 </table>
 
 
-## 擷取部分內容
+## 儲存部分內容
 
-<a href="./images/screenshots/025.png" title="擷取網頁細節"><img src="./images/screenshots/025.png" alt="擷取網頁細節" height="150"></a>
-<a href="./images/screenshots/026.png" title="擷取細節視窗"><img src="./images/screenshots/026.png" alt="擷取細節視窗" height="150"></a>
+<a href="./images/screenshots/025.png" title="儲存網頁細節"><img src="./images/screenshots/025.png" alt="儲存網頁細節" height="150"></a>
+<a href="./images/screenshots/026.png" title="儲存細節視窗"><img src="./images/screenshots/026.png" alt="儲存細節視窗" height="150"></a>
 
-ScrapBook 支援多種擷取方式，一般可用「擷取網頁細節」指定要採用的詳細擷取方式。
+ScrapBook 支援多種儲存方式，一般可用「儲存網頁細節」指定要採用的詳細儲存方式。
 
-<a href="./images/screenshots/009.jpg" title="編輯後擷取 1"><img src="./images/screenshots/009.jpg" alt="編輯後擷取 1" height="150"></a>
-<a href="./images/screenshots/012.jpg" title="編輯後擷取 2"><img src="./images/screenshots/012.jpg" alt="編輯後擷取 2" height="150"></a>
+<a href="./images/screenshots/009.jpg" title="編輯後儲存 1"><img src="./images/screenshots/009.jpg" alt="編輯後儲存 1" height="150"></a>
+<a href="./images/screenshots/012.jpg" title="編輯後儲存 2"><img src="./images/screenshots/012.jpg" alt="編輯後儲存 2" height="150"></a>
 
-在 ScrapBook 工具列按鈕下拉選單點擊「編輯後擷取」，可先編輯網頁再擷取。
+在 ScrapBook 工具列按鈕下拉選單點擊「編輯後儲存」，可先編輯網頁再儲存。
 
 
-## 大規模擷取
+## 大規模儲存
 
-<a href="./images/screenshots/054.png" title="擷取細節視窗"><img src="./images/screenshots/054.png" alt="擷取細節視窗" height="150"></a>
+<a href="./images/screenshots/054.png" title="儲存細節視窗"><img src="./images/screenshots/054.png" alt="儲存細節視窗" height="150"></a>
 <a href="./images/gomita/DownloadLinkedFiles.png" title="下載連結"><img src="./images/gomita/DownloadLinkedFiles.png" alt="下載連結" height="150"></a>
 
-擷取細節中的「下載連結」可將網頁連結的檔案一併下載至本地，例如勾選「音樂 (aac, flac, mp3, ogg, ram, wav, wma)」便會下載含有相應副檔名的超連結檔案。
+儲存細節中的「下載連結」可將網頁連結的檔案一併下載至本地，例如勾選「音樂 (aac, flac, mp3, ogg, ram, wav, wma)」便會下載含有相應副檔名的超連結檔案。
 
-<a href="./images/screenshots/055.png" title="擷取細節視窗"><img src="./images/screenshots/055.png" alt="擷取細節視窗" height="100"></a>
-<a href="./images/gomita/InDepthCapture-2.png" title="多層擷取"><img src="./images/gomita/InDepthCapture-2.png" alt="多層擷取" height="100"></a>
+<a href="./images/screenshots/055.png" title="儲存細節視窗"><img src="./images/screenshots/055.png" alt="儲存細節視窗" height="100"></a>
+<a href="./images/gomita/InDepthCapture-2.png" title="多層儲存"><img src="./images/gomita/InDepthCapture-2.png" alt="多層儲存" height="100"></a>
 <a href="./images/gomita/InfoToolbar-3.png" title="開啟資訊工具列"><img src="./images/gomita/InfoToolbar-3.png" alt="開啟資訊工具列" height="100"></a>
 <a href="./images/gomita/InfoToolbar-4.png" title="進入網站導覽"><img src="./images/gomita/InfoToolbar-4.png" alt="進入網站導覽" height="100"></a>
 <a href="./images/gomita/SiteMap-2.png" title="網站導覽"><img src="./images/gomita/SiteMap-2.png" alt="網站導覽" height="100"></a>
 
-擷取細節中的「多層擷取」可將網頁連結的網頁也一併擷取下來。多層擷取會自動產生網站導覽地圖列出所有下載至本地的頁面，可在資訊工具列點擊「網站導覽」檢視之；資訊工具列如未顯示，可至 ScrapBook 工具列按鈕下拉選單設定。此外工具列按鈕下拉選單的「顯示連結標記」勾選後會為本地連結加上符號，以便與外部連結明確區隔。
+儲存細節中的「多層儲存」可將網頁連結的網頁也一併儲存下來。多層儲存會自動產生網站導覽地圖列出所有下載至本地的頁面，可在資訊工具列點擊「網站導覽」檢視之；資訊工具列如未顯示，可至 ScrapBook 工具列按鈕下拉選單設定。此外工具列按鈕下拉選單的「顯示連結標記」勾選後會為本地連結加上符號，以便與外部連結明確區隔。
 
-<a href="./images/screenshots/027.png" title="擷取多重 URL"><img src="./images/screenshots/027.png" alt="擷取多重 URL" height="150"></a>
-<a href="./images/screenshots/028.png" title="擷取多重 URL 視窗 1"><img src="./images/screenshots/028.png" alt="擷取多重 URL 視窗 1" height="150"></a>
-<a href="./images/screenshots/078.png" title="擷取多重 URL 視窗 2"><img src="./images/screenshots/078.png" alt="擷取多重 URL 視窗 2" height="150"></a>
+<a href="./images/screenshots/027.png" title="儲存多重 URL"><img src="./images/screenshots/027.png" alt="儲存多重 URL" height="150"></a>
+<a href="./images/screenshots/028.png" title="儲存多重 URL 視窗 1"><img src="./images/screenshots/028.png" alt="儲存多重 URL 視窗 1" height="150"></a>
+<a href="./images/screenshots/078.png" title="儲存多重 URL 視窗 2"><img src="./images/screenshots/078.png" alt="儲存多重 URL 視窗 2" height="150"></a>
 
-可用「擷取多重 URL」功能將多個網頁一一擷取下來，例如目前視窗開啟的所有分頁、網頁中的所有連結等等。
-
-
-## 管理擷取資料
-
-<a href="./images/screenshots/029.png" title="管理擷取資料"><img src="./images/screenshots/029.png" alt="管理擷取資料" height="150"></a>
-
-ScrapBook 是以樹狀結構管理擷取資料，可自行建立資料夾、分隔線，可任意修改標題而無檔名的諸多字元限制，亦可任意移動及排序資料項目，就像管理書籤一般輕鬆寫意。
+可用「儲存多重 URL」功能將多個網頁一一儲存下來，例如目前視窗開啟的所有分頁、網頁中的所有連結等等。
 
 
-## 搜尋擷取資料
+## 管理儲存資料
 
-ScrapBook 配有全文搜尋引擎，可用關鍵字詞搜尋擷取資料的任何片段。
+<a href="./images/screenshots/029.png" title="管理儲存資料"><img src="./images/screenshots/029.png" alt="管理儲存資料" height="150"></a>
+
+ScrapBook 是以樹狀結構管理儲存資料，可自行建立資料夾、分隔線，可任意修改標題而無檔名的諸多字元限制，亦可任意移動及排序資料項目，就像管理書籤一般輕鬆寫意。
+
+
+## 搜尋儲存資料
+
+ScrapBook 配有全文搜尋引擎，可用關鍵字詞搜尋儲存資料的任何片段。
 
 <table width="100%">
   <colgroup><col width="180"><col></colgroup>
@@ -250,12 +250,12 @@ ScrapBook 配有全文搜尋引擎，可用關鍵字詞搜尋擷取資料的任�
 右擊資料夾 > [管理資料夾]，然後在管理視窗輸入關鍵字詞搜尋，可限定搜尋範圍於該資料夾及其子資料夾中。
 
 
-## 編輯擷取資料
+## 編輯儲存資料
 
 <a href="./images/gomita/EditToolbar-2.png" title="編輯評注"><img src="./images/gomita/EditToolbar-2.png" alt="編輯評注" height="150"></a>
 <a href="./images/gomita/Highlighter-3.png" title="編輯資料"><img src="./images/gomita/Highlighter-3.png" alt="編輯資料" height="150"></a>
 
-ScrapBook 有豐富的編輯功能，可為擷取的資料加上評注、標示、註解等等。
+ScrapBook 有豐富的編輯功能，可為儲存的資料加上評注、標示、註解等等。
 
 * 編輯工具列可直接編輯**標題**及**評注**，可點擊 ![展開評注區](./images/icons/edit_comment.png) 將評注欄位放大。
 * **標示工具** ![標示按鈕](./images/icons/edit_highlighter.png) 可為選取內容劃線或加上底色、粗體、底線等樣式變化，以突顯之。
