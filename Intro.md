@@ -7,8 +7,8 @@
 ScrapBook X has many powerful features. Below is a short summary. Head [Features](./Features) for detail.
 
 * **Save the webpage faithfully**: Web pages shown on the screen can be saved without losing any subtle detail. The saving time and source URL are also recorded for later reference.
-* **Save partial content**: You can save partial web content, save without images and videos, save without styles, save without scripts, edit before save, ..., and more ways for saving are available for you.
-* **Extensive save**: You can save web pages and files linked by the web page, save multiple opened tabs, save a list of pages using a URL list, ..., and more batch save functionalities are available for you.
+* **Save partial content**: You can save partial web content. You can decide whether to save images, audios and vedios, fonts, frames, styles, or scripts. You can decide how to process saved styles. You can edit the web as you like before a save. You can save the web page as a bookmark. ... And more ways for saving are available for you.
+* **Extensive save**: You can save web pages and files linked by the web page, save multiple opened tabs, save a list of pages using a URL list, ..., and there are more batch save functionality available for you.
 * **Manage data**: You can manage saved items with a tree structure, just as easy as managing the bookmarks.
 * **Search data**: You can search any fragment of the saved web pages with the built-in fulltext engine.
 * **Edit data**: You can add highlights, comments, annotations, or even edit the source html for the saved pages.
