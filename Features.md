@@ -8,7 +8,7 @@
 <a href="./images/screenshots/052.png" title="Save page 3"><img src="./images/screenshots/052.png" alt="Save page 3" height="100"></a>
 <a href="./images/screenshots/022.png" title="Saved page"><img src="./images/screenshots/022.png" alt="Saved page" height="100"></a>
 
-ScrapBook perfectly saves the screen displayed one the browser without losing any subtle detail.
+ScrapBook perfectly saves the screen as displayed in the browser, without losing subtle details.
 
 <a href="./images/screenshots/023.png" title="View item property"><img src="./images/screenshots/023.png" alt="View item property" height="150"></a>
 <a href="./images/screenshots/024.png" title="Property window"><img src="./images/screenshots/024.png" alt="Property window" height="150"></a>
@@ -25,7 +25,7 @@ ScrapBook provides abundant methods to save data. Just choose the easiest ones!
 <a href="./images/screenshots/048.png" title="Customize the toolbar 3"><img src="./images/screenshots/048.png" alt="Customize the toolbar 3" height="120"></a>
 <a href="./images/screenshots/049.png" title="Customize the toolbar 4"><img src="./images/screenshots/049.png" alt="Customize the toolbar 4" height="120"></a>
 
-Main manipulations starts from **ScrapBook toolbar icon**. Customize the Firefox menu to add it if it's not shown just after the first install.
+Usage starts from the **ScrapBook toolbar icon**. Customize the Firefox menu to add it if it's not shown immediately after installation.
 
 <table>
   <colgroup><col width="180"><col></colgroup>
@@ -44,7 +44,7 @@ Main manipulations starts from **ScrapBook toolbar icon**. Customize the Firefox
     </td>
     <td>
       <strong>Save Web Page 2</strong><br>
-      Drag the location bar icon to the ScrapBook sidebar to save the current web page, alternatively.
+      Alternatively, drag the location bar icon to the ScrapBook sidebar to save the current web page.
     </td>
   </tr>
   <tr>
@@ -62,7 +62,7 @@ Main manipulations starts from **ScrapBook toolbar icon**. Customize the Firefox
     </td>
     <td>
       <strong>Save Selected Area 2</strong><br>
-      Drag the selected area to the ScrapBook sidebar to save the selected area of the web page, alternatively.
+      Alternatively, drag the selected area to the ScrapBook sidebar to save the selected area of the web page.
     </td>
   </tr>
   <tr>
@@ -80,7 +80,7 @@ Main manipulations starts from **ScrapBook toolbar icon**. Customize the Firefox
     </td>
     <td>
       <strong>Save Linked Web Page 2</strong><br>
-      Drag the link to the ScrapBook sidebar to save the web page it links to, alternatively.
+      Alternatively, drag the link to the ScrapBook sidebar to save the web page it links to.
     </td>
   </tr>
   <tr>
@@ -116,7 +116,7 @@ Main manipulations starts from **ScrapBook toolbar icon**. Customize the Firefox
     </td>
     <td>
       <strong>Save as Bookmark</strong><br>
-      Right-click on a web page > [Bookmark with ScrapBook] to save the web page as a ScrapBook bookmark, which records the metadata rather than the whole contents. Bookmark items are shown green in the ScrapBook tree for better identification. You can use [Save Again] to save the complete page from a ScrapBook bookmark.
+      Right-click on a web page > [Bookmark with ScrapBook] to save the web page as a ScrapBook bookmark, which records the metadata rather than the entire contents. Bookmark items are shown in green in the ScrapBook tree for better identification. You can use [Save Again] to save the complete page from a ScrapBook bookmark.
     </td>
   </tr>
   <tr>
@@ -125,7 +125,7 @@ Main manipulations starts from **ScrapBook toolbar icon**. Customize the Firefox
     </td>
     <td>
       <strong>Save Again</strong><br>
-      Right-click on a data item > [Tools] > [Save Again] to re-save the data from the source URL and overwrite the current.
+      Right-click on a data item > [Tools] > [Save Again] to re-save the data from the source URL and overwrite the current data.
     </td>
   </tr>
   <tr>
@@ -134,7 +134,7 @@ Main manipulations starts from **ScrapBook toolbar icon**. Customize the Firefox
     </td>
     <td>
       <strong>Save Again 2</strong><br>
-      Status menu > [Save Again] to re-save the current web page (that is other than index.html) saved by an in-depth save. <br>
+      Status menu > [Save Again] to re-save the current web page (that is, other than index.html) saved by an in-depth save. <br>
       (In Firefox >= 4.0, the status menu is the dropdown list of the ScrapBook toolbar icon)
     </td>
   </tr>
@@ -151,7 +151,7 @@ ScrapBook supports many save settings. Generally [save as] can be used to determ
 <a href="./images/screenshots/009.jpg" title="Edit Before Save 1"><img src="./images/screenshots/009.jpg" alt="Edit Before Save 1" height="150"></a>
 <a href="./images/screenshots/012.jpg" title="Edit Before Save 2"><img src="./images/screenshots/012.jpg" alt="Edit Before Save 2" height="150"></a>
 
-[Edit before save] in the ScrapBook status menu can be used to edit a page before a save.
+[Edit before save] in the ScrapBook status menu can be used to edit a page before saving.
 
 
 ## Extensive save
@@ -159,7 +159,7 @@ ScrapBook supports many save settings. Generally [save as] can be used to determ
 <a href="./images/screenshots/054.png" title="Save Detail Window"><img src="./images/screenshots/054.png" alt="Save Detail Window" height="150"></a>
 <a href="./images/gomita/DownloadLinkedFiles.png" title="Download Linked Files"><img src="./images/gomita/DownloadLinkedFiles.png" alt="Download Linked Files" height="150"></a>
 
-[Download Linked Files] can be used to download the files linked from the web page besides the web page to be saved. For example, checking [Sound (aac, flac, mp3, ogg, ram, wav, wma)] makes all linked files with the extensions listed be downloaded when saving the web page.
+[Download Linked Files] can be used to download the files linked from the web page besides the web page itself. For example, checking [Sound (aac, flac, mp3, ogg, ram, wav, wma)] will cause all linked files with those extensions to be downloaded when saving the web page.
 
 <a href="./images/screenshots/055.png" title="Save Detail Window"><img src="./images/screenshots/055.png" alt="Save Detail Window" height="100"></a>
 <a href="./images/gomita/InDepthCapture-2.png" title="In-Depth Save"><img src="./images/gomita/InDepthCapture-2.png" alt="In-Depth Save" height="100"></a>
@@ -167,7 +167,7 @@ ScrapBook supports many save settings. Generally [save as] can be used to determ
 <a href="./images/gomita/InfoToolbar-4.png" title="Enter the Sitemap"><img src="./images/gomita/InfoToolbar-4.png" alt="Enter the Sitemap" height="100"></a>
 <a href="./images/gomita/SiteMap-2.png" title="Sitemap"><img src="./images/gomita/SiteMap-2.png" alt="Sitemap" height="100"></a>
 
-[In-Depth Save] can be used to save the web pages linked from the web page to be saved. A sitemap listing all downloaded web pages is automatically generated and can be viewed by Info Toolbar > [Sitemap]. The info toolbar can be turned on from the ScrapBook status menu if not shown. Additionally, a symbol is added to each local link (mostly from a downloaded web page to another downloaded web page) for better identification from external links if the [Show Link Indicators] option is checked.
+[In-Depth Save] can be used to save the web pages linked from the web page to be saved. A sitemap listing all downloaded web pages is automatically generated and can be viewed at Info Toolbar > [Sitemap]. The info toolbar can be turned on from the ScrapBook status menu if not shown. Additionally, a symbol is added to each local link (mostly from a downloaded web page to another downloaded web page) for better identification from external links if the [Show Link Indicators] option is checked.
 
 <a href="./images/screenshots/027.png" title="Save Multiple URLs"><img src="./images/screenshots/027.png" alt="Save Multiple URLs" height="150"></a>
 <a href="./images/screenshots/028.png" title="Save Multiple URLs Window 1"><img src="./images/screenshots/028.png" alt="Save Multiple URLs Window 1" height="150"></a>
@@ -180,12 +180,12 @@ ScrapBook supports many save settings. Generally [save as] can be used to determ
 
 <a href="./images/screenshots/029.png" title="Manage Saved Data"><img src="./images/screenshots/029.png" alt="Manage Saved Data" height="150"></a>
 
-ScrapBook data is stored and managed via a tree structure. Folders and separators can be added, using any title and having no char limit. ScrapBook data items can be moved and resorted just as simple as bookmarks.
+ScrapBook data is stored and managed via a tree structure. Folders and separators can be added, using any title, without a character limit. ScrapBook data items can be moved and resorted just as simply as bookmarks.
 
 
 ## Search data
 
-A fulltext engine is equipped on ScrapBook, and searching any keyword wherever in the data is available.
+ScrapBook is equipped with a fulltext engine, and searching any keyword wherever in the data is available.
 
 <table>
   <colgroup><col width="180"><col></colgroup>
@@ -241,13 +241,13 @@ A fulltext engine is equipped on ScrapBook, and searching any keyword wherever i
 <a href="./images/screenshots/030.png" title="Filter Search 1"><img src="./images/screenshots/030.png" alt="Filter Search 1" height="150"></a>
 <a href="./images/screenshots/031.png" title="Filter Search 2"><img src="./images/screenshots/031.png" alt="Filter Search 2" height="150"></a>
 
-Filter search with item title, comment, ID, URL, or so is available besides fulltext search. Input the keyword in the text field, press Enter, and it's done. Though filter search takes the whole input text as the keyword, and the rules of spaces, double quotes, and minus sign are neglected.
+Filter search by item title, comment, ID, URL, or so is available in addition to fulltext search. Input the keyword in the text field, press Enter, and it's done. Note that filter search takes the whole input text as the keyword, and the rules of spaces, double quotes, and the minus sign are neglected.
 
 <a href="./images/screenshots/043.png" title="Folder Search 1"><img src="./images/screenshots/043.png" alt="Folder Search 1" height="150"></a>
 <a href="./images/screenshots/044.png" title="Folder Search 2"><img src="./images/screenshots/044.png" alt="Folder Search 2" height="150"></a>
 <a href="./images/screenshots/045.png" title="Folder Search 3"><img src="./images/screenshots/045.png" alt="Folder Search 3" height="150"></a>
 
-Right click > [Manage Folder], and input keyword in the manage window to limit the search range in a folder and its subfolders.
+Right click > [Manage Folder], and input a keyword in the manage window to limit the search range to a folder and its subfolders.
 
 
 ## Edit data
@@ -255,25 +255,25 @@ Right click > [Manage Folder], and input keyword in the manage window to limit t
 <a href="./images/gomita/EditToolbar-2.png" title="Edit Comment"><img src="./images/gomita/EditToolbar-2.png" alt="Edit Comment" height="150"></a>
 <a href="./images/gomita/Highlighter-3.png" title="Edit Data"><img src="./images/gomita/Highlighter-3.png" alt="Edit Data" height="150"></a>
 
-ScrapBook provides rich edit functions. You can add comments, hightlights, and annotations in the saved data.
+ScrapBook provides rich editing functions. You can add comments, highlighting, and annotations to the saved data.
 
 * The **title** and **comment** of a data item can be edited directly in the editor toolbar. Use the ![Expand Comment Area](./images/icons/edit_comment.png) to enlarge the comment editing area.
-* Use the **highlighter tool** ![Highlighter Button](./images/icons/edit_highlighter.png) to add a highlight, bold, underline, or another style for the selected content.
-* Use the **annotation tool** ![Annotation Button](./images/icons/edit_annotation.png) to add information in the web page, such as an inline annotation, a fixed sticky annotation (select something and insert), a floated sticky annotation (select nothing and insert), a link, an inner link, an attached file, etc.
-* Use the **eraser tool** ![Eraser Button](./images/icons/edit_cutter.png) to remove unneeded content or highlights or annotations added via ScrapBook.
-* Use the **DOM eraser** ![DOMEraser Button](./images/icons/edit_eraser.png) to enter an interactive mode, where page elements can be selected and manipulated via the mouse and hotkeys: left click to remove the selected element, right click to isolate the selected element (remove elements other than selected), press W to widen the selected range, press N to narrow the selected range, etc.
-* Use the **HTML editor** ![HTML Editor Button](./images/icons/edit_html.png) to enter the edit mode to edit the web page content directly. Hotkey functions are available, such as bold, italic, color, paragraph foramt, and viewing and editing the source code, etc.
+* Use the **highlighter tool** ![Highlighter Button](./images/icons/edit_highlighter.png) to add highlighting, bold, underline, or other style to the selected content.
+* Use the **annotation tool** ![Annotation Button](./images/icons/edit_annotation.png) to add information in the web page, such as an inline annotation, a fixed sticky annotation (select something and insert), a floating sticky annotation (select nothing and insert), a link, an inner link, an attached file, etc.
+* Use the **eraser tool** ![Eraser Button](./images/icons/edit_cutter.png) to remove unneeded content, highlighting, or annotations added via ScrapBook.
+* Use the **DOM eraser** ![DOMEraser Button](./images/icons/edit_eraser.png) to enter an interactive mode, where page elements can be selected and manipulated via the mouse and hotkeys: left click to remove the selected element, right click to isolate the selected element (remove elements other than those selected), press W to widen the selected range, press N to narrow the selected range, etc.
+* Use the **HTML editor** ![HTML Editor Button](./images/icons/edit_html.png) to enter the edit mode to edit the web page content directly. Hotkey functions are available, such as bold, italic, color, paragraph format, viewing and editing the source code, etc.
 
 
 ## Take notes
 
 <a href="./images/screenshots/032.png" title="Create a Note Page"><img src="./images/screenshots/032.png" alt="Create a Note P" height="150"></a>
 
-ScrapBook X provides a feature to create note pages, which are web pages that enters HTML editor mode automatically and can be edited directly.
+ScrapBook X provides a feature to create note pages, which are web pages that enter HTML editor mode automatically and can be edited directly.
 
 <a href="./images/screenshots/033.png" title="Internalize External Media"><img src="./images/screenshots/033.png" alt="Internalize External M" height="150"></a>
 
-Images pasted in a note page are mostly linked to an external url or a temp file on the local disk. [Localize Embedded External Media] can be used to save them actually in the ScrapBook data folder.
+Images pasted in a note page are mostly linked to an external url or a temp file on the local disk. [Localize Embedded External Media] can be used to save them to the actual ScrapBook data folder.
 
 
 ## Data input and output
@@ -284,7 +284,7 @@ Images pasted in a note page are mostly linked to an external url or a temp file
 <a href="./images/screenshots/035.png" title="Combine Wizard 2"><img src="./images/screenshots/035.png" alt="Combine Wizard 2" height="150"></a>
 <a href="./images/screenshots/061.png" title="Combine Wizard 3"><img src="./images/screenshots/061.png" alt="Combine Wizard 3" height="150"></a>
 
-Use the [Combine Wizard] to combine multiple items into one, for a simplified contents or a better print.
+Use the [Combine Wizard] to combine multiple items into one, for simplified contents or a better print.
 
 ### Output HTML tree
 
@@ -294,7 +294,7 @@ Use the [Combine Wizard] to combine multiple items into one, for a simplified co
 <a href="./images/screenshots/062.png" title="Output HTML tree 4"><img src="./images/screenshots/062.png" alt="Output HTML tree 4" height="150"></a>
 <a href="./images/screenshots/063.png" title="Output HTML tree 5"><img src="./images/screenshots/063.png" alt="Output HTML tree 5" height="150"></a>
 
-The full ScrapBook data list can be output into an HTML file, located at the *tree/frame.html* or *tree/index.html* in the Scrapbook directory. After that the ScrapBook directory can be browsed and shared just like a static website.
+The full ScrapBook data list can be output to an HTML file, located at *tree/frame.html* or *tree/index.html* in the Scrapbook directory. After that the ScrapBook directory can be browsed and shared just like a static website.
 
 The hash-fixed address of an opened data page can be viewed and copied from the address bar if the output is with a frame.
 
@@ -305,29 +305,29 @@ The hash-fixed address of an opened data page can be viewed and copied from the 
 <a href="./images/screenshots/058.png" title="Managing Multiple ScrapBook"><img src="./images/screenshots/058.png" alt="Managing Multiple ScrapBook" height="120"></a>
 <a href="./images/screenshots/059.png" title="Managing Multiple ScrapBook 2"><img src="./images/screenshots/059.png" alt="Managing Multiple ScrapBook 2" height="120"></a>
 
-The data store location can be configured at [Tools] > [Options] > [Organize]. A mulpitle-data-folder scheme can be activated via the [Enable Multi-ScrapBook] option. An extra button for switching and managing the data folder(s) to use is added to the sidebar after checking it.
+The data store location can be configured at [Tools] > [Options] > [Organize]. A multiple-data-folder scheme can be activated via the [Enable Multi-ScrapBook] option. An extra button for switching and managing the data folder(s) to use is added to the sidebar after checking it.
 
 ### Backing up and sharing the Scrapbook directory
 
 <a href="./images/screenshots/039.png" title="Scrapbook Directory 1"><img src="./images/screenshots/039.png" alt="Scrapbook Directory 1" height="150"></a>
 <a href="./images/screenshots/040.png" title="Scrapbook Directory 2"><img src="./images/screenshots/040.png" alt="Scrapbook Directory 2" height="150"></a>
 
-Use [ScrapBook Directory] to open the current ScrapBook directory, which can be backuped to another machine, be uploaded to a web space for sharing, or be synced or shared to another place via Dropbox, Google Drive, or other cloud syncing service.
+Use [ScrapBook Directory] to open the current ScrapBook directory, which can be backed up to another machine, uploaded to a web space for sharing, or synced or shared to another place via Dropbox, Google Drive, or other cloud syncing service.
 
 ### Importing and exporting data items
 
 <a href="./images/screenshots/041.png" title="Importing and Exporting 1"><img src="./images/screenshots/041.png" alt="Importing and Exporting 1" height="150"></a>
 <a href="./images/screenshots/042.png" title="Importing and Exporting 2"><img src="./images/screenshots/042.png" alt="Importing and Exporting 2" height="150"></a>
 
-Besides backing up the whole ScrapBook directory, the [Import / Export] wizard can be used to backup individual data item to local, or to import from local to ScrapBook, which can be used for backup or exchanging.
+Besides backing up the entire ScrapBook directory, the [Import / Export] wizard can be used to backup individual data items locally, or to import from a local location to ScrapBook, which can be used for backup or exchanging.
 
 
 ## Addons
 
 <a href="./images/screenshots/060.png" title="ScrapBook addons"><img src="./images/screenshots/060.png" alt="ScrapBook addons" height="150"></a>
 
-Some Firefox addon can be integrated with ScrapBook and extends its power, such as [these ones](http://github.com/danny0838/firefox-scrapbook/wiki/Addons).
+Some Firefox addons can be combined with ScrapBook to extend its power, such as [these ones](http://github.com/danny0838/firefox-scrapbook/wiki/Addons).
 
 
 ## More information
-* [ScrapBook official site](http://www.xuldev.org/scrapbook/), built by Gomita, the premier author of ScrapBook.
+* [ScrapBook official site](http://www.xuldev.org/scrapbook/), built by Gomita, author of the original ScrapBook.
