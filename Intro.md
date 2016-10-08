@@ -4,7 +4,7 @@
 
 ## Features
 
-ScrapBook X has many powerful features. Below is a short summary. Head [Features](./Features) for detail.
+ScrapBook X has many powerful features. Below is a short summary. See [Features](./Features) for detail.
 
 * **Save the webpage faithfully**: Web pages shown on the screen can be saved without losing any subtle detail. The saving time and source URL are also recorded for later reference.
 * **Save partial content**: You can save partial web content. You can decide whether to save images, audios and vedios, fonts, frames, styles, or scripts. You can decide how to process saved styles. You can edit the web as you like before a save. You can save the web page as a bookmark. ... And more ways for saving are available for you.
