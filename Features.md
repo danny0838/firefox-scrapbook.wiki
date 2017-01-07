@@ -225,7 +225,7 @@ ScrapBook is equipped with a fulltext engine, and searching any keyword wherever
   </tr>
   <tr>
     <td><a href="./images/screenshots/076.png" title="Switch Commands"><img src="./images/screenshots/076.png" alt="Switch Commands" width="150"></a></td>
-    <td>There are also switching commands which can be added a minus sign for "switching off", and the keyword is optional (if added, it will be treated as a normal keyword). For example <code>mc:CIA FBI -mc:president announce</code> means that the fulltext must match <code>CIA</code> and <code>FBI</code> case-sensitively, and  <code>president</code> and <code>announce</code> case-insensitively (note that the <code>president</code> is inclusive instead of exclusive). Such commands are:
+    <td>There are also switching commands which can be added a minus sign for "switching off", and an optional keyword, which will be treated as a normal keyword if added (i.e. <code>mc:HTTP</code> is virtually equivalent to <code>mc: HTTP</code>). For example, <code>mc:CIA FBI -mc:president announce</code> means that a text must match <code>CIA</code> and <code>FBI</code> case-sensitively, and <code>president</code> and <code>announce</code> case-insensitively (note that the <code>president</code> is inclusive instead of exclusive). Such commands are:
       <ul>
         <li><code>re:</code>: each subsequent keyword is treated as a RegExp</li>
         <li><code>mc:</code>: each subsequent keyword matches the case</li>
