@@ -70,7 +70,15 @@ ScrapBook X 目前沒有原生的標籤(tag)系統，基於許多理由，加上
 ## 隱藏的 about:config 選項
 ScrapBook X 許多選項是記錄在使用者偏好設定值中，可在 `about:config` 頁面中檢視及修改。一些較進階的設定可從這裡調整，例如（以下各項省略了 `extensions.scrapbook.` 字首）：
 
+* __data.rdfBackupKeepDays__
+
+* __data.rdfBackupRemoveLimit__
+
 * __fulltext.sitePagesLimit__
+
+* __fulltext.updateSizeThreshold__
+
+* __fulltext.updateTimeThreshold__
 
 * __highlighter.style.*__
 
