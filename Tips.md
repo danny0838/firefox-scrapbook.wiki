@@ -38,10 +38,18 @@ The AJAX connection may also be forbidden by some browser's security limitations
 ScrapBook X doesn't currently support tags. You can write a "hash tag" such as "#my_key_word" in the comment of an item and perform a search to reach the items of a specific topic.
 
 
-## Hidden about:config entries
+## Special about:config entries
 Many ScrapBook X options are recorded in the user preferences, which are available in `about:config`. Some of them are even "hidden" features that are only available there, such as (omitted prefix `extensions.scrapbook.` for brevity):
 
+* __data.rdfBackupKeepDays__
+
+* __data.rdfBackupRemoveLimit__
+
 * __fulltext.sitePagesLimit__
+
+* __fulltext.updateSizeThreshold__
+
+* __fulltext.updateTimeThreshold__
 
 * __highlighter.style.*__
 
