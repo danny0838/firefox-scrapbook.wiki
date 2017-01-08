@@ -67,7 +67,7 @@ ScrapBook X 目前沒有原生的標籤(tag)系統，基於許多理由，加上
 3. geek 的方法：比照「hashtag 系統」的做法，對 ``<ScrapBook目錄>/scrapbook.rdf`` 動手術，這次要處理的是 URL 路徑，可以改 ``NS1:source=""``。您可以搭配「事後手工」法，把原來的本機位址改為搬移後的本機位址，或搭配「事先手工」法，把所有原來的本機位址都改成 resource 定址。
 
 
-## 隱藏的 about:config 選項
+## 特殊的 about:config 選項
 ScrapBook X 許多選項是記錄在使用者偏好設定值中，可在 `about:config` 頁面中檢視及修改。一些較進階的設定可從這裡調整，例如（以下各項省略了 `extensions.scrapbook.` 字首）：
 
 * __data.rdfBackupKeepDays__
