@@ -39,7 +39,7 @@ ScrapBook X doesn't currently support tags. You can write a "hash tag" such as "
 
 
 ## Hidden about:config entries
-Many ScrapBook X options are recorded in the user preferences, which are available in `about:config`. Some of them are even "hidden" features that are only available there, such as:
+Many ScrapBook X options are recorded in the user preferences, which are available in `about:config`. Some of them are even "hidden" features that are only available there, such as (omitted prefix `extensions.scrapbook.` for brevity):
 
 * __fulltext.sitePagesLimit__
 
@@ -60,5 +60,3 @@ Many ScrapBook X options are recorded in the user preferences, which are availab
 * __save.default.recordSkippedUrl__
 
 * __save.default.removeIntegrity__
-
-(The prefix `extensions.scrapbook.` are omitted in the above list for brevity.)
