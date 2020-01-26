@@ -4,7 +4,7 @@ Firefox 附加元件 [ScrapBook X](https://addons.mozilla.org/firefox/addon/scra
 
 ## 功能特色
 
-ScrapBook X 有許多強大的功能，以下為簡短摘要，詳細介紹可參見[功能特色](./(zh-tw)Features)。
+ScrapBook X 有許多強大的功能，以下為簡短摘要，詳細介紹可參見[功能特色](./Features-(zh_TW))。
 
 * **忠實儲存網頁**：完整儲存瀏覽器螢幕上呈現的內容而不遺失任何細節，且能記錄儲存時間、來源網址等資訊供後續參照。
 * **儲存部分內容**：可選擇只儲存頁面的部分內容，選擇是否儲存圖片、影音、字體、頁框、樣式、動態腳本，選擇是否清理樣式表，直接編輯頁面為想要的樣貌再儲存，儲存成書籤，……等多種做法。
@@ -14,12 +14,12 @@ ScrapBook X 有許多強大的功能，以下為簡短摘要，詳細介紹可�
 * **編輯儲存資料**：可為儲存的網頁加上高亮標示、評註，甚至直接修改原始碼。
 * **數位筆記**：可建立及編輯筆記頁面，就像編輯網頁般輕鬆愉快。
 * **輸入與輸出資料**：可將多筆資料合併成一筆，可產生 HTML 樹狀資料表當作靜態網站使用，可設定多個彼此獨立的 ScrapBook 資料庫，可匯入及匯出資料項目供備份或資訊交換。
-* **附加元件**：可製作 ScrapBook X 的附加元件以擴充其功能，例如<a href="https://github.com/danny0838/firefox-scrapbook/wiki/(zh-tw)Addons">這些</a>。
+* **附加元件**：可製作 ScrapBook X 的附加元件以擴充其功能，例如<a href="https://github.com/danny0838/firefox-scrapbook/wiki/Addons-(zh_TW)">這些</a>。
 
 
 ## 版本差異
 
-ScrapBook X 與以往的 ScrapBook Plus 及 ScrapBook 有何不同？以下為簡短摘要，詳細介紹可參見[獨家功能](./(zh-tw)Diffs)。
+ScrapBook X 與以往的 ScrapBook Plus 及 ScrapBook 有何不同？以下為簡短摘要，詳細介紹可參見[獨家功能](./Diffs-(zh_TW))。
 
 * 修復了許多惱人臭蟲
 * 更強大的編輯工具

@@ -328,7 +328,7 @@ ScrapBook 可將資料列表以 HTML 格式輸出到 ScrapBook 目錄下的 *tre
 
 <a href="./images/screenshots/060.png" title="ScrapBook 的附加元件"><img src="./images/screenshots/060.png" alt="ScrapBook 的附加元件" height="150"></a>
 
-ScrapBook 可搭配專屬的附加元件擴充其功能，如[這裡](./(zh-tw)Addons)列出的附加元件。
+ScrapBook 可搭配專屬的附加元件擴充其功能，如[這裡](./Addons-(zh_TW))列出的附加元件。
 
 
 ## 更多資訊
