@@ -226,7 +226,7 @@ ScrapBook 配有全文搜尋引擎，可用關鍵字詞搜尋儲存資料的任�
     <td><a href="./images/screenshots/076.png" title="開關式指令"><img src="./images/screenshots/076.png" alt="開關式指令" width="150"></a></td>
     <td>另有一些開關式指令，可加負號表示關閉。例如 <code>mc: CIA FBI -mc: president announce</code> 表示全文須包含區分大小寫的 <code>CIA</code>、<code>FBI</code> 及不分大小寫的 <code>president</code>、<code>announce</code>。可用的指令有：
       <ul>
-        <li><code>re:</code>：之後的關鍵字詞都當做規則運算式處理。</li>
+        <li><code>re:</code>：之後的關鍵字詞都當做正規表示式處理。</li>
         <li><code>mc:</code>：之後的關鍵字詞都會比對大小寫。</li>
       </ul>
     </td>
